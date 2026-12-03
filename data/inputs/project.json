@@ -1,0 +1,679 @@
+{
+  "project": {
+    "project_id": "dr_falk_swiss_psc",
+    "client": "Dr. Falk Pharma",
+    "country": "CH",
+    "country_name": "Switzerland",
+    "country_config": "switzerland",
+    "specialties_config": "psc_specialties",
+    "disease_code": "PSC",
+    "silver": {
+      "keep_sasl_center_heads": true
+    },
+    "relevance": {
+      "include_adjacent": false,
+      "adjacent_regex": "cholestat|biliary|autoimmune hepatitis|autoimmune liver|rare liver",
+      "adjacent_pubmed_query": "\"cholestatic liver\"[tiab] OR \"autoimmune liver\"[tiab] OR \"autoimmune hepatitis\"[tiab] OR \"primary biliary cholangitis\"[tiab]",
+      "min_hepatology_gi_papers": 5
+    },
+    "enrichment": {
+      "psc_regex": "sclerosing cholangitis|\\bPSC\\b",
+      "paediatric_markers": [
+        "kinder",
+        "pediatr",
+        "paediatr",
+        "pédiatr",
+        "children",
+        "enfant",
+        "bambin"
+      ],
+      "generic_mesh_terms_to_ignore": [
+        "humans",
+        "female",
+        "male",
+        "adult",
+        "middle aged",
+        "aged",
+        "aged, 80 and over",
+        "adolescent",
+        "child",
+        "child, preschool",
+        "infant",
+        "young adult",
+        "animals",
+        "mice",
+        "retrospective studies",
+        "prospective studies",
+        "cohort studies",
+        "risk factors",
+        "treatment outcome",
+        "follow-up studies",
+        "prognosis",
+        "cholangitis, sclerosing"
+      ]
+    },
+    "scoring_windows": {
+      "publications": [
+        2016,
+        2026
+      ],
+      "congress": [
+        2024,
+        2026
+      ]
+    },
+    "geographic_eligibility": {
+      "require_current_professional_presence": true,
+      "allow_historical_affiliation": false,
+      "allow_international_only_candidates": false,
+      "recent_publication_years": 5,
+      "min_recent_papers_for_verified": 2,
+      "review_min_psc_papers": 2,
+      "eligible_tiers": [
+        "confirmed",
+        "probable"
+      ]
+    },
+    "sources": {
+      "pubmed": {
+        "disease_query": "\"primary sclerosing cholangitis\"[tiab] OR \"Cholangitis, Sclerosing\"[MeSH Terms]",
+        "batch_size": 200
+      },
+      "clinicaltrials": {
+        "conditions": [
+          "primary sclerosing cholangitis",
+          "primary biliary cholangitis",
+          "autoimmune hepatitis",
+          "cholestasis",
+          "Wilson disease",
+          "progressive familial intrahepatic cholestasis",
+          "Alagille syndrome",
+          "biliary atresia",
+          "hemochromatosis",
+          "Budd-Chiari syndrome"
+        ],
+        "location": "Switzerland",
+        "page_size": 100,
+        "fixed_trials": [
+          {
+            "nct": "NCT06886360",
+            "label": "Dr. Falk norucholic acid PSC phase 3 (kickoff deck, NUC)"
+          },
+          {
+            "nct": "NCT03872921",
+            "label": "Dr. Falk norUDCA vs placebo in PSC phase 3 (NUC)"
+          }
+        ],
+        "trial_categories": {
+          "note": "Scoring Guide S2: PSC / NUC-5 = top tier; cholestatic (PBC, cholestasis, biliary) and rare-liver trials = middle tier.",
+          "cholestatic": "cholest|primary biliary|\bPBC\b|sclerosing cholangitis|biliary",
+          "rare_liver": "autoimmune hepatitis|\bAIH\b|wilson|alagille|\bPFIC\b|intrahepatic cholestasis|hemochromatosis|budd-chiari|biliary atresia|caroli|alpha-1"
+        },
+        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+      },
+      "sasl": {
+        "studies_url": "https://sasl.unibas.ch/7studies.php",
+        "investigators_url": "https://sasl.unibas.ch/5investigators.php",
+        "council_url": "https://sasl.unibas.ch/5council.php"
+      },
+      "sgg": {
+        "board_url": "https://sggssg.ch/sgg/vorstand",
+        "organisation": "SGG-SSG (Swiss Society of Gastroenterology)"
+      },
+      "sibdc": {
+        "centers_url": "https://www.ibdnet.ch/publications/swiss-study-centers",
+        "cohort": "Swiss IBD Cohort Study"
+      },
+      "congress": {
+        "events": [
+          {
+            "name": "SGG-SASL-SVEP Annual Meeting",
+            "year": 2026,
+            "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+            "falk_event": false
+          }
+        ]
+      },
+      "pubmed_authors": {
+        "note": "S1 second pass: per-KOL author query (name + Swiss affiliation + date window). Run after gold.",
+        "hepgi_query": "\"Liver Diseases\"[MeSH Terms] OR \"Gastrointestinal Diseases\"[MeSH Terms] OR \"Biliary Tract Diseases\"[MeSH Terms] OR hepat*[tiab] OR liver[tiab] OR gastro*[tiab] OR \"inflammatory bowel\"[tiab] OR crohn*[tiab] OR colitis[tiab] OR cholangi*[tiab] OR cholesta*[tiab] OR biliary[tiab]",
+        "cholestatic_rare_liver_query": "cholangi*[tiab] OR cholesta*[tiab] OR biliary[tiab] OR \"autoimmune hepatitis\"[tiab] OR \"Wilson disease\"[tiab] OR \"Hepatolenticular Degeneration\"[MeSH Terms] OR hemochromatosis[tiab] OR Alagille[tiab] OR PFIC[tiab] OR \"alpha-1 antitrypsin\"[tiab]",
+        "max_pmids": 300
+      },
+      "hospital_teams": {
+        "note": "Team/faculty pages of the kickoff-named hospitals. Used to fill designation, C2 role and endoscopy/ERCP mentions for KOLs we already know (name-anchored, not discovery).",
+        "pages": [
+          {
+            "hospital_id": "HOS_001",
+            "label": "USZ Klinik für Gastroenterologie und Hepatologie",
+            "url": "https://www.usz.ch/fachbereich/gastroenterologie-und-hepatologie/team/"
+          },
+          {
+            "hospital_id": "HOS_002",
+            "label": "Clarunis Universitäres Bauchzentrum Basel",
+            "url": "https://www.clarunis.ch/en/our-team/"
+          },
+          {
+            "hospital_id": "HOS_003",
+            "label": "Darmzentrum Bern, ärztliche Leitung",
+            "url": "https://darmzentrum-bern.ch/de/mitarbeitende/aerztliche-leitung.html"
+          },
+          {
+            "hospital_id": "HOS_003",
+            "label": "Darmzentrum Bern, leitende Ärzte",
+            "url": "https://www.darmzentrum-bern.ch/de/mitarbeitende/leitende-aerzte-aerztinnen.html"
+          },
+          {
+            "hospital_id": "HOS_004",
+            "label": "HUG Service de gastro-entérologie, d'hépatologie et de nutrition",
+            "url": "https://www.hug.ch/gastro-enterologie-hepatologie-nutrition/equipe",
+            "role_header_regex": "chef de service|m[ée]decins? adjoints?|chefs? de clinique|m[ée]decins? internes?"
+          },
+          {
+            "hospital_id": "HOS_005",
+            "label": "CHUV Service de gastro-entérologie et d'hépatologie",
+            "url": "https://www.chuv.ch/fr/gastro-hepato/glg-home/le-service-en-bref/notre-equipe/direction-et-equipe-medicale"
+          },
+          {
+            "hospital_id": "HOS_007",
+            "label": "Epatocentro Ticino, the people",
+            "url": "https://www.epatocentro.ch/en/The-centre/The-people"
+          },
+          {
+            "hospital_id": "HOS_006",
+            "label": "HOCH Health Ostschweiz / KSSG Gastroenterologie und Hepatologie, Team",
+            "url": "https://www.h-och.ch/gastroenterologie-hepatologie/team/"
+          },
+          {
+            "hospital_id": "HOS_015",
+            "label": "Kantonsspital Baselland Gastroenterologie und Hepatologie, Team",
+            "url": "https://www.ksbl.ch/de/leistungen/zentren/zentrum-bauch/fachbereiche/gastroenterologie-hepatologie/team/"
+          },
+          {
+            "hospital_id": "HOS_011",
+            "label": "Kantonsspital Winterthur Bauchtumorzentrum, Team",
+            "url": "https://www.ksw.ch/fachabteilungen/bauchtumorzentrum/team/"
+          },
+          {
+            "hospital_id": "HOS_013",
+            "label": "Kantonsspital Aarau Gastroenterologie und Hepatologie",
+            "url": "https://www.ksa.ch/de/kantonsspital-aarau/aufenthalt-und-besuch/fachbereiche/gastroenterologie-und-hepatologie"
+          },
+          {
+            "hospital_id": "HOS_036",
+            "label": "EOC Gastroenterologia (Lugano Civico)",
+            "url": "https://www.eoc.ch/en/medical-specialties/internal-medicine/gastroenterology.html"
+          },
+          {
+            "hospital_id": "HOS_036",
+            "label": "EOC Hepatology (Lugano Civico)",
+            "url": "https://www.eoc.ch/en/medical-specialties/internal-medicine/hepatology.html"
+          },
+          {
+            "hospital_id": "HOS_010",
+            "label": "LUKS Gastroenterologie und Hepatologie, Team",
+            "url": "https://www.luks.ch/standorte/standort-luzern/gastroenterologie-und-hepatologie/team"
+          }
+        ]
+      },
+      "swisshepa_docs": {
+        "note": "NUC-5 Swiss investigators from the public recruitment notice PDF (data/inputs/manual/pdfs/) and the Swiss HePa scientific advisory board from the live website page.",
+        "documents": [
+          {
+            "kind": "nuc5_site_list",
+            "file": "NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+            "year": 2019,
+            "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+            "section_start": "Contacts en Suisse",
+            "trial": "NUC-5/PSC (EudraCT 2016-003367-19)"
+          },
+          {
+            "kind": "advisory_board_web",
+            "year": 2026,
+            "url": "https://www.swisshepa.org/ueber-uns/beirat/",
+            "note": "Live Swiss HePa page (newer than the 2024 annual report, which still listed Dufour)"
+          }
+        ]
+      },
+      "profile_pages": {
+        "note": "Workbook-cited pages (profile, society, congress, cohort, registry). The workbook supplies only the seed name and its cited links; a person is kept only if a cited page really names them.",
+        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+      },
+      "bag_hospitals": {
+        "note": "Federal Office of Public Health open data 'Key figures for Swiss hospitals' (per-institution outpatient consultations, hospital type, canton). Used to cross-check the client hospital table.",
+        "ckan_api": "https://ckan.opendata.swiss/api/3/action/package_show",
+        "dataset_id": "kennzahlen-der-schweizer-spitaler-2023",
+        "sheet": "KZ2023_KZP23"
+      },
+      "easl": {
+        "note": "EASL leadership & governance page (public). Swiss people named there -> N2.",
+        "url": "https://easl.eu/about-us/leadership-governance"
+      },
+      "swisshepa_directory": {
+        "note": "Swiss HePa specialist directory (public). Directory listing -> N3 level 2.",
+        "url": "https://www.swisshepa.org/adressen/fachaerzte",
+        "cantons": [
+          "AG",
+          "AI",
+          "AR",
+          "BE",
+          "BL",
+          "BS",
+          "FR",
+          "GE",
+          "GL",
+          "GR",
+          "JU",
+          "LU",
+          "NE",
+          "NW",
+          "OW",
+          "SG",
+          "SH",
+          "SO",
+          "SZ",
+          "TG",
+          "TI",
+          "UR",
+          "VD",
+          "VS",
+          "ZG",
+          "ZH"
+        ]
+      },
+      "falk_foundation": {
+        "note": "Falk Foundation International Faculty + 'Falk News' symposium summaries inside the congress window (public) -> N4.",
+        "base_url": "https://falkfoundation.org",
+        "faculty_path": "/en/about-us/international-faculty",
+        "literature_path": "/en/literature/symposia-contents-and-abstracts",
+        "years": [
+          2024,
+          2026
+        ]
+      },
+      "ssai": {
+        "note": "SSAI Annual Congress (2026: joint with the Swiss Autoimmune Liver Disease Meeting). Programme pages rendered with Firecrawl. 2024 and 2025 programmes are general immunology (not liver) in a different page layout and are not used.",
+        "events": [
+          {
+            "year": 2026,
+            "event": "SSAI Annual Congress + Swiss Autoimmune Liver Disease Meeting",
+            "url": "https://ssai-congress.ch/2026/programme/scientific-programme"
+          }
+        ]
+      },
+      "events_pages": {
+        "note": "Programme pages the workbook cites for 2024-2026 events. Seeds only; role is read from the live page.",
+        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+      }
+    },
+    "scoring": {
+      "hospital_tier_config": "hospital_tier section of this file"
+    }
+  },
+  "country": {
+    "country_code": "CH",
+    "country_name": "Switzerland",
+    "name_variants": [
+      "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Swiss"
+    ],
+    "cantons": [
+      "AG",
+      "AI",
+      "AR",
+      "BE",
+      "BL",
+      "BS",
+      "FR",
+      "GE",
+      "GL",
+      "GR",
+      "JU",
+      "LU",
+      "NE",
+      "NW",
+      "OW",
+      "SG",
+      "SH",
+      "SO",
+      "SZ",
+      "TG",
+      "TI",
+      "UR",
+      "VD",
+      "VS",
+      "ZG",
+      "ZH"
+    ],
+    "email_domain_suffixes": [
+      ".ch"
+    ],
+    "phone_prefixes": [
+      "+41",
+      "0041"
+    ],
+    "city_to_canton": {
+      "Bern": "BE",
+      "Basel": "BS",
+      "Zurich": "ZH",
+      "Geneva": "GE",
+      "Lausanne": "VD",
+      "Lugano": "TI",
+      "Bellinzona": "TI",
+      "Aarau": "AG",
+      "Lucerne": "LU",
+      "St. Gallen": "SG",
+      "Winterthur": "ZH",
+      "Chur": "GR",
+      "Fribourg": "FR",
+      "Sion": "VS",
+      "Locarno": "TI",
+      "Liestal": "BL",
+      "Bülach": "ZH",
+      "Solothurn": "SO",
+      "Neuchatel": "NE",
+      "Schaffhausen": "SH",
+      "Thun": "BE",
+      "Olten": "SO",
+      "Mendrisio": "TI",
+      "Zofingen": "AG",
+      "Yverdon": "VD",
+      "Oberwil": "BL"
+    },
+    "city_aliases": {
+      "Bern": "Bern",
+      "Berne": "Bern",
+      "Basel": "Basel",
+      "Zürich": "Zurich",
+      "Zurich": "Zurich",
+      "Zuerich": "Zurich",
+      "Genève": "Geneva",
+      "Geneve": "Geneva",
+      "Geneva": "Geneva",
+      "Lausanne": "Lausanne",
+      "Lugano": "Lugano",
+      "Bellinzona": "Bellinzona",
+      "Aarau": "Aarau",
+      "Luzern": "Lucerne",
+      "Lucerne": "Lucerne",
+      "St. Gallen": "St. Gallen",
+      "St.Gallen": "St. Gallen",
+      "Sankt Gallen": "St. Gallen",
+      "Winterthur": "Winterthur",
+      "Chur": "Chur",
+      "Fribourg": "Fribourg",
+      "Sion": "Sion",
+      "Locarno": "Locarno",
+      "Liestal": "Liestal",
+      "Bülach": "Bülach",
+      "Solothurn": "Solothurn",
+      "Neuchâtel": "Neuchatel",
+      "Schaffhausen": "Schaffhausen",
+      "Thun": "Thun",
+      "Olten": "Olten",
+      "Mendrisio": "Mendrisio",
+      "Zofingen": "Zofingen",
+      "Yverdon": "Yverdon",
+      "Montagny-près-Yverdon": "Yverdon",
+      "Oberwil": "Oberwil"
+    },
+    "place_and_institution_words": [
+      "Bern",
+      "Berne",
+      "Basel",
+      "Zürich",
+      "Zurich",
+      "Genève",
+      "Geneve",
+      "Geneva",
+      "Lausanne",
+      "Lugano",
+      "Bellinzona",
+      "Aarau",
+      "Luzern",
+      "Lucerne",
+      "St.Gallen",
+      "Gallen",
+      "Winterthur",
+      "Chur",
+      "Fribourg",
+      "Sion",
+      "Locarno",
+      "Ticino",
+      "Inselspital",
+      "Universitätsspital",
+      "Universitaetsspital",
+      "Kantonsspital",
+      "Spital",
+      "Klinik",
+      "CHUV",
+      "HUG",
+      "USZ",
+      "USB",
+      "Epatocentro",
+      "Via",
+      "Soldino",
+      "Hôpital",
+      "Hopital",
+      "Ospedale",
+      "Universität",
+      "University",
+      "Hospital",
+      "Centre",
+      "Center"
+    ]
+  },
+  "specialties": {
+    "target_axes": {
+      "Hepatology": [
+        "hepatolog",
+        "hepatol",
+        "hepato",
+        "hépato",
+        "epato",
+        "liver",
+        "leber",
+        "foie",
+        "fegato"
+      ],
+      "GI/IBD": [
+        "gastroenterolog",
+        "gastro-enterolog",
+        "gastro",
+        "inflammatory bowel",
+        "ibd",
+        "crohn",
+        "colitis",
+        "digestive",
+        "darm",
+        "intestin"
+      ],
+      "Interventional ERCP": [
+        "ercp",
+        "endoscop",
+        "endoskop",
+        "interventional gastro",
+        "interventionelle endoskopie"
+      ]
+    },
+    "excluded": {
+      "Radiology": [
+        "radiolog",
+        "imaging",
+        "nuclear medicine",
+        "nuklearmedizin",
+        "radiodiagnos"
+      ],
+      "Pathology": [
+        "patholog",
+        "histopatholog",
+        "cytolog"
+      ],
+      "Oncology": [
+        "oncolog",
+        "onkolog",
+        "tumor",
+        "tumour",
+        "cancer"
+      ]
+    }
+  },
+  "scoring_rules": {
+    "source": "PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx: named ranges, 'Composite scoring' formulas and header comments; Scoring Guide (1).xlsx. Values below are the workbook's own named ranges.",
+    "weights": {
+      "scientific": 0.35,
+      "network": 0.35,
+      "commercial": 0.3
+    },
+    "windows": {
+      "publications": [
+        2016,
+        2026
+      ],
+      "congress": [
+        2024,
+        2026
+      ]
+    },
+    "min_publications": 5,
+    "tier_cutoffs": {
+      "high": 1.8,
+      "medium": 1.5
+    },
+    "tier_labels": {
+      "high": "Tier 1: High Focus",
+      "medium": "Tier 2: Medium Focus",
+      "low": "Tier 3: Low Focus",
+      "inactive": "No Focus"
+    },
+    "composite_decimals": 3,
+    "relevant_publication_tags": [
+      "Biliary-relevant",
+      "Cholestatic",
+      "PSC",
+      "Rare Liver"
+    ],
+    "gi_publication_tags": [
+      "Gastroenterology/IBD",
+      "Hepatology"
+    ],
+    "leadership_words": [
+      "President",
+      "Board",
+      "Council",
+      "Secretary",
+      "Treasurer"
+    ],
+    "hospital": {
+      "footfall_high": 400000,
+      "footfall_medium": 100000,
+      "high_cantons": [
+        "ZH",
+        "BE",
+        "VD",
+        "GE",
+        "BS"
+      ],
+      "mid_cantons": [
+        "AG",
+        "SG",
+        "LU",
+        "TI"
+      ],
+      "tier1_min_points": 10,
+      "tier2_min_points": 7
+    },
+    "c2_roles": {
+      "3": [
+        "Head / Chair",
+        "Director"
+      ],
+      "2": [
+        "Consultant / Senior Physician",
+        "Specialist"
+      ]
+    },
+    "rank_order": [
+      "active",
+      "composite_x1000",
+      "n5",
+      "s2",
+      "rel_pub",
+      "pub",
+      "cong_year",
+      "cong_role",
+      "c2"
+    ]
+  },
+  "hospital_tier": {
+    "source": "Scoring Guide, PART A: Hospital commercial tiering (4 dimensions, max 12 points)",
+    "footfall": {
+      "high_min": 400000,
+      "medium_min": 100000,
+      "unknown_points": 1
+    },
+    "institution_type_points": {
+      "University / tertiary hospital": 3,
+      "Cantonal / public hospital": 2,
+      "Private hospital": 1
+    },
+    "canton_points": {
+      "high": {
+        "cantons": [
+          "ZH",
+          "BE",
+          "VD",
+          "GE",
+          "BS"
+        ],
+        "points": 3
+      },
+      "mid": {
+        "cantons": [
+          "AG",
+          "SG",
+          "LU",
+          "TI"
+        ],
+        "points": 2
+      },
+      "default": 1
+    },
+    "tier_cutoffs": {
+      "tier1_min": 10,
+      "tier2_min": 7
+    },
+    "private_without_full_infrastructure_cap_tier": 3,
+    "c1_points_by_tier": {
+      "1": 3,
+      "2": 2,
+      "3": 1
+    },
+    "footfall_basis": "bag_public",
+    "footfall_basis_note": "bag_public = federal BAG open-data outpatient consultations where the BAG institution is the hospital (workbook estimate otherwise); workbook_estimate = the client workbook's unverified estimates only. BAG counts consultations (visits), which run roughly 2-4x higher than patient counts, so more hospitals reach the 400k Tier-1 footfall threshold.",
+    "infrastructure_flag_basis": "verified_only",
+    "infrastructure_flag_note": "verified_only = a workbook 'Yes' (hepatology, GI/IBD, ERCP, laboratory) counts only if a public page of the hospital confirms it (data/bronze/hospital_websites.json) or, for hepatology/GI, the hospital's gastro/hepatology team page was scraped. Unconfirmed flags are kept in the data but not scored. workbook = trust all workbook flags."
+  },
+  "shortlist": {
+    "note": "Project decisions for the shortlist (NOT workbook scoring rules; those stay in rules.json). Quotas come from the kickoff deck: 19 hepatology, 12 GI/IBD-overlap, 4 interventional ERCP.",
+    "quotas": {
+      "Hepatology": 19,
+      "GI/IBD": 12,
+      "Interventional ERCP": 4
+    },
+    "universe_min_composite": 1.0,
+    "exclude_paediatric_specialists": true,
+    "exclusion_reason_paediatric": "Paediatric specialist: the kickoff deck prioritises prescribing influence and patient impact; PSC is mostly an adult disease and NUC-5 enrols ages 16-75. A deliberate deviation from the reference workbook.",
+    "axis_rules": {
+      "min_papers_for_topic_rule": 5,
+      "ercp_papers_min_with_first_or_last_author": 3,
+      "clear_ratio": 2.0
+    },
+    "shortlist_exclusions": {
+      "Stephan Böhm": "Thinnest evidence on the list: no hospital in any table (C1=1), practice-based, latest paper 2023; his N5=3 rests on reading a registry site contact as a principal investigator (under a PI-only reading he ranks 49). Replaced by the next in line."
+    }
+  }
+}

@@ -1,0 +1,1013 @@
+{
+  "workbook_table": {
+    "source": "PSC_KOL_Composite_Scoring workbook, sheet 'Hospital' (client reference data)",
+    "hospitals": [
+      {
+        "hospital_id": "HOS_001",
+        "name": "Universitätsspital Zürich (USZ)",
+        "institution_type": "University / tertiary hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": 700000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": true,
+        "laboratory": true,
+        "url": "https://www.usz.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "university hospital zurich",
+          "universitatsspital zurich",
+          "usz",
+          "hospital universitaire de zurich"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_002",
+        "name": "Universitätsspital Basel / Clarunis",
+        "institution_type": "University / tertiary hospital",
+        "city": "Basel",
+        "canton": "BS",
+        "annual_outpatients": 400000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://clarunis.ch/en/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "clarunis",
+          "university hospital basel",
+          "universitatsspital basel",
+          "universitares bauchzentrum"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_003",
+        "name": "Inselspital Bern (Universitätsspital Bern)",
+        "institution_type": "University / tertiary hospital",
+        "city": "Bern",
+        "canton": "BE",
+        "annual_outpatients": 620000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": true,
+        "laboratory": true,
+        "url": "https://www.insel.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "inselspital",
+          "bern university hospital",
+          "university hospital bern",
+          "universitatsspital bern"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_004",
+        "name": "Hôpitaux Universitaires de Genève (HUG)",
+        "institution_type": "University / tertiary hospital",
+        "city": "Geneva",
+        "canton": "GE",
+        "annual_outpatients": 590000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": true,
+        "laboratory": true,
+        "url": "https://www.hug.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "hopitaux universitaires de geneve",
+          "university hospitals geneva",
+          "university hospital geneva",
+          "hopital universitaire de geneve",
+          "hug"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_005",
+        "name": "Centre Hospitalier Universitaire Vaudois (CHUV)",
+        "institution_type": "University / tertiary hospital",
+        "city": "Lausanne",
+        "canton": "VD",
+        "annual_outpatients": 500000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.chuv.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "centre hospitalier universitaire vaudois",
+          "chuv",
+          "university hospital lausanne",
+          "bugnon 44"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_006",
+        "name": "Kantonsspital St. Gallen / HOCH Health Ostschweiz",
+        "institution_type": "Cantonal / public hospital",
+        "city": "St. Gallen",
+        "canton": "SG",
+        "annual_outpatients": 220000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.h-och.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "kantonsspital st. gallen",
+          "kantonsspital st gallen",
+          "kantonsspital st.gallen",
+          "hoch health"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_007",
+        "name": "Epatocentro Ticino",
+        "institution_type": "Private hospital",
+        "city": "Lugano",
+        "canton": "TI",
+        "annual_outpatients": 40000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": false,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.epatocentro.ch/en",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "epatocentro"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_008",
+        "name": "Hirslanden Group (HQ)",
+        "institution_type": "Private hospital",
+        "city": "Multiple",
+        "canton": "ZH",
+        "annual_outpatients": 250000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": true,
+        "laboratory": true,
+        "url": "https://www.hirslanden.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_009",
+        "name": "GastroZentrum Hirslanden (Zurich)",
+        "institution_type": "Private hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": 30000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.hirslanden.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_010",
+        "name": "Luzerner Kantonsspital (LUKS)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Luzern",
+        "canton": "LU",
+        "annual_outpatients": 200000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.luks.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "luzerner kantonsspital",
+          "luks"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_011",
+        "name": "Kantonsspital Winterthur (KSW)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Winterthur",
+        "canton": "ZH",
+        "annual_outpatients": 140000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.ksw.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "kantonsspital winterthur"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_012",
+        "name": "Ente Ospedaliero Cantonale (EOC)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Lugano",
+        "canton": "TI",
+        "annual_outpatients": 180000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.eoc.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "ente ospedaliero cantonale"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_013",
+        "name": "Kantonsspital Aarau (KSA)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Aarau",
+        "canton": "AG",
+        "annual_outpatients": 160000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.ksa.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "kantonsspital aarau"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_014",
+        "name": "Lindenhofspital",
+        "institution_type": "Private hospital",
+        "city": "Bern",
+        "canton": "BE",
+        "annual_outpatients": 25000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.lindenhofgruppe.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "lindenhof"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_015",
+        "name": "Kantonsspital Baselland (KSBL)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Liestal",
+        "canton": "BL",
+        "annual_outpatients": 130000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.ksbl.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "kantonsspital baselland"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_016",
+        "name": "Kantonsspital Graubünden (KSGR)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Chur",
+        "canton": "GR",
+        "annual_outpatients": 120000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.ksgr.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "kantonsspital graubunden"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_017",
+        "name": "Réseau hospitalier neuchâtelois (RHNe)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Neuchatel",
+        "canton": "NE",
+        "annual_outpatients": 80000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.rhne.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "reseau hospitalier neuchatelois",
+          "rhne"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_018",
+        "name": "Solothurner Spitäler AG (soH)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Solothurn",
+        "canton": "SO",
+        "annual_outpatients": 110000,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.solothurnerspitaeler.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "solothurner spitaler"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_019",
+        "name": "Hirslanden Klinik im Park",
+        "institution_type": "Private hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.hirslanden.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "klinik im park"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_020",
+        "name": "GastroPraxis Enge",
+        "institution_type": "Private hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://gastropraxis-enge.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "gastropraxis enge"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_021",
+        "name": "Privatklinik Bethanien Zürich",
+        "institution_type": "Private hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.swissmedical.net/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "bethanien"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_022",
+        "name": "Hôpital du Valais, Centre Hospitalier du Valais Romand (CHVR)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Sion",
+        "canton": "VS",
+        "annual_outpatients": 670300,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.hopitalduvalais.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "hopital du valais",
+          "centre hospitalier du valais"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_023",
+        "name": "Zentrum für Gastroenterologie und Hepatologie (ZGH)",
+        "institution_type": "Private hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://zgh.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "zgh"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_024",
+        "name": "Kantonsspital Münsterlingen / Spital Thurgau",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Münsterlingen",
+        "canton": "TG",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.stgag.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_025",
+        "name": "Praxis Dr. med. Oneta Carl",
+        "institution_type": "Private hospital",
+        "city": "Winterthur",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.oneta.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_026",
+        "name": "Universitätsspital Zürich (USZ)",
+        "institution_type": "University / tertiary hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": false,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.usz.ch",
+        "duplicate_of": "HOS_001",
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_027",
+        "name": "Sanacare Studio Medico Lugano",
+        "institution_type": "Private hospital",
+        "city": "Lugano",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": false,
+        "gi_ibd_dept": false,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.sanacare.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "sanacare"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_028",
+        "name": "Cabinet R30, Gastroentérologie & Hépatologie",
+        "institution_type": "Private hospital",
+        "city": "Lausanne",
+        "canton": "VD",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://gastroenterologie-r30.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "cabinet de gastroenterologie r30",
+          "gastroenterologie-r30"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_029",
+        "name": "IBD Zentrum Solothurn / Gastrozentrum Obach",
+        "institution_type": "Private hospital",
+        "city": "Solothurn",
+        "canton": "SO",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.gastrozentrum-obach.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "gastrozentrum obach",
+          "ibd zentrum solothurn"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_030",
+        "name": "Die Bauchpraxis, Baden",
+        "institution_type": "Private hospital",
+        "city": "Baden",
+        "canton": "AG",
+        "annual_outpatients": null,
+        "hepatology_dept": false,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://diebauchpraxis.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_031",
+        "name": "SRO AG Spital Langenthal",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Langenthal",
+        "canton": "BE",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.sro.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_032",
+        "name": "Hirslanden Clinique Cecil",
+        "institution_type": "Private hospital",
+        "city": "Lausanne",
+        "canton": "VD",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.hirslanden.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "clinique cecil"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_033",
+        "name": "Hirslanden Clinique Bois-Cerf",
+        "institution_type": "Private hospital",
+        "city": "Lausanne",
+        "canton": "VD",
+        "annual_outpatients": null,
+        "hepatology_dept": false,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.hirslanden.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_034",
+        "name": "Hirslanden Clinique La Colline",
+        "institution_type": "Private hospital",
+        "city": "Geneva",
+        "canton": "GE",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.hirslanden.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "la colline"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_035",
+        "name": "Hirslanden Klinik St. Anna",
+        "institution_type": "Private hospital",
+        "city": "Luzern",
+        "canton": "LU",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.hirslanden.ch",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "klinik st. anna",
+          "st. anna"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_036",
+        "name": "Ospedale Regionale di Lugano, Civico (EOC)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Lugano",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.eoc.ch",
+        "duplicate_of": null,
+        "parent": "HOS_012",
+        "match": [
+          "ospedale regionale di lugano",
+          "civico"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_037",
+        "name": "Ospedale Regionale di Locarno, La Carità (EOC)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Locarno",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.eoc.ch/",
+        "duplicate_of": null,
+        "parent": "HOS_012",
+        "match": [
+          "ospedale regionale di locarno"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_038",
+        "name": "Ospedale Regionale di Mendrisio, Beata Vergine (EOC)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Mendrisio",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.eoc.ch/",
+        "duplicate_of": null,
+        "parent": "HOS_012",
+        "match": [
+          "ospedale regionale di mendrisio"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_039",
+        "name": "Ospedale Regionale di Bellinzona, San Giovanni (EOC)",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Bellinzona",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": true,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.eoc.ch",
+        "duplicate_of": null,
+        "parent": "HOS_012",
+        "match": [
+          "ospedale regionale di bellinzona"
+        ],
+        "source": "curated_workbook"
+      },
+      {
+        "hospital_id": "HOS_040",
+        "name": "Clinica Moncucco (Gruppo Ospedaliero Moncucco)",
+        "institution_type": "Private hospital",
+        "city": "Lugano",
+        "canton": "TI",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": true,
+        "url": "https://www.moncucco.ch/",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "moncucco"
+        ],
+        "source": "curated_workbook"
+      }
+    ]
+  },
+  "public_extra": {
+    "note": "Hospitals that are NOT in the client's Hospital sheet but where KOLs work. Built from public sources only (BAG hospital statistics for type/canton/footfall; the hospital's own site for departments). A flag we could not confirm publicly is left false (not scored).",
+    "hospitals": [
+      {
+        "hospital_id": "HOS_P01",
+        "name": "Stadtspital Zürich",
+        "institution_type": "Cantonal / public hospital",
+        "city": "Zurich",
+        "canton": "ZH",
+        "annual_outpatients": null,
+        "hepatology_dept": true,
+        "gi_ibd_dept": true,
+        "ercp_facility": false,
+        "liver_transplant": false,
+        "laboratory": false,
+        "url": "https://www.stadt-zuerich.ch/stadtspital",
+        "duplicate_of": null,
+        "parent": null,
+        "match": [
+          "stadtspital zurich",
+          "stadtspital triemli"
+        ],
+        "source": "public (BAG 2024 type K112, municipal hospital; gastro/hepatology department page confirmed)"
+      }
+    ]
+  },
+  "public_sources": {
+    "note": "Public sources used to cross-check the client hospital table. bag = institution name in the federal (BAG) 'Key figures for Swiss hospitals' open data; domain = the hospital's own website (searched for departments, ERCP and laboratory). null = not a separately reported hospital (practice, foundation clinic, or part of a larger institution).",
+    "hospitals": {
+      "HOS_001": {
+        "bag": "Universitätsspital Zürich",
+        "domain": "usz.ch"
+      },
+      "HOS_002": {
+        "bag": "Universitätsspital Basel",
+        "domain": "clarunis.ch",
+        "note": "Clarunis is the visceral centre of University Hospital Basel and St. Clara; BAG reports the university hospital as a whole"
+      },
+      "HOS_003": {
+        "bag": "Insel Gruppe AG (universitär)",
+        "domain": "insel.ch"
+      },
+      "HOS_004": {
+        "bag": "Les Hôpitaux Universitaires de Genève HUG",
+        "domain": "hug.ch"
+      },
+      "HOS_005": {
+        "bag": "CHUV Centre Hospitalier Universitaire Vaudois",
+        "domain": "chuv.ch"
+      },
+      "HOS_006": {
+        "bag": "Kantonsspital St. Gallen",
+        "domain": "h-och.ch"
+      },
+      "HOS_007": {
+        "bag": null,
+        "domain": "epatocentro.ch"
+      },
+      "HOS_008": {
+        "bag": null,
+        "domain": "hirslanden.ch"
+      },
+      "HOS_009": {
+        "bag": null,
+        "domain": "hirslanden.ch"
+      },
+      "HOS_010": {
+        "bag": "LUKS Spitalbetriebe AG",
+        "domain": "luks.ch"
+      },
+      "HOS_011": {
+        "bag": "Kantonsspital Winterthur",
+        "domain": "ksw.ch"
+      },
+      "HOS_012": {
+        "bag": "EOC Ente ospedaliero cantonale",
+        "domain": "eoc.ch"
+      },
+      "HOS_013": {
+        "bag": "Kantonsspital Aarau AG",
+        "domain": "ksa.ch"
+      },
+      "HOS_014": {
+        "bag": "Lindenhofgruppe AG",
+        "domain": "lindenhofgruppe.ch"
+      },
+      "HOS_015": {
+        "bag": "Kantonsspital Baselland",
+        "domain": "ksbl.ch"
+      },
+      "HOS_016": {
+        "bag": "Kantonsspital Graubünden",
+        "domain": "ksgr.ch"
+      },
+      "HOS_017": {
+        "bag": "Réseau hospitalier neuchâtelois RHNe",
+        "domain": "rhne.ch"
+      },
+      "HOS_018": {
+        "bag": "Solothurner Spitäler AG",
+        "domain": "solothurnerspitaeler.ch"
+      },
+      "HOS_019": {
+        "bag": "Klinik Im Park",
+        "domain": "hirslanden.ch"
+      },
+      "HOS_020": {
+        "bag": null,
+        "domain": "gastropraxis-enge.ch"
+      },
+      "HOS_021": {
+        "bag": "GSMN Schweiz AG - Privatklinik Bethanien",
+        "domain": "swissmedical.net"
+      },
+      "HOS_022": {
+        "bag": "Hôpital du Valais",
+        "domain": "hopitalduvalais.ch"
+      },
+      "HOS_023": {
+        "bag": null,
+        "domain": "zgh.ch"
+      },
+      "HOS_024": {
+        "bag": "Spital Thurgau AG",
+        "domain": "stgag.ch"
+      },
+      "HOS_025": {
+        "bag": null,
+        "domain": "oneta.ch"
+      },
+      "HOS_027": {
+        "bag": null,
+        "domain": "sanacare.ch"
+      },
+      "HOS_028": {
+        "bag": null,
+        "domain": "gastroenterologie-r30.ch"
+      },
+      "HOS_029": {
+        "bag": "SMN - Privatklinik Obach",
+        "domain": "gastrozentrum-obach.ch"
+      },
+      "HOS_030": {
+        "bag": null,
+        "domain": "diebauchpraxis.ch"
+      },
+      "HOS_031": {
+        "bag": "SRO AG",
+        "domain": "sro.ch"
+      },
+      "HOS_032": {
+        "bag": "Clinique Cecil",
+        "domain": "hirslanden.ch"
+      },
+      "HOS_033": {
+        "bag": "Clinique Bois-Cerf",
+        "domain": "hirslanden.ch"
+      },
+      "HOS_034": {
+        "bag": "Clinique la Colline",
+        "domain": "hirslanden.ch"
+      },
+      "HOS_035": {
+        "bag": "Hirslanden Klinik St. Anna AG",
+        "domain": "hirslanden.ch"
+      },
+      "HOS_036": {
+        "bag": "EOC Ente ospedaliero cantonale",
+        "domain": "eoc.ch",
+        "note": "BAG reports the whole EOC group (10 sites); site-level share not published"
+      },
+      "HOS_037": {
+        "bag": "EOC Ente ospedaliero cantonale",
+        "domain": "eoc.ch",
+        "note": "whole EOC group"
+      },
+      "HOS_038": {
+        "bag": "EOC Ente ospedaliero cantonale",
+        "domain": "eoc.ch",
+        "note": "whole EOC group"
+      },
+      "HOS_039": {
+        "bag": "EOC Ente ospedaliero cantonale",
+        "domain": "eoc.ch",
+        "note": "whole EOC group"
+      },
+      "HOS_040": {
+        "bag": "Gruppo ospedaliero Moncucco",
+        "domain": "moncucco.ch"
+      },
+      "HOS_P01": {
+        "bag": "Stadtspital Zürich",
+        "domain": "stadt-zuerich.ch"
+      }
+    }
+  }
+}

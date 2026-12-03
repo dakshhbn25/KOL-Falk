@@ -1,0 +1,297 @@
+{
+  "identity": {
+    "merge": [
+      [
+        "christinet|montserrat",
+        "fraga|montserrat"
+      ],
+      [
+        "gottardi|a",
+        "gottardi|andrea"
+      ],
+      [
+        "blumel|sena",
+        "bluemel|sena"
+      ]
+    ],
+    "separate": []
+  },
+  "verification": {
+    "note": "Web review of people held back as unverified (Firecrawl public search, LinkedIn not used). Judgement by the assistant on public hospital/society pages; spot-check recommended.",
+    "reviewed_on": "2026-11-13",
+    "verified_clinician": {
+      "Pascal Juillerat": {
+        "basis": "Facharzt Gastroenterologie/Hepatologie, senior attending physician (Bern/Fribourg hospital directory)",
+        "url": "https://www.h-fr.ch/de/verzeichnis/dr-med-pascal-juillerat"
+      },
+      "Christian P Braegger": {
+        "basis": "Prof., paediatric gastroenterology/hepatology, Kinderspital Zürich (paediatric)",
+        "url": "https://www.kispi.uzh.ch/forschungszentrum/person/braegger-christian-p"
+      },
+      "Christoph Jüngst": {
+        "basis": "Prof. Dr. med., gastroenterology/hepatology specialist, Hirslanden / GastroPark Zürich",
+        "url": "https://www.hirslanden.ch/de/corporate/aerzte/5/prof-dr-med-christoph-juengst.html"
+      },
+      "Bernhard Morell": {
+        "basis": "Leitender Arzt Gastroenterologie, Stadtspital Zürich",
+        "url": "https://www.stadt-zuerich.ch/stadtspital/de/ueber-uns/fachbereiche/gastroenterologie-hepatologie/team/bernhard-morell.html"
+      },
+      "Carsten Posovszky": {
+        "basis": "Prof. Dr. med., head of paediatric gastroenterology, Kinderspital Zürich (paediatric)",
+        "url": "https://www.kispi.uzh.ch/kinderspital/person/posovszky-carsten"
+      },
+      "Christoph Gubler": {
+        "basis": "Chefarzt Gastroenterologie und Hepatologie, Stadtspital Zürich",
+        "url": "https://www.stadt-zuerich.ch/stadtspital/de/ueber-uns/fachbereiche/gastroenterologie-hepatologie/team/christoph-gubler.html"
+      },
+      "Daniela Denier": {
+        "basis": "Stv. Oberärztin paediatric gastroenterology/hepatology, Inselspital Kinderklinik Bern (paediatric)",
+        "url": "https://kinderklinik.insel.ch/de/unser-angebot/details/person/detail/daniela-denier"
+      },
+      "Nathalie Rock": {
+        "basis": "Paediatric gastroenterology/hepatology unit, HUG (Orphanet professional listing) (paediatric)",
+        "url": "https://www.orpha.net/fr/institutions/professional/645992"
+      },
+      "Simon Bütikofer": {
+        "basis": "Leitender Arzt Gastroenterologie/Hepatologie, Luzerner Kantonsspital",
+        "url": "https://www.luks.ch/spezialisten/dr-med-simon-buetikofer"
+      },
+      "Solange Bresson-Hadni": {
+        "basis": "Service de gastroentérologie et hépatologie, HUG; Swiss Echinococcosis Network",
+        "url": "https://www.universimed.com/ch/article/gastroenterologie/alveolar-switzerland-265336"
+      },
+      "Sophie Restellini": {
+        "basis": "Gastroenterologist, director Crohn & Colitis Center, Hôpital de La Tour; IBDnet",
+        "url": "https://www.la-tour.ch/en/physicians-and-practitioners/sophie-restellini"
+      },
+      "Simon Brunner": {
+        "basis": "Leitender Arzt Gastroenterologie, Kantonsspital Graubünden (liver specialist)",
+        "url": "https://www.ksgr.ch/simon-brunner"
+      },
+      "Sena Bluemel": {
+        "basis": "People Data Labs professional profile: Leitende Ärztin, stationäre Hepatologie/Gastroenterologie, Universitätsspital Zürich (reversal of the earlier drop; no public web page had been found)",
+        "url": null
+      }
+    },
+    "dropped": {
+      "Anja Moncsek": "lab manager / research associate, not a clinician",
+      "Andreas Andreou": "visceral surgeon, now Chefarzt surgery LUKS Sursee / Oberengadin (surgery is outside target axes)",
+      "Bahtiyar Yilmaz": "laboratory junior PI, not a clinician",
+      "Barbara E Wildhaber": "paediatric surgeon (surgery outside target axes)",
+      "Claudia Di Bartolomeo": "no public page found",
+      "Luisa Denoth": "only a ResearchGate profile; no clinical page",
+      "Marco Losa": "name collision: pages show a GP in Rüti / internist in Thusis, not a confirmed hepatology clinician",
+      "Marianne R Spalinger": "scientist (Dr. sc. nat.), reproductive endocrinology group leader",
+      "Marlene Schwarzfischer": "PhD student / postdoc",
+      "Vladimir L Cousin": "no public page found"
+    },
+    "recency_review": {
+      "reviewed_on": "2026-11-13",
+      "note": "Current-role re-check of KOLs with old evidence or possible moves (public web search + licensed profile API). Judgement by the assistant; spot-check recommended.",
+      "role_updates": {
+        "Andrea De Gottardi": {
+          "hospital_id": "HOS_010",
+          "role_text": "Leiter Hepatologie, Co-Chefarzt Gastroenterologie/Hepatologie, Luzerner Kantonsspital (since April 2024)",
+          "role_class": "head_or_director",
+          "url": "https://www.luks.ch/spezialisten/prof-dr-med-andrea-de-gottardi",
+          "match": "Gottardi"
+        },
+        "Antonio Galante": {
+          "hospital_id": "HOS_007",
+          "role_text": "Medical director (direttore medico), Epatocentro Ticino (since 1 May 2026)",
+          "role_class": "head_or_director",
+          "url": "https://www.epatocentro.ch/it/Il-centro/In-evidenza/Nuova-direzione-medica-all-Epatocentro-Ticino-all-insegna-della-continuita",
+          "match": "Galante"
+        },
+        "Frank Seibold": {
+          "hospital_id": "HOS_014",
+          "role_text": "Gastroenterologist, Crohn-Colitis-Zentrum, Lindenhofspital Bern (private group practice Balsiger, Seibold & Partner)",
+          "role_class": null,
+          "url": "https://www.onedoc.ch/de/gastroenterologe/freiburg/pbu5y/prof-frank-seibold",
+          "match": "Seibold"
+        },
+        "Christoph Matter": {
+          "hospital_id": null,
+          "role_text": "Dr. med., gastroenterologist, ERCP skills certificate (SGG), Intesto Bern practice",
+          "role_class": null,
+          "url": "https://intesto.ch/ueberuns/team",
+          "match": "Matter",
+          "ercp": true
+        },
+        "Christoph Gubler": {
+          "hospital_id": "HOS_P01",
+          "role_text": "Chefarzt Gastroenterologie und Hepatologie, Stadtspital Zürich (Titularprofessor)",
+          "role_class": "head_or_director",
+          "url": "https://www.stadt-zuerich.ch/stadtspital/de/ueber-uns/fachbereiche/gastroenterologie-hepatologie/team/christoph-gubler.html",
+          "match": "Gubler"
+        },
+        "Bernhard Morell": {
+          "hospital_id": "HOS_P01",
+          "role_text": "Leitender Arzt Gastroenterologie, Stadtspital Zürich (since 2021)",
+          "role_class": "senior_staff",
+          "url": "https://www.stadt-zuerich.ch/stadtspital/de/ueber-uns/fachbereiche/gastroenterologie-hepatologie/team/bernhard-morell.html",
+          "match": "Morell"
+        },
+        "Simon Bütikofer": {
+          "hospital_id": "HOS_010",
+          "role_text": "Leitender Arzt Gastroenterologie/Hepatologie, Luzerner Kantonsspital (since 2021)",
+          "role_class": "senior_staff",
+          "url": "https://www.luks.ch/spezialisten/dr-med-simon-buetikofer",
+          "match": "tikofer"
+        },
+        "Carsten Posovszky": {
+          "hospital_id": null,
+          "role_text": "Leiter Abteilung Gastroenterologie, Universitäts-Kinderspital Zürich",
+          "role_class": "head_or_director",
+          "url": "https://www.usz.ch/team/carsten-posovszkyprof-dr-med/",
+          "match": "Posovszky"
+        },
+        "Christian P Braegger": {
+          "hospital_id": null,
+          "role_text": "Leitender Arzt, Nutrition Research Unit, Kinderspital Zürich (paediatric GI/hepatology)",
+          "role_class": "senior_staff",
+          "url": "https://www.kispi.uzh.ch/forschungszentrum/person/braegger-christian-p",
+          "match": "Braegger"
+        },
+        "Felix Stickel": {
+          "hospital_id": null,
+          "role_text": "Partner, VISCERA AG Bauchmedizin Bern (private practice group, since 2022)",
+          "role_class": "visiting",
+          "url": "https://viscera.ch/de/bauchmedizin-bern/zuweiser/aerzteprofile",
+          "match": "Stickel"
+        },
+        "Beat Helbling": {
+          "hospital_id": "HOS_021",
+          "role_text": "Gastroenterologie Bethanien Zürich (private clinic specialist)",
+          "role_class": "visiting",
+          "url": "https://www.gastrobethanien.ch/team/beat-helbling",
+          "match": "Helbling"
+        },
+        "Hasan Kulaksiz": {
+          "hospital_id": "HOS_019",
+          "role_text": "Facharzt FMH Gastroenterologie, Gastroklinik AG Zürich (independent) / Hirslanden group",
+          "role_class": "visiting",
+          "url": "https://www.gastroklinik.ch/team/aerzte/hasan-kulaksiz",
+          "match": "Kulaksiz"
+        },
+        "Joachim C. Mertens": {
+          "hospital_id": "HOS_009",
+          "role_text": "Partnerarzt, GastroZentrum Hirslanden, Klinik Hirslanden Zürich (current Hirslanden profile; Universitätsspital Zürich 2013-2022 is past)",
+          "role_class": "visiting",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/4/pd-dr-med-joachim-mertens.html",
+          "match": "Mertens"
+        },
+        "Stephan R Vavricka": {
+          "hospital_id": "HOS_023",
+          "role_text": "Prof. Dr. med., Zentrum für Gastroenterologie und Hepatologie (ZGH) Zürich (current team page; earlier posts at Universitätsspital Zürich and Stadtspital Triemli are past)",
+          "role_class": null,
+          "url": "https://zgh.ch/ueber-uns/team/vavricka",
+          "match": "Vavricka"
+        },
+        "Michael Fried": {
+          "hospital_id": "HOS_019",
+          "role_text": "Prof. Dr. med., Belegarzt, Hirslanden Klinik im Park Zürich (current Hirslanden profile; Universitätsspital Zürich posts up to 2017 are past)",
+          "role_class": null,
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html/4371447.html",
+          "match": "Fried"
+        },
+        "Christian Mottet": {
+          "hospital_id": "HOS_022",
+          "role_text": "Head physician, gastroenterology, Hôpital du Valais, Sion (also Centre Sédunois de Gastroentérologie); active licence",
+          "role_class": "head_or_director",
+          "url": "https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/mottet-christian-7601000065902",
+          "match": "Mottet"
+        },
+        "Jon-Duri Senn": {
+          "hospital_id": "HOS_010",
+          "role_text": "Leitender Arzt Gastroenterologie und Hepatologie, Leiter IBD, Luzerner Kantonsspital (since 2026)",
+          "role_class": "senior_staff",
+          "url": "https://www.luks.ch/spezialisten/dr-med-jon-duri-senn/",
+          "match": "Leitender Arzt Gastroenterologie, Luzern"
+        },
+        "Thai Nguyen-Tang": {
+          "hospital_id": "HOS_004",
+          "role_text": "Médecin consultant, Service de Gastroentérologie et Hépatologie, HUG (since 2012); FMH ERCP title",
+          "role_class": "senior_staff",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/2/docteur-thai-nguyen-tang.html",
+          "match": "Médecin consultant, Service de Gastroentérologie et Hépatologie",
+          "ercp": true
+        },
+        "Marcello Orlandi": {
+          "hospital_id": "HOS_029",
+          "role_text": "Head (Leitung), Gastrozentrum Obach AG, Solothurn; ERCP certificate since 2004",
+          "role_class": "head_or_director",
+          "url": "https://www.gastrozentrum-obach.ch/orlandi",
+          "match": "Leitung: Dr. med. Marcello Orlandi",
+          "ercp": true
+        }
+      },
+      "moved_out_of_switzerland": {
+        "Benjamin Misselwitz": "now Univ.-Prof., head of IBD, Medizinische Klinik II, LMU Klinikum München (LMU professor list, LMU clinic page, PDL profile)"
+      },
+      "unconfirmed_current": {
+        "Pascal Müller": "only a 2021 listing at Ostschweizer Kinderspital; the hospital advertised the head post of paediatric gastroenterology; no current page names him",
+        "Giuseppe Murgia": "last named as Stv. Oberarzt Hepatologie in 2019 Inselspital quality reports; no current page names him"
+      }
+    },
+    "excluded": {
+      "Naomi F. Lange": "Assistenzärztin (resident doctor) per the Swiss HePa directory: a junior physician, not a KOL",
+      "Philipp Dutkowski": "Leitender Arzt Viszeralchirurgie / hepatobiliary surgeon, Clarunis (clarunis.ch team page): surgeons are outside the target axes",
+      "Anja Lachenmayer": "hepatobiliary surgeon, Inselspital (Venia Docendi für Chirurgie, Bauchzentrum Bern): surgeons are outside the target axes",
+      "Sylvie Scharl": "Studienärztin (study physician) at USZ gastroenterology (usz.ch team page): not a senior KOL role",
+      "Stephan Böhm": "no hospital identified; Swiss cohort role rests on a registry site contact",
+      "Christoph Gubler": "no dated evidence after 2021",
+      "Simon Bütikofer": "no dated evidence after 2021",
+      "Hasan Kulaksiz": "Lowest composite in the universe (1.00); replaced on 2026-11-30 by reference KOLs with a verified current role and a higher score (Senn, Nguyen-Tang, Orlandi)",
+      "Michel H. Maillard": "Lowest composite in the universe (1.00); replaced on 2026-11-30 by reference KOLs with a verified current role and a higher score (Senn, Nguyen-Tang, Orlandi)",
+      "Christopher Doerig": "Lowest composite in the universe (1.07); replaced on 2026-11-30 by reference KOLs with a verified current role and a higher score (Senn, Nguyen-Tang, Orlandi)"
+    },
+    "author_aliases": {
+      "Montserrat Fraga Christinet": [
+        "Fraga M",
+        "Fraga-Christinet M"
+      ],
+      "Maria Gabriela Delgado": [
+        "Delgado MG",
+        "Delgado M"
+      ]
+    },
+    "adult_overrides": {
+      "Montserrat Fraga Christinet": "adult hepatologist, Médecin cheffe at CHUV (the paediatric flag came from a multi-affiliation string)",
+      "Thomas Greuter": "adult gastroenterologist (EOC Lugano Primario / USZ); paediatric flag was an affiliation artefact"
+    },
+    "reference_current_role": {
+      "note": "Reference KOLs whose reference profile link returns 404, re-checked by hand in a browser on 2026-11-29. read = the page was opened and names the person in a current role.",
+      "Klaus Wehr": {
+        "url": "https://gastropraxis-enge.ch/team-praxis",
+        "read": true,
+        "role": "Owner, GastroPraxis Enge (gastroenterology and hepatology FMH); Hirslanden profile also current"
+      },
+      "Christian Mottet": {
+        "url": "https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/mottet-christian-7601000065902",
+        "read": true,
+        "role": "Head physician, Hôpital du Valais gastroenterology, Sion; active licence"
+      },
+      "Philippe Hiroz": {
+        "url": "https://www.onedoc.ch/en/hospital/sion/e0qv/hopital-du-valais-gastroenterologie",
+        "read": true,
+        "role": "Gastroenterologist, Hôpital du Valais, Sion"
+      },
+      "Catherine Dong": {
+        "url": "https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/dong-catherine-7601007939497",
+        "read": false,
+        "role": "Listed at Hôpital du Valais gastroenterology, Sion (search index only; page blocks automated reading)"
+      },
+      "Tamana Shams": {
+        "url": "https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/shams-tamana-7601000978493",
+        "read": false,
+        "role": "Listed at Hôpital du Valais gastroenterology, Sion (search index only; page blocks automated reading)"
+      },
+      "Gianluca Lollo": {
+        "url": "https://en.comparis.ch/gesundheit/arzt/kanton-tessin/bellinzona/lollo-gianluca-7601007427468",
+        "read": false,
+        "role": "Listed at Ospedale San Giovanni gastroenterology, Bellinzona, and on the Ticino canton gastroenterology list (search index only; pages could not be opened)"
+      }
+    }
+  }
+}
