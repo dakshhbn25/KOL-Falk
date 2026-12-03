@@ -1,0 +1,463 @@
+{
+  "dimension": "n5_cohort",
+  "sections": {
+    "sibdc": {
+      "source": "sibdc",
+      "from": "bronze sibdc",
+      "stats": {
+        "mentions": 11,
+        "people_in_source": 11,
+        "kept": 11,
+        "dropped": {},
+        "by_specialty": {
+          "unclassified": 6,
+          "GI/IBD": 5
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "sibdc:PERSON_8c54dbb6",
+          "name": "Alain Schoepfer",
+          "name_variants": [
+            "Alain Schoepfer"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "alain.schoepfer@chuv.ch",
+          "phone": null,
+          "institution": "CHUV Lausanne, Centre hospitalier universitaire vaudois, Rue du Bugnon 46, CH-1011 Lausanne, www.chuv.ch",
+          "swiss_affiliations": [
+            "CHUV Lausanne, Centre hospitalier universitaire vaudois, Rue du Bugnon 46, CH-1011 Lausanne, www.chuv.ch"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at CHUV Lausanne, Centre hospitalier universitaire vaudois, Rue du Bugnon 46, CH-1011 Lausanne, www.chuv.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at CHUV Lausanne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "CHUV Lausanne, Centre hospitalier universitaire vaudois, Rue du Bugnon 46, CH-1011 Lausanne, www.chuv.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_aeef5fb1",
+          "name": "Andreas Nydegger",
+          "name_variants": [
+            "Andreas Nydegger"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "andreas.nydegger@chuv.ch",
+          "phone": null,
+          "institution": "CHUV Lausanne, Hôpital de l'enfance de Lausanne, Hôpital de l'enfance de Lausanne, CHUV, Département femme-mère-enfant, Unité de Gastroentérologie Pédiatrique, Rue du Bugnon 21, CH-1011 Lausanne",
+          "swiss_affiliations": [
+            "CHUV Lausanne, Hôpital de l'enfance de Lausanne, Hôpital de l'enfance de Lausanne, CHUV, Département femme-mère-enfant, Unité de Gastroentérologie Pédiatrique, Rue du Bugnon 21, CH-1011 Lausanne"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at CHUV Lausanne, Hôpital de l'enfance de Lausanne, Hôpital de l'enfance de Lausanne, CHUV, Département femme-mère-enfant, Unité de Gastroentérologie Pédiatrique, Rue du Bugnon 21, CH-1011 Lausanne.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at CHUV Lausanne, Hôpital de l'enfance de Lausanne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "CHUV Lausanne, Hôpital de l'enfance de Lausanne, Hôpital de l'enfance de Lausanne, CHUV, Département femme-mère-enfant, Unité de Gastroentérologie Pédiatrique, Rue du Bugnon 21, CH-1011 Lausanne",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_e8079516",
+          "name": "Benjamin Misselwitz",
+          "name_variants": [
+            "Benjamin Misselwitz"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "benjamin.misselwitz@insel.ch",
+          "phone": null,
+          "institution": "Inselspital Berne, Universitätsklinik für Viszerale Chirurgie und Medizin, Bauchzentrum, Inselspital, CH-3010 Bern, www.darmzentrum-bern.ch",
+          "swiss_affiliations": [
+            "Inselspital Berne, Universitätsklinik für Viszerale Chirurgie und Medizin, Bauchzentrum, Inselspital, CH-3010 Bern, www.darmzentrum-bern.ch"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at Inselspital Berne, Universitätsklinik für Viszerale Chirurgie und Medizin, Bauchzentrum, Inselspital, CH-3010 Bern, www.darmzentrum-bern.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at Inselspital Berne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "Inselspital Berne, Universitätsklinik für Viszerale Chirurgie und Medizin, Bauchzentrum, Inselspital, CH-3010 Bern, www.darmzentrum-bern.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_b17c9c33",
+          "name": "Christiane Sokollik",
+          "name_variants": [
+            "Christiane Sokollik"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Inselspital Bern, Kinderklinik, www.kinderklinik.insel.ch/de/",
+          "swiss_affiliations": [
+            "Inselspital Bern, Kinderklinik, www.kinderklinik.insel.ch/de/"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at Inselspital Bern, Kinderklinik, www.kinderklinik.insel.ch/de/.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at Inselspital Bern, Kinderklinik",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Inselspital Bern, Kinderklinik, www.kinderklinik.insel.ch/de/",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_00e1201b",
+          "name": "Christoph Matter",
+          "name_variants": [
+            "Christoph Matter"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "christoph.matter@magendarmsuisse.ch",
+          "phone": null,
+          "institution": "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch",
+          "swiss_affiliations": [
+            "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Sub investigator in the Swiss IBD Cohort Study at Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "sub_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Sub-Investigator at Crohn-Colitis Center Lindenhofspital Berne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_c43a7dff",
+          "name": "Frank Seibold",
+          "name_variants": [
+            "Frank Seibold"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "frank.seibold@magendarmsuisse.ch",
+          "phone": null,
+          "institution": "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch",
+          "swiss_affiliations": [
+            "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at Crohn-Colitis Center Lindenhofspital Berne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "Crohn-Colitis Center Lindenhofspital Berne, Intesto – Gastroenterologische Praxis &, Crohn-Colitis Zentrum Bern, Hochhaus Lindenhofspital, Bremgartenstrasse 119, CH-3012 Bern, www.magendarmsuisse.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_43fbd9fb",
+          "name": "Luc Biedermann",
+          "name_variants": [
+            "Luc Biedermann"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "luc.biedermann@usz.ch",
+          "phone": null,
+          "institution": "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch",
+          "swiss_affiliations": [
+            "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at USZ University Hospital Zurich",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_84810e69",
+          "name": "Petr Hrúz",
+          "name_variants": [
+            "Petr Hrúz"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "petr.hruz@usb.ch",
+          "phone": null,
+          "institution": "USB University Hospital Basel, Clarunis - Universitäres Bauchzentrum Basel, Standort Universitätsspital Basel, Postfach, CH-4002 Basel, www.clarunis.ch",
+          "swiss_affiliations": [
+            "USB University Hospital Basel, Clarunis - Universitäres Bauchzentrum Basel, Standort Universitätsspital Basel, Postfach, CH-4002 Basel, www.clarunis.ch"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at USB University Hospital Basel, Clarunis - Universitäres Bauchzentrum Basel, Standort Universitätsspital Basel, Postfach, CH-4002 Basel, www.clarunis.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at USB University Hospital Basel",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "USB University Hospital Basel, Clarunis - Universitäres Bauchzentrum Basel, Standort Universitätsspital Basel, Postfach, CH-4002 Basel, www.clarunis.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_de5fc3af",
+          "name": "Pierre Michetti",
+          "name_variants": [
+            "Pierre Michetti"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "pierre.michetti@gesb.ch",
+          "phone": null,
+          "institution": "Centre de Gastroentérologie Beaulieu SA de Lausanne, Centre de Gastroentérologie Beaulieu SA, Centre Crohn et Colite, Avenue Jomini 8, CH-1004 Lausanne, www.gastrogeb.ch",
+          "swiss_affiliations": [
+            "Centre de Gastroentérologie Beaulieu SA de Lausanne, Centre de Gastroentérologie Beaulieu SA, Centre Crohn et Colite, Avenue Jomini 8, CH-1004 Lausanne, www.gastrogeb.ch"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at Centre de Gastroentérologie Beaulieu SA de Lausanne, Centre de Gastroentérologie Beaulieu SA, Centre Crohn et Colite, Avenue Jomini 8, CH-1004 Lausanne, www.gastrogeb.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at Centre de Gastroentérologie Beaulieu SA de Lausanne",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "Centre de Gastroentérologie Beaulieu SA de Lausanne, Centre de Gastroentérologie Beaulieu SA, Centre Crohn et Colite, Avenue Jomini 8, CH-1004 Lausanne, www.gastrogeb.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_8c3091e5",
+          "name": "Stephan Brand",
+          "name_variants": [
+            "Stephan Brand"
+          ],
+          "titles": [
+            "Prof. Dr."
+          ],
+          "orcid": null,
+          "email": "stephan.brand@kssg.ch",
+          "phone": null,
+          "institution": "HOCH Health Ostschweiz, HOCH Health Ostschweiz, Rorschacher Strasse 95, CH-9007 St.Gallen, www.kssg.ch",
+          "swiss_affiliations": [
+            "HOCH Health Ostschweiz, HOCH Health Ostschweiz, Rorschacher Strasse 95, CH-9007 St.Gallen, www.kssg.ch"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator in the Swiss IBD Cohort Study at HOCH Health Ostschweiz, HOCH Health Ostschweiz, Rorschacher Strasse 95, CH-9007 St.Gallen, www.kssg.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "principal_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Principal Investigator at HOCH Health Ostschweiz",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "HOCH Health Ostschweiz, HOCH Health Ostschweiz, Rorschacher Strasse 95, CH-9007 St.Gallen, www.kssg.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        },
+        {
+          "silver_id": "sibdc:PERSON_6cdc2c1d",
+          "name": "Sylvie Scharl",
+          "name_variants": [
+            "Sylvie Scharl"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "sylvie.scharl@usz.ch",
+          "phone": null,
+          "institution": "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch",
+          "swiss_affiliations": [
+            "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Sub investigator in the Swiss IBD Cohort Study at USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch.",
+          "evidence": [
+            {
+              "source": "sibdc",
+              "type": "cohort_role",
+              "cohort": "Swiss IBD Cohort Study",
+              "cohort_kind": "ibd",
+              "role": "sub_investigator",
+              "id": "SIBDCS",
+              "title": "Swiss IBD Cohort Study: Sub-Investigator at USZ University Hospital Zurich",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": true,
+              "swiss_affiliation": "USZ University Hospital Zurich, Universitätsspital Zürich, Rämistrasse 100, CH-8006 Zürich, www.usz.ch",
+              "url": "https://www.ibdnet.ch/publications/swiss-study-centers"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

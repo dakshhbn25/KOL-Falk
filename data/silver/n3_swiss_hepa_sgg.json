@@ -1,0 +1,1354 @@
+{
+  "dimension": "n3_swiss_hepa_sgg",
+  "sections": {
+    "swisshepa_directory": {
+      "source": "swisshepa_directory",
+      "from": "bronze swisshepa_directory",
+      "stats": {
+        "mentions": 14,
+        "people_in_source": 14,
+        "kept": 14,
+        "dropped": {},
+        "by_specialty": {
+          "unclassified": 3,
+          "Hepatology": 10,
+          "GI/IBD": 1
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "swisshepa_directory:PERSON_fd569452",
+          "name": "Andrea De Gottardi",
+          "name_variants": [
+            "Andrea De Gottardi"
+          ],
+          "titles": [
+            "Prof."
+          ],
+          "orcid": null,
+          "email": "andrea.degottardi@usi.ch",
+          "phone": null,
+          "institution": "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland",
+          "swiss_affiliations": [
+            "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Leitender Arzt Hepatologie",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_2c084779",
+          "name": "Annalisa Berzigotti",
+          "name_variants": [
+            "Annalisa Berzigotti"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "annalisa.berzigotti@insel.ch",
+          "phone": null,
+          "institution": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+          "swiss_affiliations": [
+            "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Leitende Ärztin Inselspital | INSELSPITAL",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_846ac82e",
+          "name": "Beat Müllhaupt",
+          "name_variants": [
+            "Beat Müllhaupt"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "hepatologie@usz.ch",
+          "phone": null,
+          "institution": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+          "swiss_affiliations": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Stv. Klinikdirektor und Leitender Arzt",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_d686979c",
+          "name": "Benedetta Terziroli Beretta-Piccoli",
+          "name_variants": [
+            "Benedetta Terziroli Beretta-Piccoli"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "benedetta.terziroli@hin.ch",
+          "phone": null,
+          "institution": "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland",
+          "swiss_affiliations": [
+            "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Accredited doctor, Epatocentro Ticino | Hepatology Consultant",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Department of Internal Medicine, Via Soldino 5, 6900 Lugano, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_fd6d5edc",
+          "name": "David Semela",
+          "name_variants": [
+            "David Semela"
+          ],
+          "titles": [
+            "PD Dr. Dr."
+          ],
+          "orcid": null,
+          "email": "gastroenterologie@kssg.ch",
+          "phone": null,
+          "institution": "Fachbereich Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen, Switzerland",
+          "swiss_affiliations": [
+            "Fachbereich Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen, Switzerland"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Fachbereich Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_4ba62d99",
+          "name": "Felix Brunner",
+          "name_variants": [
+            "Felix Brunner"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "felix.brunner@spital.so.ch",
+          "phone": null,
+          "institution": "Klinik für Gastroenterologie und Hepatologie, Schöngrünstrasse 43, 4500 Solothurn, Switzerland",
+          "swiss_affiliations": [
+            "Klinik für Gastroenterologie und Hepatologie, Schöngrünstrasse 43, 4500 Solothurn, Switzerland"
+          ],
+          "city": "Solothurn",
+          "canton": "SO",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Stv. Chefarzt, Gastroenterologie/Hepatologie, Bürgerspital Solothurn",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Klinik für Gastroenterologie und Hepatologie, Schöngrünstrasse 43, 4500 Solothurn, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_69388c1e",
+          "name": "Jean-François Dufour",
+          "name_variants": [
+            "Jean-François Dufour"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "secretariat@cmd-lausanne.ch",
+          "phone": null,
+          "institution": "Centre des Maladies Digestives, Avenue Ruchonnet 30, 1003 Lausanne, Switzerland",
+          "swiss_affiliations": [
+            "Centre des Maladies Digestives, Avenue Ruchonnet 30, 1003 Lausanne, Switzerland"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Centre des Maladies Digestives, Avenue Ruchonnet 30, 1003 Lausanne, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_278e638a",
+          "name": "Martin Bolli",
+          "name_variants": [
+            "Martin Bolli"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "viszeralchirurgie@luks.ch",
+          "phone": null,
+          "institution": "Klinik für Allgemein- und Viszeralchirurgie, Spitalstrasse, 6000 Luzern 16, Switzerland",
+          "swiss_affiliations": [
+            "Klinik für Allgemein- und Viszeralchirurgie, Spitalstrasse, 6000 Luzern 16, Switzerland"
+          ],
+          "city": "Lucerne",
+          "canton": "LU",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Klinik für Allgemein- und Viszeralchirurgie, Spitalstrasse, 6000 Luzern 16, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_8c74a766",
+          "name": "Naomi F. Lange",
+          "name_variants": [
+            "Naomi F. Lange"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "naomi.lange@insel.ch",
+          "phone": null,
+          "institution": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+          "swiss_affiliations": [
+            "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Assistenzärztin | INSELSPITAL",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_86cf23c7",
+          "name": "Nasser Semmo",
+          "name_variants": [
+            "Nasser Semmo"
+          ],
+          "titles": [
+            "Prof. Dr. Dr. med."
+          ],
+          "orcid": null,
+          "email": "nasser.semmo@insel.ch",
+          "phone": null,
+          "institution": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+          "swiss_affiliations": [
+            "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Leitender Arzt | Schemmer-Worni, Klinik für Allgemein- und Viszeralchirurgie",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_bb7eb9c9",
+          "name": "Roger Wanner",
+          "name_variants": [
+            "Roger Wanner"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "gezh@hin.ch",
+          "phone": null,
+          "institution": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+          "swiss_affiliations": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Facharzt für Gastroenterologie FMH | und Facharzt Allgemeine Innere Medizin FMH",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_673c04dc",
+          "name": "Stephan Vavricka",
+          "name_variants": [
+            "Stephan Vavricka"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "zgh@hin.ch",
+          "phone": null,
+          "institution": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+          "swiss_affiliations": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Facharzt für Innere Medizin und | Facharzt für Gastroenterologie FMH",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Zentrum für Gastroenterologie<br>und Hepatologie AG, Vulkanplatz 8, 8048 Zürich, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_7f9da2bd",
+          "name": "Susana G. Rodrigues",
+          "name_variants": [
+            "Susana G. Rodrigues"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "susana.rodrigues@insel.ch",
+          "phone": null,
+          "institution": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+          "swiss_affiliations": [
+            "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "Oberärtzin Hepatologie",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_directory:PERSON_00390b30",
+          "name": "h. c. Peter Schemmer",
+          "name_variants": [
+            "h. c. Peter Schemmer"
+          ],
+          "titles": [
+            "Prof. Dr. med. Dr."
+          ],
+          "orcid": null,
+          "email": "klinik.schemmerworni@hin.ch",
+          "phone": null,
+          "institution": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+          "swiss_affiliations": [
+            "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Listed in the Swiss HePa specialist directory (hepatology specialists for patients).",
+          "evidence": [
+            {
+              "source": "swisshepa_directory",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Directory listed",
+              "level": "directory",
+              "role_text": "",
+              "id": "SWISSHEPA-DIRECTORY",
+              "title": "Swiss HePa specialist directory",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Hepatologie, Freiburgstrasse 18, 3010 Bern, Switzerland",
+              "url": "https://www.swisshepa.org/adressen/fachaerzte"
+            }
+          ]
+        }
+      ]
+    },
+    "sgg": {
+      "source": "sgg",
+      "from": "bronze sgg",
+      "stats": {
+        "mentions": 10,
+        "people_in_source": 10,
+        "kept": 10,
+        "dropped": {},
+        "by_specialty": {
+          "unclassified": 5,
+          "GI/IBD": 2,
+          "Hepatology": 3
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "sgg:PERSON_2639c646",
+          "name": "Alain Vonlaufen",
+          "name_variants": [
+            "Alain Vonlaufen"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "GGHA, Rue Giovanni-Gambini 8, 1206 Genève",
+          "swiss_affiliations": [
+            "GGHA, Rue Giovanni-Gambini 8, 1206 Genève"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Co-Präsident (GGHA, Rue Giovanni-Gambini 8, 1206 Genève).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Co-Präsident",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Co-Präsident",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "GGHA, Rue Giovanni-Gambini 8, 1206 Genève",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_d3874fe1",
+          "name": "Andrew Macpherson",
+          "name_variants": [
+            "Andrew Macpherson"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": null,
+          "swiss_affiliations": [],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Kongresspräsidium 2027 - 2028.",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Kongresspräsidium 2027 - 2028",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Kongresspräsidium 2027 - 2028",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (SGG-SSG board)",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_b7259d7a",
+          "name": "Christopher Doerig",
+          "name_variants": [
+            "Christopher Doerig"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Cabinet de gastroentérologie R30, 1003 Lausanne",
+          "swiss_affiliations": [
+            "Cabinet de gastroentérologie R30, 1003 Lausanne"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Tarife (Cabinet de gastroentérologie R30, 1003 Lausanne).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Tarife",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Tarife",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Cabinet de gastroentérologie R30, 1003 Lausanne",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_ee21f716",
+          "name": "Daniele Antonio Riva",
+          "name_variants": [
+            "Daniele Antonio Riva"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Gastrocentro Lugano, Via Trevano 38, 6900 Lugano",
+          "swiss_affiliations": [
+            "Gastrocentro Lugano, Via Trevano 38, 6900 Lugano"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Qualität (Gastrocentro Lugano, Via Trevano 38, 6900 Lugano).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Qualität",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Qualität",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Gastrocentro Lugano, Via Trevano 38, 6900 Lugano",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_fd6d5edc",
+          "name": "David Semela",
+          "name_variants": [
+            "David Semela"
+          ],
+          "titles": [
+            "PD Dr. med. et phil. nat."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Klinik für Gastroenterologie und Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen",
+          "swiss_affiliations": [
+            "Klinik für Gastroenterologie und Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Weiter- und Fortbildung Hepatologie; SASL und SGUM (Klinik für Gastroenterologie und Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Weiter- und Fortbildung Hepatologie; SASL und SGUM",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Weiter- und Fortbildung Hepatologie; SASL und SGUM",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Klinik für Gastroenterologie und Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_30b63d0a",
+          "name": "Ellen Isabel Utzinger",
+          "name_variants": [
+            "Ellen Isabel Utzinger"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Stadtspital Zürich, 8063 Zürich",
+          "swiss_affiliations": [
+            "Stadtspital Zürich, 8063 Zürich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Tarife (Stadtspital Zürich, 8063 Zürich).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Tarife",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Tarife",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Stadtspital Zürich, 8063 Zürich",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_1c794626",
+          "name": "Jan Borovicka",
+          "name_variants": [
+            "Jan Borovicka"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Gastroenterologie + Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen",
+          "swiss_affiliations": [
+            "Gastroenterologie + Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Weiter- und Fortbildung (Gastroenterologie + Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Weiter- und Fortbildung",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Weiter- und Fortbildung",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Gastroenterologie + Hepatologie, Kantonsspital St. Gallen, 9007 St. Gallen",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_fc474089",
+          "name": "Lukas Degen",
+          "name_variants": [
+            "Lukas Degen"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Gastroenterologie und Hepatologie, Universitätsspital Basel, 4031 Basel",
+          "swiss_affiliations": [
+            "Gastroenterologie und Hepatologie, Universitätsspital Basel, 4031 Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Öffentlichkeit, MDLS (Gastroenterologie und Hepatologie, Universitätsspital Basel, 4031 Basel).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Öffentlichkeit, MDLS",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Öffentlichkeit, MDLS",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Gastroenterologie und Hepatologie, Universitätsspital Basel, 4031 Basel",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_9761b0d4",
+          "name": "Sophie Buyse",
+          "name_variants": [
+            "Sophie Buyse"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "CYGNE, En Chamard 55D, 1442 Montagny-près-Yverdon",
+          "swiss_affiliations": [
+            "CYGNE, En Chamard 55D, 1442 Montagny-près-Yverdon"
+          ],
+          "city": "Yverdon",
+          "canton": "VD",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Qualität (CYGNE, En Chamard 55D, 1442 Montagny-près-Yverdon).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Qualität",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Qualität",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "CYGNE, En Chamard 55D, 1442 Montagny-près-Yverdon",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        },
+        {
+          "silver_id": "sgg:PERSON_60d689be",
+          "name": "Tobias Ehmann",
+          "name_variants": [
+            "Tobias Ehmann"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Spital Zofingen, 4800 Zofingen",
+          "swiss_affiliations": [
+            "Spital Zofingen, 4800 Zofingen"
+          ],
+          "city": "Zofingen",
+          "canton": "AG",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Board member of the Swiss Society of Gastroenterology (SGG-SSG), role: Co-Präsident (Spital Zofingen, 4800 Zofingen).",
+          "evidence": [
+            {
+              "source": "sgg",
+              "type": "society_role",
+              "organisation": "SGG-SSG",
+              "role": "Co-Präsident",
+              "level": "board",
+              "id": "SGG-BOARD",
+              "title": "SGG-SSG board: Co-Präsident",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Spital Zofingen, 4800 Zofingen",
+              "url": "https://sggssg.ch/sgg/vorstand"
+            }
+          ]
+        }
+      ]
+    },
+    "swisshepa_docs": {
+      "source": "swisshepa_docs",
+      "from": "bronze swisshepa_docs",
+      "stats": {
+        "mentions": 10,
+        "people_in_source": 8,
+        "kept": 8,
+        "dropped": {},
+        "by_specialty": {
+          "Hepatology": 4,
+          "unclassified": 4
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "swisshepa_docs:PERSON_846ac82e",
+          "name": "Beat Müllhaupt",
+          "name_variants": [
+            "Beat Müllhaupt"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "UniversitätsSpital Zürich, Klinik für Gastroenterologie und Hepatologie, Rämistrasse 100, 8091 Zürich",
+          "swiss_affiliations": [
+            "UniversitätsSpital Zürich, Klinik für Gastroenterologie und Hepatologie, Rämistrasse 100, 8091 Zürich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Member of the Swiss HePa scientific advisory board.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Scientific advisory board",
+              "level": "board",
+              "id": "SWISSHEPA-BOARD",
+              "title": "Swiss HePa scientific advisory board",
+              "year": 2026,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (ZH)",
+              "url": "https://www.swisshepa.org/ueber-uns/beirat/"
+            },
+            {
+              "source": "swisshepa_docs",
+              "type": "trial",
+              "nuc5": true,
+              "id": "NUC-5/PSC (EudraCT 2016-003367-19)",
+              "role": "investigator",
+              "title": "NUC-5/PSC (EudraCT 2016-003367-19): Swiss investigator (Dr. Falk norUDCA PSC phase 3)",
+              "year": 2019,
+              "psc_specific": true,
+              "swiss_contact": true,
+              "swiss_affiliation": "UniversitätsSpital Zürich, Klinik für Gastroenterologie und Hepatologie, Rämistrasse 100, 8091 Zürich",
+              "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_d686979c",
+          "name": "Benedetta Terziroli Beretta-Piccoli",
+          "name_variants": [
+            "Benedetta Terziroli Beretta-Piccoli"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": "benedetta.terziroli@hin.ch",
+          "phone": "+41 91 960 85 03",
+          "institution": "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+          "swiss_affiliations": [
+            "Epatocentro Ticino, Via Soldino 5, 6900 Lugano"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Member of the Swiss HePa scientific advisory board.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Scientific advisory board",
+              "level": "board",
+              "id": "SWISSHEPA-BOARD",
+              "title": "Swiss HePa scientific advisory board",
+              "year": 2026,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (TI)",
+              "url": "https://www.swisshepa.org/ueber-uns/beirat/"
+            },
+            {
+              "source": "swisshepa_docs",
+              "type": "trial",
+              "nuc5": true,
+              "id": "NUC-5/PSC (EudraCT 2016-003367-19)",
+              "role": "investigator",
+              "title": "NUC-5/PSC (EudraCT 2016-003367-19): Swiss investigator (Dr. Falk norUDCA PSC phase 3)",
+              "year": 2019,
+              "psc_specific": true,
+              "swiss_contact": true,
+              "swiss_affiliation": "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+              "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_f74a226d",
+          "name": "Andreas Kremer",
+          "name_variants": [
+            "Andreas Kremer"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": null,
+          "swiss_affiliations": [],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Member of the Swiss HePa scientific advisory board.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Scientific advisory board",
+              "level": "board",
+              "id": "SWISSHEPA-BOARD",
+              "title": "Swiss HePa scientific advisory board",
+              "year": 2026,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (ZH)",
+              "url": "https://www.swisshepa.org/ueber-uns/beirat/"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_c242ddc1",
+          "name": "Darius Moradpour",
+          "name_variants": [
+            "Darius Moradpour"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": null,
+          "swiss_affiliations": [],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Member of the Swiss HePa scientific advisory board.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Scientific advisory board",
+              "level": "board",
+              "id": "SWISSHEPA-BOARD",
+              "title": "Swiss HePa scientific advisory board",
+              "year": 2026,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (VD)",
+              "url": "https://www.swisshepa.org/ueber-uns/beirat/"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_fd6d5edc",
+          "name": "David Semela",
+          "name_variants": [
+            "David Semela"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Kantonsspital St. Gallen, Klinik für Gastroenterologie / Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen",
+          "swiss_affiliations": [
+            "Kantonsspital St. Gallen, Klinik für Gastroenterologie / Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named Swiss investigator of NUC-5/PSC (EudraCT 2016-003367-19) (Dr. Falk's NUC-5 PSC phase 3 trial) at Kantonsspital St. Gallen, Klinik für Gastroenterologie / Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "trial",
+              "nuc5": true,
+              "id": "NUC-5/PSC (EudraCT 2016-003367-19)",
+              "role": "investigator",
+              "title": "NUC-5/PSC (EudraCT 2016-003367-19): Swiss investigator (Dr. Falk norUDCA PSC phase 3)",
+              "year": 2019,
+              "psc_specific": true,
+              "swiss_contact": true,
+              "swiss_affiliation": "Kantonsspital St. Gallen, Klinik für Gastroenterologie / Hepatologie, Rorschacherstrasse 95, 9007 St. Gallen",
+              "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_c8ca0e59",
+          "name": "Giuseppe Murgia",
+          "name_variants": [
+            "Giuseppe Murgia"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Inselspital, UVCM Hepatology, Bauchzentrum INOA, 3010 Bern",
+          "swiss_affiliations": [
+            "Inselspital, UVCM Hepatology, Bauchzentrum INOA, 3010 Bern"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named Swiss investigator of NUC-5/PSC (EudraCT 2016-003367-19) (Dr. Falk's NUC-5 PSC phase 3 trial) at Inselspital, UVCM Hepatology, Bauchzentrum INOA, 3010 Bern.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "trial",
+              "nuc5": true,
+              "id": "NUC-5/PSC (EudraCT 2016-003367-19)",
+              "role": "investigator",
+              "title": "NUC-5/PSC (EudraCT 2016-003367-19): Swiss investigator (Dr. Falk norUDCA PSC phase 3)",
+              "year": 2019,
+              "psc_specific": true,
+              "swiss_contact": true,
+              "swiss_affiliation": "Inselspital, UVCM Hepatology, Bauchzentrum INOA, 3010 Bern",
+              "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_2d364b37",
+          "name": "Markus Heim",
+          "name_variants": [
+            "Markus Heim"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": "markus.heim@clarunis.ch",
+          "phone": "+41 61 265 25 25",
+          "institution": "Universitätsspital Basel, Petersgraben 4, 4031 Basel",
+          "swiss_affiliations": [
+            "Universitätsspital Basel, Petersgraben 4, 4031 Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named Swiss investigator of NUC-5/PSC (EudraCT 2016-003367-19) (Dr. Falk's NUC-5 PSC phase 3 trial) at Universitätsspital Basel, Petersgraben 4, 4031 Basel.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "trial",
+              "nuc5": true,
+              "id": "NUC-5/PSC (EudraCT 2016-003367-19)",
+              "role": "investigator",
+              "title": "NUC-5/PSC (EudraCT 2016-003367-19): Swiss investigator (Dr. Falk norUDCA PSC phase 3)",
+              "year": 2019,
+              "psc_specific": true,
+              "swiss_contact": true,
+              "swiss_affiliation": "Universitätsspital Basel, Petersgraben 4, 4031 Basel",
+              "url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+            }
+          ]
+        },
+        {
+          "silver_id": "swisshepa_docs:PERSON_d708b6ce",
+          "name": "Peter Schemmer",
+          "name_variants": [
+            "Peter Schemmer"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": null,
+          "swiss_affiliations": [],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Member of the Swiss HePa scientific advisory board.",
+          "evidence": [
+            {
+              "source": "swisshepa_docs",
+              "type": "society_role",
+              "organisation": "Swiss HePa",
+              "role": "Scientific advisory board",
+              "level": "board",
+              "id": "SWISSHEPA-BOARD",
+              "title": "Swiss HePa scientific advisory board",
+              "year": 2026,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (BE)",
+              "url": "https://www.swisshepa.org/ueber-uns/beirat/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

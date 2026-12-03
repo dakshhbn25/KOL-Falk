@@ -1,0 +1,1405 @@
+{
+  "summary": {
+    "kols": 86,
+    "claims_checked": 576,
+    "claims_failed": 2,
+    "pass_rate": 0.997,
+    "kols_with_any_failure": 2,
+    "not_recheckable_source_replaced": 80,
+    "problem_types": {
+      "team_page: matched_line_not_on_page": 1,
+      "profile_page: name_not_on_page": 1
+    }
+  },
+  "kols": [
+    {
+      "kol_id": "KOL_001",
+      "name": "Benedetta Terziroli Beretta-Piccoli",
+      "tier": "confirmed",
+      "checks": 23,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker How do I start and maintain immunosuppression in autoimmune ",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_002",
+      "name": "Andreas E Kremer",
+      "tier": "confirmed",
+      "checks": 31,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Gilead Sciences Switzerland Sàrl: Managing P",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Presentation of the Swiss Rare Liver Network",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Managing Cholestatic Pruritus in 2026: Where Do IBATs Fit?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Ipsen Pharma Schweiz GmbH: Seeing the Unseen",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology oral presentations II",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_003",
+      "name": "Gerhard Rogler",
+      "tier": "confirmed",
+      "checks": 21,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Legacy drugs and their place in current IBD treatment",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair IBD oral presentations",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_004",
+      "name": "Stephan R Vavricka",
+      "tier": "confirmed",
+      "checks": 20,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_005",
+      "name": "David Semela",
+      "tier": "confirmed",
+      "checks": 20,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair New Challenges in Hepatology",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair SGG-SASL-SVEP Joint Session -  Best in Science, Practice and",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker MASLD: What are the most efficient lifestyle advices?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_006",
+      "name": "Andreas Cerny",
+      "tier": "confirmed",
+      "checks": 23,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_007",
+      "name": "Andreas Nydegger",
+      "tier": "confirmed",
+      "checks": 12,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_008",
+      "name": "Annalisa Berzigotti",
+      "tier": "confirmed",
+      "checks": 15,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair SGG-SASL-SVEP Joint Session - Cancer screening and surveilla",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Clinical research in liver disease: from clinical reasoning ",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology Hot Topics 2026",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_009",
+      "name": "Beat Müllhaupt",
+      "tier": "confirmed",
+      "checks": 12,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology Hot Topics 2026",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Tour de Suisse 2026 - Tips and tricks for daily clinical pra",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_010",
+      "name": "Joachim C. Mertens",
+      "tier": "confirmed",
+      "checks": 9,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_011",
+      "name": "Michael Scharl",
+      "tier": "confirmed",
+      "checks": 11,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker When could fecal transplantation be appropriate in IBD?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_012",
+      "name": "Valerie A McLin",
+      "tier": "confirmed",
+      "checks": 13,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Ipsen Pharma Schweiz GmbH: Seeing the Unseen",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_013",
+      "name": "Christiane Sokollik",
+      "tier": "confirmed",
+      "checks": 8,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_014",
+      "name": "Jean-Louis Frossard",
+      "tier": "confirmed",
+      "checks": 10,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Gastroenterology Update 2026",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Tour de Suisse 2026 - Tips and tricks for daily clinical pra",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_015",
+      "name": "Klaas Heyland",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_016",
+      "name": "Magdalena Filipowicz Sinnreich",
+      "tier": "confirmed",
+      "checks": 9,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology oral presentations II",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_017",
+      "name": "Markus H Heim",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair SGG-SASL-SVEP Joint Session - Cancer screening and surveilla",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair SGG-SASL-SVEP Joint Session -  Best in Science, Practice and",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_018",
+      "name": "Mirjam Kolev",
+      "tier": "confirmed",
+      "checks": 14,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_019",
+      "name": "Andrea De Gottardi",
+      "tier": "confirmed",
+      "checks": 17,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Rare Liver Diseases Session",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_020",
+      "name": "Björn Becker",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_021",
+      "name": "Carsten Posovszky",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_022",
+      "name": "Christian Mottet",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 1,
+      "problems": [
+        {
+          "kind": "team_page",
+          "claim": "head_or_director: Head physician, gastroenterology, Hôpital du Valais, Sion (a",
+          "url": "https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/mottet-christian-7601000065902",
+          "ok": false,
+          "problem": "matched_line_not_on_page"
+        }
+      ],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_023",
+      "name": "Christine Bernsmeier",
+      "tier": "confirmed",
+      "checks": 13,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology oral presentations I",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_024",
+      "name": "Christoph Jüngst",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_025",
+      "name": "Felix Stickel",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_026",
+      "name": "Frank Seibold",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_027",
+      "name": "Franziska Righini-Grunder",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_028",
+      "name": "Michael Fried",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_029",
+      "name": "Montserrat Fraga Christinet",
+      "tier": "confirmed",
+      "checks": 11,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair New Challenges in Hepatology",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Gilead Sciences Switzerland Sàrl: Managing P",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "presenter Pharmacological effects of edoxaban and apixaban in patients",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Therapy of Wilsons disease: How do I choose and dose the dru",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_030",
+      "name": "Raoul I Furlano",
+      "tier": "confirmed",
+      "checks": 4,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_031",
+      "name": "Giulia Magini",
+      "tier": "confirmed",
+      "checks": 9,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_032",
+      "name": "Guido Stirnimann",
+      "tier": "confirmed",
+      "checks": 16,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_033",
+      "name": "Jean-François Dufour",
+      "tier": "confirmed",
+      "checks": 7,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_034",
+      "name": "Luc Biedermann",
+      "tier": "confirmed",
+      "checks": 8,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Johnson&Johnson: Maintenance Matters: From D",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Takeda Pharma AG: IBD in 2026: What’s the Ve",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_035",
+      "name": "Maria Gabriela Delgado",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_036",
+      "name": "Nasser Semmo",
+      "tier": "confirmed",
+      "checks": 7,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Hepatitis D: how to treat and for how long?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_037",
+      "name": "Simon Brunner",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_038",
+      "name": "Antonio Galante",
+      "tier": "confirmed",
+      "checks": 8,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_039",
+      "name": "Fahim Ebrahimi",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_040",
+      "name": "Jan Borovicka",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Endoscopy II - POEM - Third space endoscopy: meet the expert",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_041",
+      "name": "Sena Bluemel",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 1,
+      "problems": [
+        {
+          "kind": "profile_page",
+          "claim": "senior_staff Named on a cited profile page: PD Dr. med. Sena Blümel - Lei",
+          "url": "https://www.usz.ch/team/sena-bluemel/",
+          "ok": false,
+          "problem": "name_not_on_page"
+        }
+      ],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_042",
+      "name": "Stephan Brand",
+      "tier": "confirmed",
+      "checks": 7,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Eli Lilly: The patient in front of you: real",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair IBD: meet the experts (sponsored by Abbvie, Johnson&Johnson,",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_043",
+      "name": "Susana Gomes Rodrigues",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_044",
+      "name": "Thomas Greuter",
+      "tier": "confirmed",
+      "checks": 9,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Urgency and incontinence in IBD",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Early Bird Symposium MSD: Precision Begins Early – Gastroent",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium AbbVie: Ultrasound-Guided Therapy Decision i",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_045",
+      "name": "Adriana Baserga",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_046",
+      "name": "Alain Schoepfer",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Inflammatory Bowel Disease",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Management of postoperative patients with IBD",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "presenter Dupilumab is effective and safe in refractory patients with ",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Sanofi-Aventis (Schweiz) AG: EoE: Targeted t",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker How do I dilate esophageal stenosis in EOE?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_047",
+      "name": "Andrew Macpherson",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Gastroenterology Update 2026",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_048",
+      "name": "Beat Helbling",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_049",
+      "name": "Christoph Matter",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_050",
+      "name": "Christoph Schlag",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Endoscopy I - Interventional EUS: meet the experts (sponsore",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker EUS biliary drainage - the end of ERCP?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker How do I do a colo-enterostomy?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_051",
+      "name": "Darius Moradpour",
+      "tier": "confirmed",
+      "checks": 8,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Hepatitis E",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Hepatology oral presentations I",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_052",
+      "name": "Felix Brunner",
+      "tier": "confirmed",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_053",
+      "name": "Florian Bihl",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_054",
+      "name": "Francesco Negro",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_055",
+      "name": "Henriette Sophie Heinrich",
+      "tier": "confirmed",
+      "checks": 4,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker POEM",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Gastroenterology oral presentations",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Young Gastroenterologists",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_056",
+      "name": "Isabelle Panne",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_057",
+      "name": "Joana Vieira Barbosa",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_058",
+      "name": "Laurent Spahr",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_059",
+      "name": "Massimo Leo",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_060",
+      "name": "Michael Sulz",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_061",
+      "name": "Nicolas Goossens",
+      "tier": "confirmed",
+      "checks": 12,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Rare Liver Diseases Session",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_062",
+      "name": "Niklas Krupka",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_063",
+      "name": "Petr Hrúz",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair IBD: meet the experts (sponsored by Abbvie, Johnson&Johnson,",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_064",
+      "name": "Pierre Michetti",
+      "tier": "confirmed",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Johnson&Johnson: Maintenance Matters: From D",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_065",
+      "name": "Reiner Wiest",
+      "tier": "confirmed",
+      "checks": 5,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker EUS-directed biliary drainage",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Endoscopy II - POEM - Third space endoscopy: meet the expert",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Gastroenterology Prize 2026",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Management of pancreatic cysts",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "presenter Intestinal barrier (IB) dysfunction assessed by confocal las",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_066",
+      "name": "Sebastian Zeissig",
+      "tier": "confirmed",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Inflammatory Bowel Disease",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker The IBDome",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Eli Lilly: The patient in front of you: real",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "presenter Upadacitinib Achieves High Rates Of Symptomatic Remission In",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium AbbVie: Ultrasound-Guided Therapy Decision i",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "chair Gastroenterology oral presentations",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_067",
+      "name": "Sébastien Godat",
+      "tier": "confirmed",
+      "checks": 7,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Pancreatic neuroendocrine tumors: management and prognosis",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker How do I do hepaticgastrostomy?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_068",
+      "name": "Thomas Kuntzen",
+      "tier": "confirmed",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_069",
+      "name": "Pascal Juillerat",
+      "tier": "probable",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Takeda Pharma AG: IBD in 2026: What’s the Ve",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_070",
+      "name": "Christian P Braegger",
+      "tier": "probable",
+      "checks": 6,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_071",
+      "name": "Bernhard Morell",
+      "tier": "probable",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_072",
+      "name": "Daniela Denier",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_073",
+      "name": "Nathalie Rock",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_074",
+      "name": "Remus Frei",
+      "tier": "probable",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_075",
+      "name": "Samuel Truniger",
+      "tier": "probable",
+      "checks": 2,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "presenter The novel anti-integrin αvβ6 autoantibodies show high diagno",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_076",
+      "name": "Solange Bresson-Hadni",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_077",
+      "name": "Sophie Restellini",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Takeda Pharma AG: IBD in 2026: What’s the Ve",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium AbbVie: Ultrasound-Guided Therapy Decision i",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_078",
+      "name": "Daniel Pohl",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Functional Gastroenterology - simultaneous interpreting into",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker How do I diagnose and treat functional dyspepsia?",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_079",
+      "name": "Emanuel Burri",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Endoscopy I - Interventional EUS: meet the experts (sponsore",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_080",
+      "name": "Irina Bergamin",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair Abdominal Sonography Course (SGUM accreditated, separate ins",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_081",
+      "name": "Jan Hendrik Niess",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "chair IBD oral presentations",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        },
+        {
+          "kind": "congress_role",
+          "claim": "speaker Innovative Therapieansätze bei IBD",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_082",
+      "name": "Jeanine Wakim El-Khoury",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Lunch Symposium Schwabe Pharma: “Functional Dyspepsia and IB",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    },
+    {
+      "kol_id": "KOL_083",
+      "name": "Jon-Duri Senn",
+      "tier": "probable",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_084",
+      "name": "Marcello Orlandi",
+      "tier": "probable",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_085",
+      "name": "Thai Nguyen-Tang",
+      "tier": "probable",
+      "checks": 3,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": []
+    },
+    {
+      "kol_id": "KOL_086",
+      "name": "Valeria Schindler",
+      "tier": "probable",
+      "checks": 1,
+      "failed": 0,
+      "problems": [],
+      "not_recheckable": [
+        {
+          "kind": "congress_role",
+          "claim": "speaker Disorders of Gut-Brain Interaction for the exam",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "ok": false,
+          "problem": "page_now_shows_a_newer_edition"
+        }
+      ]
+    }
+  ]
+}

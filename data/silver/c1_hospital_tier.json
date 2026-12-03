@@ -1,0 +1,1612 @@
+{
+  "dimension": "c1_hospital_tier",
+  "sections": {
+    "hospital_tier": {
+      "source": "hospital_tier",
+      "from": "inputs hospitals + bronze bag_hospitals + bronze hospital_websites",
+      "record_count": 40,
+      "hospitals": {
+        "HOS_001": {
+          "hospital_id": "HOS_001",
+          "name": "Universitätsspital Zürich (USZ)",
+          "institution_type": "University / tertiary hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": 1017195,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": true,
+          "laboratory": true,
+          "url": "https://www.usz.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "university hospital zurich",
+            "universitatsspital zurich",
+            "usz",
+            "hospital universitaire de zurich"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Universitätsspital Zürich)",
+          "annual_outpatients_workbook": 700000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_002": {
+          "hospital_id": "HOS_002",
+          "name": "Universitätsspital Basel / Clarunis",
+          "institution_type": "University / tertiary hospital",
+          "city": "Basel",
+          "canton": "BS",
+          "annual_outpatients": 671562,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://clarunis.ch/en/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "clarunis",
+            "university hospital basel",
+            "universitatsspital basel",
+            "universitares bauchzentrum"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Universitätsspital Basel)",
+          "annual_outpatients_workbook": 400000,
+          "flags_not_scored_unverified": [
+            "laboratory"
+          ]
+        },
+        "HOS_003": {
+          "hospital_id": "HOS_003",
+          "name": "Inselspital Bern (Universitätsspital Bern)",
+          "institution_type": "University / tertiary hospital",
+          "city": "Bern",
+          "canton": "BE",
+          "annual_outpatients": 803653,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": true,
+          "laboratory": true,
+          "url": "https://www.insel.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "inselspital",
+            "bern university hospital",
+            "university hospital bern",
+            "universitatsspital bern"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Insel Gruppe AG (universitär))",
+          "annual_outpatients_workbook": 620000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_004": {
+          "hospital_id": "HOS_004",
+          "name": "Hôpitaux Universitaires de Genève (HUG)",
+          "institution_type": "University / tertiary hospital",
+          "city": "Geneva",
+          "canton": "GE",
+          "annual_outpatients": 1198384,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": true,
+          "laboratory": true,
+          "url": "https://www.hug.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "hopitaux universitaires de geneve",
+            "university hospitals geneva",
+            "university hospital geneva",
+            "hopital universitaire de geneve",
+            "hug"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Les Hôpitaux Universitaires de Genève HUG)",
+          "annual_outpatients_workbook": 590000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_005": {
+          "hospital_id": "HOS_005",
+          "name": "Centre Hospitalier Universitaire Vaudois (CHUV)",
+          "institution_type": "University / tertiary hospital",
+          "city": "Lausanne",
+          "canton": "VD",
+          "annual_outpatients": 1323492,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.chuv.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "centre hospitalier universitaire vaudois",
+            "chuv",
+            "university hospital lausanne",
+            "bugnon 44"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (CHUV Centre Hospitalier Universitaire Vaudois)",
+          "annual_outpatients_workbook": 500000,
+          "flags_not_scored_unverified": [
+            "ercp"
+          ]
+        },
+        "HOS_006": {
+          "hospital_id": "HOS_006",
+          "name": "Kantonsspital St. Gallen / HOCH Health Ostschweiz",
+          "institution_type": "Cantonal / public hospital",
+          "city": "St. Gallen",
+          "canton": "SG",
+          "annual_outpatients": 602114,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.h-och.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "kantonsspital st. gallen",
+            "kantonsspital st gallen",
+            "kantonsspital st.gallen",
+            "hoch health"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital St. Gallen)",
+          "annual_outpatients_workbook": 220000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_007": {
+          "hospital_id": "HOS_007",
+          "name": "Epatocentro Ticino",
+          "institution_type": "Private hospital",
+          "city": "Lugano",
+          "canton": "TI",
+          "annual_outpatients": 40000,
+          "hepatology_dept": true,
+          "gi_ibd_dept": false,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.epatocentro.ch/en",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "epatocentro"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_008": {
+          "hospital_id": "HOS_008",
+          "name": "Hirslanden Group (HQ)",
+          "institution_type": "Private hospital",
+          "city": "Multiple",
+          "canton": "ZH",
+          "annual_outpatients": 250000,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": true,
+          "laboratory": true,
+          "url": "https://www.hirslanden.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_009": {
+          "hospital_id": "HOS_009",
+          "name": "GastroZentrum Hirslanden (Zurich)",
+          "institution_type": "Private hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": 30000,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.hirslanden.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_010": {
+          "hospital_id": "HOS_010",
+          "name": "Luzerner Kantonsspital (LUKS)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Luzern",
+          "canton": "LU",
+          "annual_outpatients": 617853,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.luks.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "luzerner kantonsspital",
+            "luks"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (LUKS Spitalbetriebe AG)",
+          "annual_outpatients_workbook": 200000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_011": {
+          "hospital_id": "HOS_011",
+          "name": "Kantonsspital Winterthur (KSW)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Winterthur",
+          "canton": "ZH",
+          "annual_outpatients": 451714,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.ksw.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "kantonsspital winterthur"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Winterthur)",
+          "annual_outpatients_workbook": 140000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_012": {
+          "hospital_id": "HOS_012",
+          "name": "Ente Ospedaliero Cantonale (EOC)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Lugano",
+          "canton": "TI",
+          "annual_outpatients": 928003,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.eoc.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "ente ospedaliero cantonale"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (EOC Ente ospedaliero cantonale)",
+          "annual_outpatients_workbook": 180000,
+          "flags_not_scored_unverified": [
+            "ercp"
+          ]
+        },
+        "HOS_013": {
+          "hospital_id": "HOS_013",
+          "name": "Kantonsspital Aarau (KSA)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Aarau",
+          "canton": "AG",
+          "annual_outpatients": 666212,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.ksa.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "kantonsspital aarau"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Aarau AG)",
+          "annual_outpatients_workbook": 160000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_014": {
+          "hospital_id": "HOS_014",
+          "name": "Lindenhofspital",
+          "institution_type": "Private hospital",
+          "city": "Bern",
+          "canton": "BE",
+          "annual_outpatients": 232248,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.lindenhofgruppe.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "lindenhof"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Lindenhofgruppe AG)",
+          "annual_outpatients_workbook": 25000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_015": {
+          "hospital_id": "HOS_015",
+          "name": "Kantonsspital Baselland (KSBL)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Liestal",
+          "canton": "BL",
+          "annual_outpatients": 342632,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.ksbl.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "kantonsspital baselland"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Baselland)",
+          "annual_outpatients_workbook": 130000,
+          "flags_not_scored_unverified": [
+            "ercp"
+          ]
+        },
+        "HOS_016": {
+          "hospital_id": "HOS_016",
+          "name": "Kantonsspital Graubünden (KSGR)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Chur",
+          "canton": "GR",
+          "annual_outpatients": 318873,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.ksgr.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "kantonsspital graubunden"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Graubünden)",
+          "annual_outpatients_workbook": 120000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_017": {
+          "hospital_id": "HOS_017",
+          "name": "Réseau hospitalier neuchâtelois (RHNe)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Neuchatel",
+          "canton": "NE",
+          "annual_outpatients": 392011,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.rhne.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "reseau hospitalier neuchatelois",
+            "rhne"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Réseau hospitalier neuchâtelois RHNe)",
+          "annual_outpatients_workbook": 80000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_018": {
+          "hospital_id": "HOS_018",
+          "name": "Solothurner Spitäler AG (soH)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Solothurn",
+          "canton": "SO",
+          "annual_outpatients": 574199,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.solothurnerspitaeler.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "solothurner spitaler"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Solothurner Spitäler AG)",
+          "annual_outpatients_workbook": 110000,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_019": {
+          "hospital_id": "HOS_019",
+          "name": "Hirslanden Klinik im Park",
+          "institution_type": "Private hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": 48424,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.hirslanden.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "klinik im park"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Klinik Im Park)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_020": {
+          "hospital_id": "HOS_020",
+          "name": "GastroPraxis Enge",
+          "institution_type": "Private hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://gastropraxis-enge.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "gastropraxis enge"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_021": {
+          "hospital_id": "HOS_021",
+          "name": "Privatklinik Bethanien Zürich",
+          "institution_type": "Private hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": 18525,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.swissmedical.net/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "bethanien"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (GSMN Schweiz AG - Privatklinik Bethanien)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_022": {
+          "hospital_id": "HOS_022",
+          "name": "Hôpital du Valais, Centre Hospitalier du Valais Romand (CHVR)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Sion",
+          "canton": "VS",
+          "annual_outpatients": 602130,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.hopitalduvalais.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "hopital du valais",
+            "centre hospitalier du valais"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Hôpital du Valais)",
+          "annual_outpatients_workbook": 670300,
+          "flags_not_scored_unverified": [
+            "ercp",
+            "laboratory"
+          ]
+        },
+        "HOS_023": {
+          "hospital_id": "HOS_023",
+          "name": "Zentrum für Gastroenterologie und Hepatologie (ZGH)",
+          "institution_type": "Private hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://zgh.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "zgh"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_024": {
+          "hospital_id": "HOS_024",
+          "name": "Kantonsspital Münsterlingen / Spital Thurgau",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Münsterlingen",
+          "canton": "TG",
+          "annual_outpatients": 573152,
+          "hepatology_dept": false,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.stgag.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Spital Thurgau AG)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": [
+            "hepatology"
+          ]
+        },
+        "HOS_025": {
+          "hospital_id": "HOS_025",
+          "name": "Praxis Dr. med. Oneta Carl",
+          "institution_type": "Private hospital",
+          "city": "Winterthur",
+          "canton": "ZH",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.oneta.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_027": {
+          "hospital_id": "HOS_027",
+          "name": "Sanacare Studio Medico Lugano",
+          "institution_type": "Private hospital",
+          "city": "Lugano",
+          "canton": "TI",
+          "annual_outpatients": null,
+          "hepatology_dept": false,
+          "gi_ibd_dept": false,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.sanacare.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "sanacare"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_028": {
+          "hospital_id": "HOS_028",
+          "name": "Cabinet R30, Gastroentérologie & Hépatologie",
+          "institution_type": "Private hospital",
+          "city": "Lausanne",
+          "canton": "VD",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://gastroenterologie-r30.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "cabinet de gastroenterologie r30",
+            "gastroenterologie-r30"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_029": {
+          "hospital_id": "HOS_029",
+          "name": "IBD Zentrum Solothurn / Gastrozentrum Obach",
+          "institution_type": "Private hospital",
+          "city": "Solothurn",
+          "canton": "SO",
+          "annual_outpatients": 3124,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.gastrozentrum-obach.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "gastrozentrum obach",
+            "ibd zentrum solothurn"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (SMN - Privatklinik Obach)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_030": {
+          "hospital_id": "HOS_030",
+          "name": "Die Bauchpraxis, Baden",
+          "institution_type": "Private hospital",
+          "city": "Baden",
+          "canton": "AG",
+          "annual_outpatients": null,
+          "hepatology_dept": false,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://diebauchpraxis.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_031": {
+          "hospital_id": "HOS_031",
+          "name": "SRO AG Spital Langenthal",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Langenthal",
+          "canton": "BE",
+          "annual_outpatients": 261411,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.sro.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (SRO AG)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_032": {
+          "hospital_id": "HOS_032",
+          "name": "Hirslanden Clinique Cecil",
+          "institution_type": "Private hospital",
+          "city": "Lausanne",
+          "canton": "VD",
+          "annual_outpatients": 40705,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.hirslanden.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "clinique cecil"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique Cecil)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_033": {
+          "hospital_id": "HOS_033",
+          "name": "Hirslanden Clinique Bois-Cerf",
+          "institution_type": "Private hospital",
+          "city": "Lausanne",
+          "canton": "VD",
+          "annual_outpatients": 73721,
+          "hepatology_dept": false,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.hirslanden.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique Bois-Cerf)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_034": {
+          "hospital_id": "HOS_034",
+          "name": "Hirslanden Clinique La Colline",
+          "institution_type": "Private hospital",
+          "city": "Geneva",
+          "canton": "GE",
+          "annual_outpatients": 8444,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.hirslanden.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "la colline"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique la Colline)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_035": {
+          "hospital_id": "HOS_035",
+          "name": "Hirslanden Klinik St. Anna",
+          "institution_type": "Private hospital",
+          "city": "Luzern",
+          "canton": "LU",
+          "annual_outpatients": 114220,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.hirslanden.ch",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "klinik st. anna",
+            "st. anna"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Hirslanden Klinik St. Anna AG)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_036": {
+          "hospital_id": "HOS_036",
+          "name": "Ospedale Regionale di Lugano, Civico (EOC)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Lugano",
+          "canton": "TI",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.eoc.ch",
+          "duplicate_of": null,
+          "parent": "HOS_012",
+          "match": [
+            "ospedale regionale di lugano",
+            "civico"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_037": {
+          "hospital_id": "HOS_037",
+          "name": "Ospedale Regionale di Locarno, La Carità (EOC)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Locarno",
+          "canton": "TI",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.eoc.ch/",
+          "duplicate_of": null,
+          "parent": "HOS_012",
+          "match": [
+            "ospedale regionale di locarno"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_038": {
+          "hospital_id": "HOS_038",
+          "name": "Ospedale Regionale di Mendrisio, Beata Vergine (EOC)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Mendrisio",
+          "canton": "TI",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.eoc.ch/",
+          "duplicate_of": null,
+          "parent": "HOS_012",
+          "match": [
+            "ospedale regionale di mendrisio"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [
+            "ercp"
+          ]
+        },
+        "HOS_039": {
+          "hospital_id": "HOS_039",
+          "name": "Ospedale Regionale di Bellinzona, San Giovanni (EOC)",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Bellinzona",
+          "canton": "TI",
+          "annual_outpatients": null,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": true,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.eoc.ch",
+          "duplicate_of": null,
+          "parent": "HOS_012",
+          "match": [
+            "ospedale regionale di bellinzona"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": []
+        },
+        "HOS_040": {
+          "hospital_id": "HOS_040",
+          "name": "Clinica Moncucco (Gruppo Ospedaliero Moncucco)",
+          "institution_type": "Private hospital",
+          "city": "Lugano",
+          "canton": "TI",
+          "annual_outpatients": 150548,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": true,
+          "url": "https://www.moncucco.ch/",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "moncucco"
+          ],
+          "source": "curated_workbook",
+          "footfall_source": "BAG 2024 outpatient consultations (Gruppo ospedaliero Moncucco)",
+          "annual_outpatients_workbook": null,
+          "flags_not_scored_unverified": []
+        },
+        "HOS_P01": {
+          "hospital_id": "HOS_P01",
+          "name": "Stadtspital Zürich",
+          "institution_type": "Cantonal / public hospital",
+          "city": "Zurich",
+          "canton": "ZH",
+          "annual_outpatients": 359494,
+          "hepatology_dept": true,
+          "gi_ibd_dept": true,
+          "ercp_facility": false,
+          "liver_transplant": false,
+          "laboratory": false,
+          "url": "https://www.stadt-zuerich.ch/stadtspital",
+          "duplicate_of": null,
+          "parent": null,
+          "match": [
+            "stadtspital zurich",
+            "stadtspital triemli"
+          ],
+          "source": "public (BAG 2024 type K112, municipal hospital; gastro/hepatology department page confirmed)",
+          "footfall_source": "BAG 2024 outpatient consultations (Stadtspital Zürich)",
+          "annual_outpatients_workbook": null
+        }
+      },
+      "rules": {
+        "source": "Scoring Guide, PART A: Hospital commercial tiering (4 dimensions, max 12 points)",
+        "footfall": {
+          "high_min": 400000,
+          "medium_min": 100000,
+          "unknown_points": 1
+        },
+        "institution_type_points": {
+          "University / tertiary hospital": 3,
+          "Cantonal / public hospital": 2,
+          "Private hospital": 1
+        },
+        "canton_points": {
+          "high": {
+            "cantons": [
+              "ZH",
+              "BE",
+              "VD",
+              "GE",
+              "BS"
+            ],
+            "points": 3
+          },
+          "mid": {
+            "cantons": [
+              "AG",
+              "SG",
+              "LU",
+              "TI"
+            ],
+            "points": 2
+          },
+          "default": 1
+        },
+        "tier_cutoffs": {
+          "tier1_min": 10,
+          "tier2_min": 7
+        },
+        "private_without_full_infrastructure_cap_tier": 3,
+        "c1_points_by_tier": {
+          "1": 3,
+          "2": 2,
+          "3": 1
+        },
+        "footfall_basis": "bag_public",
+        "footfall_basis_note": "bag_public = federal BAG open-data outpatient consultations where the BAG institution is the hospital (workbook estimate otherwise); workbook_estimate = the client workbook's unverified estimates only. BAG counts consultations (visits), which run roughly 2-4x higher than patient counts, so more hospitals reach the 400k Tier-1 footfall threshold.",
+        "infrastructure_flag_basis": "verified_only",
+        "infrastructure_flag_note": "verified_only = a workbook 'Yes' (hepatology, GI/IBD, ERCP, laboratory) counts only if a public page of the hospital confirms it (data/bronze/hospital_websites.json) or, for hepatology/GI, the hospital's gastro/hepatology team page was scraped. Unconfirmed flags are kept in the data but not scored. workbook = trust all workbook flags."
+      },
+      "scored": {
+        "HOS_001": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 3,
+            "canton": 3
+          },
+          "total_of_12": 12,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Universitätsspital Zürich)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_002": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 2,
+            "institution_type": 3,
+            "canton": 3
+          },
+          "total_of_12": 11,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Universitätsspital Basel)",
+          "flags_not_scored_unverified": [
+            "laboratory"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_003": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 3,
+            "canton": 3
+          },
+          "total_of_12": 12,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Insel Gruppe AG (universitär))",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_004": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 3,
+            "canton": 3
+          },
+          "total_of_12": 12,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Les Hôpitaux Universitaires de Genève HUG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_005": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 2,
+            "institution_type": 3,
+            "canton": 3
+          },
+          "total_of_12": 11,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (CHUV Centre Hospitalier Universitaire Vaudois)",
+          "flags_not_scored_unverified": [
+            "ercp"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_006": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 10,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital St. Gallen)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_007": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 1,
+            "institution_type": 1,
+            "canton": 2
+          },
+          "total_of_12": 5,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_008": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 9,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_009": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_010": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 10,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (LUKS Spitalbetriebe AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_011": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 3
+          },
+          "total_of_12": 11,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Winterthur)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_012": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 9,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (EOC Ente ospedaliero cantonale)",
+          "flags_not_scored_unverified": [
+            "ercp"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_013": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 10,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Aarau AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_014": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 9,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Lindenhofgruppe AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_015": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Baselland)",
+          "flags_not_scored_unverified": [
+            "ercp"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_016": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Kantonsspital Graubünden)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_017": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Réseau hospitalier neuchâtelois RHNe)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_018": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 9,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Solothurner Spitäler AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_019": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Klinik Im Park)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_020": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_021": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (GSMN Schweiz AG - Privatklinik Bethanien)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_022": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Hôpital du Valais)",
+          "flags_not_scored_unverified": [
+            "ercp",
+            "laboratory"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_023": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_024": {
+          "points": {
+            "footfall": 3,
+            "infrastructure": 1,
+            "institution_type": 2,
+            "canton": 1
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Spital Thurgau AG)",
+          "flags_not_scored_unverified": [
+            "hepatology"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_025": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_027": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 1,
+            "institution_type": 1,
+            "canton": 2
+          },
+          "total_of_12": 5,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_028": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_029": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 1
+          },
+          "total_of_12": 5,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (SMN - Privatklinik Obach)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_030": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 1,
+            "institution_type": 1,
+            "canton": 2
+          },
+          "total_of_12": 5,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_031": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 3
+          },
+          "total_of_12": 10,
+          "tier": 1,
+          "c1_points": 3,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (SRO AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_032": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique Cecil)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_033": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 1,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 6,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique Bois-Cerf)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_034": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 3,
+            "institution_type": 1,
+            "canton": 3
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Clinique la Colline)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_035": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 3,
+            "institution_type": 1,
+            "canton": 2
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Hirslanden Klinik St. Anna AG)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_036": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_037": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_038": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 7,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [
+            "ercp"
+          ],
+          "private_cap_applied": false
+        },
+        "HOS_039": {
+          "points": {
+            "footfall": 1,
+            "infrastructure": 3,
+            "institution_type": 2,
+            "canton": 2
+          },
+          "total_of_12": 8,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": true,
+          "footfall_source": "workbook_estimate_unverified",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        },
+        "HOS_040": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 2,
+            "institution_type": 1,
+            "canton": 2
+          },
+          "total_of_12": 7,
+          "tier": 3,
+          "c1_points": 1,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Gruppo ospedaliero Moncucco)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": true
+        },
+        "HOS_P01": {
+          "points": {
+            "footfall": 2,
+            "infrastructure": 2,
+            "institution_type": 2,
+            "canton": 3
+          },
+          "total_of_12": 9,
+          "tier": 2,
+          "c1_points": 2,
+          "footfall_unknown": false,
+          "footfall_source": "BAG 2024 outpatient consultations (Stadtspital Zürich)",
+          "flags_not_scored_unverified": [],
+          "private_cap_applied": false
+        }
+      }
+    }
+  }
+}

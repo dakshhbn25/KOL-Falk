@@ -1,0 +1,212 @@
+{
+  "dimension": "n2_easl",
+  "sections": {
+    "easl": {
+      "source": "easl",
+      "from": "bronze easl",
+      "stats": {
+        "mentions": 5,
+        "people_in_source": 5,
+        "kept": 5,
+        "dropped": {},
+        "by_specialty": {
+          "unclassified": 5
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "easl:PERSON_2c084779",
+          "name": "Annalisa Berzigotti",
+          "name_variants": [
+            "Annalisa Berzigotti"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Switzerland (EASL leadership page)",
+          "swiss_affiliations": [
+            "Switzerland (EASL leadership page)"
+          ],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named on the EASL leadership page as a Switzerland-based Journal of Hepatology Editorial Team - Co-editors.",
+          "evidence": [
+            {
+              "source": "easl",
+              "type": "society_role",
+              "organisation": "EASL",
+              "role": "Journal of Hepatology Editorial Team - Co-editors",
+              "level": "committee_or_editorial",
+              "id": "EASL-LEADERSHIP",
+              "title": "EASL: Journal of Hepatology Editorial Team - Co-editors",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (EASL leadership page)",
+              "url": "https://easl.eu/about-us/leadership-governance"
+            }
+          ]
+        },
+        {
+          "silver_id": "easl:PERSON_59a2816d",
+          "name": "Elise Dumas",
+          "name_variants": [
+            "Elise Dumas"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Switzerland (EASL leadership page)",
+          "swiss_affiliations": [
+            "Switzerland (EASL leadership page)"
+          ],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named on the EASL leadership page as a Switzerland-based Journal of Hepatology Editorial Team - Specialist Consultants.",
+          "evidence": [
+            {
+              "source": "easl",
+              "type": "society_role",
+              "organisation": "EASL",
+              "role": "Journal of Hepatology Editorial Team - Specialist Consultants",
+              "level": "committee_or_editorial",
+              "id": "EASL-LEADERSHIP",
+              "title": "EASL: Journal of Hepatology Editorial Team - Specialist Consultants",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (EASL leadership page)",
+              "url": "https://easl.eu/about-us/leadership-governance"
+            }
+          ]
+        },
+        {
+          "silver_id": "easl:PERSON_4f3daebf",
+          "name": "Miquel Serra-Burriel",
+          "name_variants": [
+            "Miquel Serra-Burriel"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Switzerland (EASL leadership page)",
+          "swiss_affiliations": [
+            "Switzerland (EASL leadership page)"
+          ],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named on the EASL leadership page as a Switzerland-based JHEP Reports Editorial Team - AI Associate Editors.",
+          "evidence": [
+            {
+              "source": "easl",
+              "type": "society_role",
+              "organisation": "EASL",
+              "role": "JHEP Reports Editorial Team - AI Associate Editors",
+              "level": "committee_or_editorial",
+              "id": "EASL-LEADERSHIP",
+              "title": "EASL: JHEP Reports Editorial Team - AI Associate Editors",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (EASL leadership page)",
+              "url": "https://easl.eu/about-us/leadership-governance"
+            }
+          ]
+        },
+        {
+          "silver_id": "easl:PERSON_04359a4b",
+          "name": "Sonja Beckmann",
+          "name_variants": [
+            "Sonja Beckmann"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Switzerland (EASL leadership page)",
+          "swiss_affiliations": [
+            "Switzerland (EASL leadership page)"
+          ],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named on the EASL leadership page as a Switzerland-based Nurses & Allied Health Professional Task Force Members - Treasurer.",
+          "evidence": [
+            {
+              "source": "easl",
+              "type": "society_role",
+              "organisation": "EASL",
+              "role": "Nurses & Allied Health Professional Task Force Members - Treasurer",
+              "level": "governing",
+              "id": "EASL-LEADERSHIP",
+              "title": "EASL: Nurses & Allied Health Professional Task Force Members - Treasurer",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (EASL leadership page)",
+              "url": "https://easl.eu/about-us/leadership-governance"
+            }
+          ]
+        },
+        {
+          "silver_id": "easl:PERSON_14dde1f6",
+          "name": "Valérie McLin",
+          "name_variants": [
+            "Valérie McLin"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Switzerland (EASL leadership page)",
+          "swiss_affiliations": [
+            "Switzerland (EASL leadership page)"
+          ],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Named on the EASL leadership page as a Switzerland-based Journal of Hepatology Editorial Team.",
+          "evidence": [
+            {
+              "source": "easl",
+              "type": "society_role",
+              "organisation": "EASL",
+              "role": "Journal of Hepatology Editorial Team",
+              "level": "committee_or_editorial",
+              "id": "EASL-LEADERSHIP",
+              "title": "EASL: Journal of Hepatology Editorial Team",
+              "year": null,
+              "psc_specific": false,
+              "swiss_contact": false,
+              "swiss_affiliation": "Switzerland (EASL leadership page)",
+              "url": "https://easl.eu/about-us/leadership-governance"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

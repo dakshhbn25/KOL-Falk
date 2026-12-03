@@ -1,0 +1,4610 @@
+{
+  "summary": {
+    "workbook_kols": 87,
+    "workbook_active_yes": 85,
+    "workbook_active_no": 2,
+    "our_kols": 86,
+    "in_both": 57,
+    "in_both_exact_name": 52,
+    "in_both_spelling_variant": 5,
+    "in_both_shortlisted": 29,
+    "in_both_found_by_our_own_sources": 44,
+    "in_both_only_via_workbook_pointed_pages": 13,
+    "reference_only": 30,
+    "reference_only_by_reason": {
+      "Marked inactive in the reference workbook": 2,
+      "Outside project scope (surgeon, oncologist or nurse)": 7,
+      "Not enough verifiable activity": 18,
+      "Current role listed but not verifiable (reference profile page is gone)": 3
+    },
+    "ours_only_new": 29,
+    "ours_only_shortlisted": 6,
+    "shortlisted_total": 35,
+    "reference_has_marked_shortlist": false,
+    "shortlisted_in_reference_top35_by_rank": 24,
+    "shortlisted_in_workbook": 29
+  },
+  "matched": [
+    {
+      "wb_id": "KOL_001",
+      "wb_name": "Adriana Baserga",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Sanacare Studio Medico",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.325,
+      "our_name": "Adriana Baserga",
+      "our_id": "KOL_045",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_002",
+      "wb_name": "Alain Schoepfer",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.8,
+      "our_name": "Alain Schoepfer",
+      "our_id": "KOL_046",
+      "our_sources": [
+        "sibdc",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "sibdc"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_004",
+      "wb_name": "Andrea De Gottardi",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Luzerner Kantonsspital (LUKS)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.5,
+      "our_name": "Andrea De Gottardi",
+      "our_id": "KOL_019",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "profile_pages",
+        "swisshepa_directory"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl",
+        "swisshepa_directory"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_005",
+      "wb_name": "Andreas Cerny",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Epatocentro Ticino",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.42,
+      "our_name": "Andreas Cerny",
+      "our_id": "KOL_006",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "profile_pages",
+        "ssai"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "pubmed",
+        "sasl",
+        "ssai"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_006",
+      "wb_name": "Andreas Kremer",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.93,
+      "our_name": "Andreas E Kremer",
+      "our_id": "KOL_002",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages",
+        "ssai",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl",
+        "ssai",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "spelling variant, confirmed"
+    },
+    {
+      "wb_id": "KOL_008",
+      "wb_name": "Annalisa Berzigotti",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.51,
+      "our_name": "Annalisa Berzigotti",
+      "our_id": "KOL_008",
+      "our_sources": [
+        "pubmed",
+        "sasl",
+        "congress",
+        "profile_pages",
+        "easl",
+        "swisshepa_directory",
+        "falk_foundation",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "easl",
+        "falk_foundation",
+        "pubmed",
+        "sasl",
+        "swisshepa_directory"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_010",
+      "wb_name": "Antonio Galante",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Epatocentro Ticino",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.44,
+      "our_name": "Antonio Galante",
+      "our_id": "KOL_038",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "ssai"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "ssai"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_011",
+      "wb_name": "Beat Helbling",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Group gastroenterology practice,   Privatklinik Bethanien",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.78,
+      "our_name": "Beat Helbling",
+      "our_id": "KOL_048",
+      "our_sources": [
+        "sasl",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "sasl"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_012",
+      "wb_name": "Beat Müllhaupt",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.64,
+      "our_name": "Beat Müllhaupt",
+      "our_id": "KOL_009",
+      "our_sources": [
+        "pubmed",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages",
+        "swisshepa_directory",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed",
+        "swisshepa_directory",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_013",
+      "wb_name": "Benedetta Terziroli Beretta-Piccoli",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Ospedale Regionale di Lugano, Civico (EOC)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.64,
+      "our_name": "Benedetta Terziroli Beretta-Piccoli",
+      "our_id": "KOL_001",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages",
+        "swisshepa_directory",
+        "ssai"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "ssai",
+        "swisshepa_directory",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_014",
+      "wb_name": "Björn Becker",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Kantonsspital Winterthur (KSW)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.94,
+      "our_name": "Björn Becker",
+      "our_id": "KOL_020",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_018",
+      "wb_name": "Christian Mottet",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "our_name": "Christian Mottet",
+      "our_id": "KOL_022",
+      "our_sources": [
+        "pubmed"
+      ],
+      "independent_sources": [
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_019",
+      "wb_name": "Christine Bernsmeier",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Clarunis / Universitätsspital   Basel",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.71,
+      "our_name": "Christine Bernsmeier",
+      "our_id": "KOL_023",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "profile_pages",
+        "ssai"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl",
+        "ssai"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_020",
+      "wb_name": "Christoph Schlag",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.08,
+      "our_name": "Christoph Schlag",
+      "our_id": "KOL_050",
+      "our_sources": [
+        "clinicaltrials",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_022",
+      "wb_name": "Darius Moradpour",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "CHUV — Centre Hospitalier   Universitaire Vaudois",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.3,
+      "our_name": "Darius Moradpour",
+      "our_id": "KOL_051",
+      "our_sources": [
+        "sasl",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "sasl",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_024",
+      "wb_name": "David Semela",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Kantonsspital St. Gallen (site   rebranded h-och.ch)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.29,
+      "our_name": "David Semela",
+      "our_id": "KOL_005",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "sgg",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages",
+        "swisshepa_directory",
+        "ssai",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl",
+        "sgg",
+        "ssai",
+        "swisshepa_directory",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_026",
+      "wb_name": "Fahim Ebrahimi",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Basel /   Clarunis",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.765,
+      "our_name": "Fahim Ebrahimi",
+      "our_id": "KOL_039",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_027",
+      "wb_name": "Felix Stickel",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "VISCERA AG Bauchmedizin;   Lindenhofspital",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.615,
+      "our_name": "Felix Stickel",
+      "our_id": "KOL_025",
+      "our_sources": [
+        "pubmed",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_028",
+      "wb_name": "Florian Bihl",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Ospedale Regionale di Mendrisio,   Beata Vergine (EOC)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.325,
+      "our_name": "Florian Bihl",
+      "our_id": "KOL_053",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_029",
+      "wb_name": "Francesco Negro",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "HUG — Hôpitaux Universitaires de   Genève",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.835,
+      "our_name": "Francesco Negro",
+      "our_id": "KOL_054",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_031",
+      "wb_name": "Gerhard Rogler",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.3,
+      "our_name": "Gerhard Rogler",
+      "our_id": "KOL_003",
+      "our_sources": [
+        "pubmed",
+        "congress",
+        "profile_pages",
+        "falk_foundation",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "falk_foundation",
+        "pubmed"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_033",
+      "wb_name": "Giulia Magini",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hôpitaux universitaires de   Genève (HUG)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.01,
+      "our_name": "Giulia Magini",
+      "our_id": "KOL_031",
+      "our_sources": [
+        "clinicaltrials",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_034",
+      "wb_name": "Guido Stirnimann",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.465,
+      "our_name": "Guido Stirnimann",
+      "our_id": "KOL_032",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "pubmed"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_038",
+      "wb_name": "Henriette Sophie Heinrich",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Clarunis / Universitätsspital   Basel",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.88,
+      "our_name": "Henriette Sophie Heinrich",
+      "our_id": "KOL_055",
+      "our_sources": [
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_040",
+      "wb_name": "Isabelle Panne",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Basel /   Clarunis",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.905,
+      "our_name": "Isabelle Panne",
+      "our_id": "KOL_056",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_041",
+      "wb_name": "Jean-François Dufour",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hirslanden Clinique Cecil",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.675,
+      "our_name": "Jean-François Dufour",
+      "our_id": "KOL_033",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "swisshepa_directory",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "swisshepa_directory"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_042",
+      "wb_name": "Jean-Louis Frossard",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "HUG (Hôpitaux Universitaires de   Genève)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.23,
+      "our_name": "Jean-Louis Frossard",
+      "our_id": "KOL_014",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_043",
+      "wb_name": "Joachim Mertens",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "GastroZentrum Hirslanden /   Klinik Hirslanden",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.955,
+      "our_name": "Joachim C. Mertens",
+      "our_id": "KOL_010",
+      "our_sources": [
+        "pubmed",
+        "sasl",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "sasl"
+      ],
+      "shortlisted": false,
+      "name_match": "spelling variant, confirmed"
+    },
+    {
+      "wb_id": "KOL_044",
+      "wb_name": "Joana Vieira Barbosa",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.87,
+      "our_name": "Joana Vieira Barbosa",
+      "our_id": "KOL_057",
+      "our_sources": [
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_045",
+      "wb_name": "Jon-Duri Senn",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Luzerner Kantonsspital (LUKS)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.37,
+      "our_name": "Jon-Duri Senn",
+      "our_id": "KOL_083",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_047",
+      "wb_name": "Laurent Spahr",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "HUG (Hôpitaux Universitaires de   Genève)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.94,
+      "our_name": "Laurent Spahr",
+      "our_id": "KOL_058",
+      "our_sources": [
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_048",
+      "wb_name": "Luc Biedermann",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.95,
+      "our_name": "Luc Biedermann",
+      "our_id": "KOL_034",
+      "our_sources": [
+        "pubmed",
+        "sibdc",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed",
+        "sibdc"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_049",
+      "wb_name": "Magdalena Filipowicz Sinnreich",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Kantonsspital Baselland (KSBL)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.36,
+      "our_name": "Magdalena Filipowicz Sinnreich",
+      "our_id": "KOL_016",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_050",
+      "wb_name": "Marcello Orlandi",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "IBD Zentrum Solothurn (division   of Gastrozentrum Obach)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.3,
+      "our_name": "Marcello Orlandi",
+      "our_id": "KOL_084",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_052",
+      "wb_name": "Maria Gabriela Delgado",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.115,
+      "our_name": "Maria Gabriela Delgado",
+      "our_id": "KOL_035",
+      "our_sources": [
+        "clinicaltrials",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_053",
+      "wb_name": "Markus Heim",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Clarunis / Universitätsspital   Basel",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.43,
+      "our_name": "Markus H Heim",
+      "our_id": "KOL_017",
+      "our_sources": [
+        "pubmed",
+        "sasl",
+        "congress",
+        "swisshepa_docs",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed",
+        "sasl",
+        "swisshepa_docs"
+      ],
+      "shortlisted": true,
+      "name_match": "spelling variant, confirmed"
+    },
+    {
+      "wb_id": "KOL_055",
+      "wb_name": "Massimo Leo",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hôpitaux universitaires de   Genève (HUG)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.695,
+      "our_name": "Massimo Leo",
+      "our_id": "KOL_059",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_057",
+      "wb_name": "Michael Fried",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hirslanden Klinik im Park Zurich",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.395,
+      "our_name": "Michael Fried",
+      "our_id": "KOL_028",
+      "our_sources": [
+        "pubmed",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_058",
+      "wb_name": "Michael Scharl",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.88,
+      "our_name": "Michael Scharl",
+      "our_id": "KOL_011",
+      "our_sources": [
+        "pubmed",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_059",
+      "wb_name": "Michael Sulz",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Kantonsspital Münsterlingen /   Spital Thurgau",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.79,
+      "our_name": "Michael Sulz",
+      "our_id": "KOL_060",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_061",
+      "wb_name": "Montserrat Fraga Christinet",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.86,
+      "our_name": "Montserrat Fraga Christinet",
+      "our_id": "KOL_029",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "pubmed",
+        "sasl"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_062",
+      "wb_name": "Nasser Semmo",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.01,
+      "our_name": "Nasser Semmo",
+      "our_id": "KOL_036",
+      "our_sources": [
+        "pubmed",
+        "congress",
+        "profile_pages",
+        "swisshepa_directory",
+        "ssai"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed",
+        "ssai",
+        "swisshepa_directory"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_063",
+      "wb_name": "Nicolas Goossens",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "HUG (Hôpitaux Universitaires de   Genève)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.51,
+      "our_name": "Nicolas Goossens",
+      "our_id": "KOL_061",
+      "our_sources": [
+        "sasl",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "sasl"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_064",
+      "wb_name": "Niklas Krupka",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "our_name": "Niklas Krupka",
+      "our_id": "KOL_062",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_066",
+      "wb_name": "Petr Hrúz",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Clarunis / Universitätsspital   Basel",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.125,
+      "our_name": "Petr Hrúz",
+      "our_id": "KOL_063",
+      "our_sources": [
+        "sibdc",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "sibdc"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_071",
+      "wb_name": "Sebastian Zeissig",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.16,
+      "our_name": "Sebastian Zeissig",
+      "our_id": "KOL_066",
+      "our_sources": [
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_072",
+      "wb_name": "Sébastien Godat",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.09,
+      "our_name": "Sébastien Godat",
+      "our_id": "KOL_067",
+      "our_sources": [
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_073",
+      "wb_name": "Sena Blümel",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.74,
+      "our_name": "Sena Bluemel",
+      "our_id": "KOL_041",
+      "our_sources": [
+        "pubmed",
+        "profile_pages"
+      ],
+      "independent_sources": [
+        "pubmed"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_074",
+      "wb_name": "Stephan Brand",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "HOCH Health Ostschweiz /   Kantonsspital St. Gallen",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.73,
+      "our_name": "Stephan Brand",
+      "our_id": "KOL_042",
+      "our_sources": [
+        "pubmed",
+        "sibdc",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed",
+        "sibdc"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_076",
+      "wb_name": "Stephan Vavricka",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Zentrum für Gastroenterologie   und Hepatologie (ZGH)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.5,
+      "our_name": "Stephan R Vavricka",
+      "our_id": "KOL_004",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "swisshepa_directory",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "swisshepa_directory"
+      ],
+      "shortlisted": false,
+      "name_match": "spelling variant, confirmed"
+    },
+    {
+      "wb_id": "KOL_077",
+      "wb_name": "Susana Gomes Rodrigues",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.975,
+      "our_name": "Susana Gomes Rodrigues",
+      "our_id": "KOL_043",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "swisshepa_directory",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "swisshepa_directory"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_079",
+      "wb_name": "Thai Nguyen-Tang",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Hirslanden Clinique La Colline",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.37,
+      "our_name": "Thai Nguyen-Tang",
+      "our_id": "KOL_085",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_081",
+      "wb_name": "Thomas Greuter",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Ospedale Regionale di Lugano, Civico (EOC)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.905,
+      "our_name": "Thomas Greuter",
+      "our_id": "KOL_044",
+      "our_sources": [
+        "pubmed",
+        "congress",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "congress",
+        "pubmed"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_082",
+      "wb_name": "Thomas Kuntzen",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Kantonsspital Aarau (KSA)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.45,
+      "our_name": "Thomas Kuntzen",
+      "our_id": "KOL_068",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "independent_sources": [],
+      "shortlisted": true,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_085",
+      "wb_name": "Andreas Nydegger",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Centre Hospitalier Universitaire Vaudois (CHUV)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.125,
+      "our_name": "Andreas Nydegger",
+      "our_id": "KOL_007",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sibdc",
+        "profile_pages",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "pubmed",
+        "sibdc"
+      ],
+      "shortlisted": false,
+      "name_match": "exact"
+    },
+    {
+      "wb_id": "KOL_086",
+      "wb_name": "Valérie McLin",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hôpitaux Universitaires de Genève (HUG)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.335,
+      "our_name": "Valerie A McLin",
+      "our_id": "KOL_012",
+      "our_sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sasl",
+        "congress",
+        "profile_pages",
+        "easl",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "clinicaltrials",
+        "congress",
+        "easl",
+        "pubmed",
+        "sasl"
+      ],
+      "shortlisted": false,
+      "name_match": "spelling variant, confirmed"
+    },
+    {
+      "wb_id": "KOL_087",
+      "wb_name": "Mirjam Kolev",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.115,
+      "our_name": "Mirjam Kolev",
+      "our_id": "KOL_018",
+      "our_sources": [
+        "pubmed",
+        "profile_pages",
+        "ssai",
+        "events_pages"
+      ],
+      "independent_sources": [
+        "pubmed",
+        "ssai"
+      ],
+      "shortlisted": true,
+      "name_match": "exact"
+    }
+  ],
+  "reference_only": [
+    {
+      "wb_id": "KOL_003",
+      "wb_name": "Alex Straumann",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "EoE Swiss Clinics; University of Basel ",
+      "wb_active": "No",
+      "wb_tier": "No Focus",
+      "wb_composite": 1.74,
+      "pubmed_hepatology_gi_live": 105,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 11,
+      "workbook_papers_verified": 10,
+      "workbook_papers_without_pmid": 1,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 3
+      },
+      "verified_composite": 1.95,
+      "verified_tier": "Tier 1: High Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://snegid.ch/our-team/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://snegid.ch/our-team/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://snegid.ch/our-team/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "UEG Week 2016: Speaker",
+          "url": "https://www.degro.org/wp-content/uploads/2016/10/16_09_FinalProgramme_UEGweek_web.pdf",
+          "verified": true,
+          "evidence": "advancing science, linking people\nfinal programme\n24th united european gastroenterology week\nvienna, austria\noctober 15-19, 2016 \nvenue: austria center vienna\n • create your personal"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://academic.oup.com/ije/article/48/2/385/5303219",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00271349",
+          "url": "https://clinicaltrials.gov/study/NCT00271349",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct00271349\",\"orgstudyidinfo\":{\"id\":\"d5257l00017\"},\"secondaryidinfos\":[{\"id\":\"d5257l00017\"}],\"organiz"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00274703",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19828470/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00939263",
+          "url": "https://clinicaltrials.gov/study/NCT00939263",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct00939263\",\"orgstudyidinfo\":{\"id\":\"231/08\"},\"secondaryidinfos\":[{\"id\":\"0901\",\"type\":\"other\",\"domain"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT01056783",
+          "url": "https://clinicaltrials.gov/study/NCT01056783",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct01056783\",\"orgstudyidinfo\":{\"id\":\"oc000459/013/09\"},\"organization\":{\"fullname\":\"oxagen ltd\",\"class"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02098473",
+          "url": "https://clinicaltrials.gov/study/NCT02098473",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct02098473\",\"orgstudyidinfo\":{\"id\":\"rpc02-201\"},\"organization\":{\"fullname\":\"celgene\",\"class\":\"indust"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02280616 / EudraCT 2009-016692-29",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25792708/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02434029",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30922997/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02493335",
+          "url": "https://clinicaltrials.gov/study/NCT02493335",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct02493335\",\"orgstudyidinfo\":{\"id\":\"bul-2/eer\"},\"secondaryidinfos\":[{\"id\":\"2014-001485-99\",\"type\":\"e"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT04849390 / EudraCT 2020-000082-16",
+          "url": "https://clinicaltrials.gov/study/NCT04849390",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct04849390\",\"orgstudyidinfo\":{\"id\":\"aceso\"},\"secondaryidinfos\":[{\"id\":\"2020-000082-16\",\"type\":\"eudra"
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14724818/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18678345/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21987429/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT05488405",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41448478/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://academic.oup.com/ije/article/48/2/385/5303219",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at EoE Swiss Clinics; University of Basel ",
+          "url": "https://snegid.ch/our-team/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 23,
+      "cited_pages_readable": 20,
+      "cited_pages_naming_them": 8,
+      "own_profile_link_status": 200,
+      "in_our_data": "needs_review (congress)",
+      "our_bucket": "needs_review",
+      "our_sources": [
+        "congress"
+      ],
+      "reason_category": "Marked inactive in the reference workbook",
+      "reason": "The reference workbook itself marks this person Active = No."
+    },
+    {
+      "wb_id": "KOL_007",
+      "wb_name": "Anja Lachenmayer",
+      "wb_specialty": "Hepatobiliary",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 2.08,
+      "pubmed_hepatology_gi_live": 32,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 25,
+      "workbook_papers_verified": 24,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 3,
+        "N2": 1,
+        "N3": 1,
+        "N4": 3,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 2.08,
+      "verified_tier": "Tier 1: High Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Council",
+          "url": "https://www.sasl.unibas.ch/5council.php",
+          "verified": true,
+          "evidence": "swiss association for the study of the liver research sasl studies other clinical trials calculators education school of hepatology po"
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://bauchzentrum-bern.ch/de/unser-team/details/person/detail/anja-lachenmayer",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://bauchzentrum-bern.ch/de/unser-team/details/person/detail/anja-lachenmayer",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss College of Surgeons Annual Meeting 2026: Chair",
+          "url": "https://scs-congress.ch/2026/programme/scientific-programme",
+          "verified": true,
+          "evidence": "scientific programme | swiss college of surgeons (scs) annual meeting 2026 skip navigation logo swiss college of surgeons. hom"
+        },
+        {
+          "kind": "trial",
+          "claim": "SNCTP000006400 / BASEC2024-02302",
+          "url": "https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/66864/translate/en/",
+          "verified": true,
+          "evidence": "d information will also be visible in humres after a certain time interval. humres66864 | snctp000006400 | basec2024-02302 a clinical study at multiple sites to evaluate whether treatment with t"
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Inselspital Bern (Universitätsspital Bern)",
+          "url": "https://bauchzentrum-bern.ch/de/unser-team/details/person/detail/anja-lachenmayer",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 7,
+      "cited_pages_naming_them": 4,
+      "own_profile_link_status": 200,
+      "in_our_data": "not_in_list (sasl, profile_pages, events_pages)",
+      "our_bucket": "not_in_list",
+      "our_sources": [
+        "sasl",
+        "profile_pages",
+        "events_pages"
+      ],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Hepatobiliary surgeon (Inselspital): surgeons are outside the target specialties (recorded review decision)."
+    },
+    {
+      "wb_id": "KOL_009",
+      "wb_name": "Antonia Digklia",
+      "wb_specialty": "Hepatobiliary",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 1: High Focus",
+      "wb_composite": 1.94,
+      "pubmed_hepatology_gi_live": 26,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 9,
+      "workbook_papers_verified": 7,
+      "workbook_papers_without_pmid": 2,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.8,
+      "verified_tier": "Tier 1: High Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.chuv.ch/fr/oncologie/onc-home/le-departement/notre-equipe/dre-antonia-digklia",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.chuv.ch/fr/oncologie/onc-home/le-departement/notre-equipe/dre-antonia-digklia",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.chuv.ch/fr/oncologie/onc-home/le-departement/notre-equipe/dre-antonia-digklia",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss Oncology & Hematology Congress 2026: Chair",
+          "url": "https://www.sohc.ch/schedule/print/823851",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss Oncology & Hematology Congress 2025: Speaker",
+          "url": "https://www.sohc.ch/schedule/print/918325",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT04627246",
+          "url": "https://clinicaltrials.gov/study/NCT04627246",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct04627246\",\"orgstudyidinfo\":{\"id\":\"chuv-do-0011-pc_pep-dc_2017\"},\"organization\":{\"fullname\":\"centre"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT05846516",
+          "url": "https://clinicaltrials.gov/study/NCT06835049",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT06835049",
+          "url": "https://clinicaltrials.gov/study/NCT06835049",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct06835049\",\"orgstudyidinfo\":{\"id\":\"sakk 57/24\"},\"organization\":{\"fullname\":\"swiss cancer institute\""
+        },
+        {
+          "kind": "trial",
+          "claim": "SAKK 57/16",
+          "url": "https://www.sakk.ch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at CHUV Lausanne",
+          "url": "https://www.chuv.ch/fr/oncologie/onc-home/le-departement/notre-equipe/dre-antonia-digklia",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 13,
+      "cited_pages_readable": 9,
+      "cited_pages_naming_them": 3,
+      "own_profile_link_status": 200,
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Medical oncologist (CHUV clinical oncology department; workbook sub-specialty Pancreatic Oncology): oncology is outside the pre-malignancy PSC scope. Her own sources do verify her, so this is a scope exclusion, not an evidence gap."
+    },
+    {
+      "wb_id": "KOL_015",
+      "wb_name": "Carl Oneta",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Praxis Dr. med. Oneta Carl   (private practice)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.43,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 0,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 2,
+        "N2": 2,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.29,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.oneta.ch/praxis/dr-med-carl-oneta.html",
+          "verified": true,
+          "evidence": "sellschaft fur gastroenterologie (sgg) magen darm liga schweiz (ehemals gastromed suisse) swiss association for the study of the liver (sasl) ibdnet.ch wissenschaftlicher beirat der ig zoliakie der deutschen schweiz deutsche"
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://www.oneta.ch/praxis/dr-med-carl-oneta.html",
+          "verified": true,
+          "evidence": "auungs- und stoffwechselkr'heiten (dgvs) european crohn's and colitis organisation (ecco) european association for the study of the liver (easl) european society for clinical nutrition and metabolism (espen) gesellschaft fur kl"
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://en.comparis.ch/gesundheit/arzt/kanton-zuerich/winterthur/oneta-carl-7601000239358",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://en.comparis.ch/gesundheit/arzt/kanton-zuerich/winterthur/oneta-carl-7601000239358",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Pharmazeutische Gesellschaft Zürich professional lecture — Irritable bowel syndrome and food intolerances 2015: Speaker",
+          "url": "https://www.pharm-gz.ch/veranstaltungen/archiv",
+          "verified": true,
+          "evidence": "pharmazeutische gesellschaft zurich - veranstaltungen pharm azeutische g esellschaft z urich home start i"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "Not publicly confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Oneta+Dufour+ursodeoxycholic+vitamin+E+NASH",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Praxis Dr. med. Oneta Carl   (private practice)",
+          "url": "https://www.oneta.ch/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 3,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 10 pages the workbook cites for them, 8 could be read and 3 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 0 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_016",
+      "wb_name": "Carolina Kalid-de Bakker",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Ambulante Gastroenterologie   Baden AG / Die Bauchpraxis",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.22,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 6,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 2,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.22,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://diebauchpraxis.ch/carolinadebakker",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://diebauchpraxis.ch/carolinadebakker",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://diebauchpraxis.ch/carolinadebakker",
+          "verified": true,
+          "evidence": "prache deutsch und englisch, franzosisch, mitgliedschaften fmh aargauischer aerzteverband schweizerische gesellschaft fur gastroenterologie wissenschaftliche publikationen a novel classification of colorectal tumors based on micr"
+        },
+        {
+          "kind": "congress",
+          "claim": "Dutch Gastroenterology Days 2010: Presenter",
+          "url": "https://diebauchpraxis.ch/carolinadebakker",
+          "verified": true,
+          "evidence": "lome 2016 fmh gastroenterologie 2016 fmh allgemeine innere medizin 2016 european board of gastroenterology and hepatology examination (ebghe) 2015 fmh prufung allgemeine innere medizin 2014 phd co"
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Ambulante Gastroenterologie   Baden AG / Die Bauchpraxis",
+          "url": "https://diebauchpraxis.ch/carolinadebakker",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 8,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 4,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 8 pages the workbook cites for them, 6 could be read and 4 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 6 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_017",
+      "wb_name": "Catherine Dong",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.72,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 3,
+      "workbook_lists_papers_2016_2026": 10,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.0,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/catherine-dong/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/catherine-dong/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/catherine-dong/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Hôpital du Valais Thursday morning continuing-education colloquium 2024: Speaker",
+          "url": "https://www.hopitalduvalais.ch/fileadmin/files/professionnels/formations/colloques/medecine_interne/24_04_25_JMF_Dysphagie_Dre_C.Dong.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/catherine-dong/",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 404,
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Current role listed but not verifiable (reference profile page is gone)",
+      "reason": "None of our sources (PubMed, ClinicalTrials.gov, SASL, SGG, congress and society pages) returned this person. Of the 9 pages the workbook cites for them, 6 could be read and 1 of those name the person. The workbook's own profile link for them no longer exists (HTTP 404). Current role listed but not verifiable: Listed at Hôpital du Valais gastroenterology, Sion (search index only; page blocks automated reading) (https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/dong-catherine-7601007939497). Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 10 papers for them in 2016-2026; 1 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_021",
+      "wb_name": "Christopher Doerig",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hirslanden Clinique Cecil /   Bois-Cerf (also Cabinet R30 private practice)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.22,
+      "pubmed_hepatology_gi_live": 9,
+      "pubmed_homonyms_rejected": 1,
+      "workbook_lists_papers_2016_2026": 4,
+      "workbook_papers_verified": 4,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 2,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.325,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-christopher-doerig.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-christopher-doerig.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-christopher-doerig.html",
+          "verified": true,
+          "evidence": "ts medecin agree au chuv (service de gastroenterologie) fmh societe de gastroenterologie (ssg/sgg) groupement des gastroenterologues vaudois (ggv) societe vaudoise de medecine (svm) p"
+        },
+        {
+          "kind": "congress",
+          "claim": "Annual Congress of the Swiss Society of Gastroenterology 2013: Presenter",
+          "url": "https://www.chuv.ch/fr/gastro-hepato/glg-home/recherche/prix-et-distinctions",
+          "verified": true,
+          "evidence": "disease colloque d'endoscopie avancee common ground meeting journee d'automne sasl day of the liver | journee du foie sasl school of hepatology recherche fondamentale recherche cliniq"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Hirslanden Clinique Cecil /   Bois-Cerf (also Cabinet R30 private practice)",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-christopher-doerig.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "not_in_list (sgg, profile_pages)",
+      "our_bucket": "not_in_list",
+      "our_sources": [
+        "sgg",
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our only trace is an older PubMed affiliation (not current). Of the 10 pages the workbook cites for them, 8 could be read and 2 of those name the person. They do have 9 Swiss hepatology/GI papers in 2016-2026, but no current role could be confirmed. The workbook lists 4 papers for them in 2016-2026; 4 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_023",
+      "wb_name": "David Bertolini",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hirslanden Clinique La Colline",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.3,
+      "pubmed_hepatology_gi_live": 0,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 0,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 2,
+        "C2": 2
+      },
+      "verified_composite": 1.3,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-david-bertolini.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-david-bertolini.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-david-bertolini.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "No verified congress/event identified None: Not participated",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-david-bertolini.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT01029626",
+          "url": "https://clinicaltrials.gov/study/NCT01029626",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Hirslanden Clinique La Colline",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-david-bertolini.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 7,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 9 pages the workbook cites for them, 7 could be read and 1 of those name the person. Only 0 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 0 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_025",
+      "wb_name": "Emiliano Giostra",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "HUG (Hôpitaux Universitaires de   Genève)",
+      "wb_active": "No",
+      "wb_tier": "No Focus",
+      "wb_composite": 1.3,
+      "pubmed_hepatology_gi_live": 27,
+      "pubmed_homonyms_rejected": 1,
+      "workbook_lists_papers_2016_2026": 3,
+      "workbook_papers_verified": 2,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.35,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.unige.ch/medecine/newsletter/archives/newsletter-n-40-juin-2021/departs-a-la-retraite-de-juin-2020-a-mai-2021-1/emiliano-giostra-departement-de-medecine",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.unige.ch/medecine/newsletter/archives/newsletter-n-40-juin-2021/departs-a-la-retraite-de-juin-2020-a-mai-2021-1/emiliano-giostra-departement-de-medecine",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Past Secretary",
+          "url": "https://www.unige.ch/medecine/newsletter/archives/newsletter-n-40-juin-2021/departs-a-la-retraite-de-juin-2020-a-mai-2021-1/emiliano-giostra-departement-de-medecine",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss Society of Transplantation — 18th Annual Meeting 2020: Speaker",
+          "url": "https://www.meeting-com.ch/fileadmin/user_upload/programme_pdf/Programme_2020/STS_2020_Program.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12105828/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00133835",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1856858/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00827216",
+          "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2322832",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SCCS",
+          "url": "https://www.swisshcv.org/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Not specified at HUG (Hôpitaux Universitaires de   Genève)",
+          "url": "https://www.unige.ch/medecine/newsletter/archives/newsletter-n-40-juin-2021/departs-a-la-retraite-de-juin-2020-a-mai-2021-1/emiliano-giostra-departement-de-medecine",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 13,
+      "cited_pages_readable": 9,
+      "cited_pages_naming_them": 0,
+      "own_profile_link_status": 403,
+      "in_our_data": "not_in_list (pubmed)",
+      "our_bucket": "not_in_list",
+      "our_sources": [
+        "pubmed"
+      ],
+      "reason_category": "Marked inactive in the reference workbook",
+      "reason": "The reference workbook itself marks this person Active = No. Our data also shows only an older affiliation."
+    },
+    {
+      "wb_id": "KOL_030",
+      "wb_name": "Galab Hassan",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Réseau hospitalier neuchâtelois   (RHNe), Hôpital Pourtalès",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 5,
+      "workbook_papers_verified": 4,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.0,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.rhne.ch/prestations/hepato-gastroenterologie",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.rhne.ch/prestations/hepato-gastroenterologie",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.rhne.ch/prestations/hepato-gastroenterologie",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "CHUV Advanced Endoscopy Colloquium - Coeliac neurolysis and block under EUS 2025: Speaker",
+          "url": "https://www.chuv.ch/fr/evenements/evenement/news_evt_502/colloque-dendoscopie-avancee-neurolyse-et-bloc-coeliaque-sous-eus",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at Réseau hospitalier neuchâtelois   (RHNe), Hôpital Pourtalès",
+          "url": "https://www.rhne.ch/prestations/hepato-gastroenterologie",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 0,
+      "own_profile_link_status": "unreachable",
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "None of our sources (PubMed, ClinicalTrials.gov, SASL, SGG, congress and society pages) returned this person. Of the 9 pages the workbook cites for them, 6 could be read and 0 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 5 papers for them in 2016-2026; 4 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_032",
+      "wb_name": "Gianluca Lollo",
+      "wb_specialty": "Interventional",
+      "wb_hospital": "Ospedale Regionale di   Bellinzona, San Giovanni (EOC)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.45,
+      "pubmed_hepatology_gi_live": 6,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 1,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.0,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.eoc.ch/medici/l/Lollo-Gianluca.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.eoc.ch/medici/l/Lollo-Gianluca.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.eoc.ch/medici/l/Lollo-Gianluca.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Annual Meeting of the Swiss Society of Gastroenterology / SASL / partner societies 2023: Moderator",
+          "url": "https://www.researchgate.net/publication/373860794_Supplementum_272_Abstracts_of_the_Annual_meeting_of_the_Swiss_Society_of_Gastroenterology_the_Swiss_Society_of_Visceral_Surgery_the_Swiss_Association_for_the_Study_of_the_Liver_and_the_Swiss_Society_o",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at Ospedale Regionale di   Bellinzona, San Giovanni (EOC)",
+          "url": "https://www.eoc.ch/medici/l/Lollo-Gianluca.html",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 5,
+      "cited_pages_naming_them": 0,
+      "own_profile_link_status": 404,
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Current role listed but not verifiable (reference profile page is gone)",
+      "reason": "None of our sources (PubMed, ClinicalTrials.gov, SASL, SGG, congress and society pages) returned this person. Of the 9 pages the workbook cites for them, 5 could be read and 0 of those name the person. The workbook's own profile link for them no longer exists (HTTP 404). Current role listed but not verifiable: Listed at Ospedale San Giovanni gastroenterology, Bellinzona, and on the Ticino canton gastroenterology list (search index only; pages could not be opened) (https://en.comparis.ch/gesundheit/arzt/kanton-tessin/bellinzona/lollo-gianluca-7601007427468). They do have 6 Swiss hepatology/GI papers in 2016-2026, but no current role could be confirmed. The workbook lists 1 papers for them in 2016-2026; 1 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_035",
+      "wb_name": "Hartmut Steinle",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Bürgerspital Solothurn   (Solothurner Spitäler AG)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "pubmed_hepatology_gi_live": 0,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 1,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 1,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 2,
+        "N5": 1,
+        "C1": 2,
+        "C2": 3
+      },
+      "verified_composite": 1.52,
+      "verified_tier": "Tier 2: Medium Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.solothurnerspitaeler.ch/fileadmin/Medienmitteilungen/Medienmitteilung_BSS_Steinle_neuer_CA_Gastroenterologie.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.solothurnerspitaeler.ch/fileadmin/Medienmitteilungen/Medienmitteilung_BSS_Steinle_neuer_CA_Gastroenterologie.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.solothurnerspitaeler.ch/fileadmin/Medienmitteilungen/Medienmitteilung_BSS_Steinle_neuer_CA_Gastroenterologie.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "SGG-SSG / SGVC / SASL / SVEP Annual Meeting 2025: Presenter",
+          "url": "https://smw.ch/index.php/smw/article/download/4962/6343",
+          "verified": true,
+          "evidence": "terlaken (switzerland), september 11−12, 2025\n  \n \n \n \nswiss society of gastroenterology (sgg-ssg) \nswiss society of visceral surgery (sgvc-sscv) \nswiss association for the study of t"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00321412",
+          "url": "https://clinicaltrials.gov/study/NCT00321412?a=11&tab=history",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at Bürgerspital Solothurn   (Solothurner Spitäler AG)",
+          "url": "https://www.solothurnerspitaeler.ch/fileadmin/Medienmitteilungen/Medienmitteilung_BSS_Steinle_neuer_CA_Gastroenterologie.pdf",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages, events_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages",
+        "events_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 10 pages the workbook cites for them, 8 could be read and 2 of those name the person. Only 0 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 1 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_036",
+      "wb_name": "Hasan Kulaksiz",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hirslanden Klinik im Park /   GastroKlinik Zurich",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.325,
+      "pubmed_hepatology_gi_live": 5,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 0,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.0,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "No verified congress/event identified None: Not participated",
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00487201",
+          "url": "https://ichgcp.net/clinical-trials-registry/NCT00487201",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT01145248",
+          "url": "https://clinicaltrials.gov/study/NCT01145248",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct01145248\",\"orgstudyidinfo\":{\"id\":\"bilbiop_001\"},\"organization\":{\"fullname\":\"university of ulm\",\"cl"
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20189511/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Hirslanden Klinik im Park /   GastroKlinik Zurich",
+          "url": "https://www.hirslanden.ch/de/klinik-im-park/aerzte-und-pflege/aerztesuche.doctor.html",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 11,
+      "cited_pages_readable": 7,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 403,
+      "in_our_data": "not_in_list (profile_pages)",
+      "our_bucket": "not_in_list",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our only trace is an older PubMed affiliation (not current). Of the 11 pages the workbook cites for them, 7 could be read and 1 of those name the person. They do have 5 Swiss hepatology/GI papers in 2016-2026, but no current role could be confirmed. The workbook lists 0 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_037",
+      "wb_name": "Heiko Frühauf",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Zentrum für Gastroenterologie und Hepatologie (ZGH)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.43,
+      "pubmed_hepatology_gi_live": 0,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 3,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 3,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.29,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.sasl.unibas.ch/5council.php",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.swisshepa.org/en/addresses/specialists/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://sggssg.ch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "IBD Postgraduate Course (IBD PGC) December 2026: Faculty",
+          "url": "https://ibdnet-pgc2026.centerview.ch/",
+          "verified": true,
+          "evidence": "postgraduate course in ibd 2026 - participants register chairs national faculty international faculty "
+        },
+        {
+          "kind": "congress",
+          "claim": "ZAIM MediKurs Herbst 2026: Faculty",
+          "url": "https://zaim-medikurs.ch/de/2026/herbst",
+          "verified": true,
+          "evidence": "vorbereitungskurs herbst 2026 zur facharztprufung aim | zaim medikurs home medikurs fruhling 2027 medikurs herbst "
+        },
+        {
+          "kind": "congress",
+          "claim": "ZAIM MediKurs Frühling 2025: Faculty",
+          "url": "https://www.zaim-medikurs.ch/de/2025/fruhling",
+          "verified": true,
+          "evidence": "vorbereitungskurs fruhjahr 2025 zur facharztprufung aim | zaim medikurs home medikurs fruhling 2027 medikurs herbst 2027 zaim medikurs fruhjahr 2025 don"
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16848808/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20847563/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT00943696",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21156747/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Zentrum für Gastroenterologie und Hepatologie (ZGH)",
+          "url": "https://zgh.ch/ueber-uns/team/fruehauf",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 14,
+      "cited_pages_readable": 12,
+      "cited_pages_naming_them": 4,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages, events_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages",
+        "events_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 14 pages the workbook cites for them, 12 could be read and 4 of those name the person. Only 0 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 3 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_039",
+      "wb_name": "Isabelle Morard",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hirslanden Clinique La Colline",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.37,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 1,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 2,
+        "C2": 2
+      },
+      "verified_composite": 1.3,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-isabelle-morard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-isabelle-morard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-isabelle-morard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Annual Meeting of the Swiss Society of Gastroenterology / SASL / partner societies 2010: Moderator",
+          "url": "https://www.researchgate.net/publication/399703425_Supplementum_183_Annual_meeting_of_the_Swiss_Society_of_Gastroenterology_the_Swiss_Society_for_Visceral_Surgery_the_Swiss_Association_for_the_Study_of_the_Liver_and_the_Swiss_Association_of_Clinical_N",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SCCS",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4156365/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Hirslanden Clinique La Colline",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-isabelle-morard.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 7,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 10 pages the workbook cites for them, 7 could be read and 1 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 1 papers for them in 2016-2026; 1 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_046",
+      "wb_name": "Klaus Wehr",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "GastroPraxis Enge (Hirslanden   affiliated)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.36,
+      "pubmed_hepatology_gi_live": 0,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 2,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 2,
+        "N2": 2,
+        "N3": 2,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.36,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/4/dr-med-klaus-wehr.html",
+          "verified": true,
+          "evidence": "er gesellschaft fur ultraschall (sgum) schweizer gesellschaft for the study of the liver (sasl) europaische gesellschaft for the study of the liver (sasl) deutsche diabetik gesellschaf"
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://gastropraxis-enge.ch/team-praxis",
+          "verified": true,
+          "evidence": " saarlandes 1987–88 studium der chemie an der universitat des saarlandes mitgliedschaften european association for the study of the liver (easl) swiss association for the study of the liver (sasl) schweizer gesellschaft fur ult"
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://gastropraxis-enge.ch/team/klaus-wehr/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://gastropraxis-enge.ch/team-praxis",
+          "verified": true,
+          "evidence": "he study of the liver (sasl) schweizer gesellschaft fur ultraschall in der medizin (sgum) schweizerische gesellschaft fur gastroenterologie (sggssg) deutsche gesellschaft fur innere medizin (dgi) deutsche diabetes gesellschaft (d"
+        },
+        {
+          "kind": "congress",
+          "claim": "No verified congress/event identified None: Not participated",
+          "url": "https://gastropraxis-enge.ch/team/klaus-wehr/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "EudraCT 2005-000127-42",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27906753/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at GastroPraxis Enge (Hirslanden   affiliated)",
+          "url": "https://gastropraxis-enge.ch/team/klaus-wehr/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Owner, GastroPraxis Enge (gastroenterology and hepatology FMH); Hirslanden profile also current",
+          "url": "https://gastropraxis-enge.ch/team-praxis",
+          "verified": true,
+          "checked": "browser"
+        }
+      ],
+      "cited_pages_checked": 7,
+      "cited_pages_readable": 5,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 404,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 7 pages the workbook cites for them, 5 could be read and 1 of those name the person. The workbook's own profile link for them no longer exists (HTTP 404). Current role confirmed: Owner, GastroPraxis Enge (gastroenterology and hepatology FMH); Hirslanden profile also current (https://gastropraxis-enge.ch/team-praxis). Only 0 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 2 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_051",
+      "wb_name": "Margaux Robert-Dubois",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "CHUV Lausanne",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "pubmed_hepatology_gi_live": 2,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 2,
+      "workbook_papers_verified": 2,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.45,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.revmed.ch/auteurs/robert-dubois-margaux",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.revmed.ch/auteurs/robert-dubois-margaux",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.revmed.ch/auteurs/robert-dubois-margaux",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "24th Journée d’automne d’actualités en gastro-entérologie et hépatologie 2025: Presenter",
+          "url": "https://www.chuv.ch/fileadmin/sites/glg/documents/GLG_Journee_Automne_programme_2025.pdf",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at CHUV Lausanne",
+          "url": "https://www.revmed.ch/auteurs/robert-dubois-margaux",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 7,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 9 pages the workbook cites for them, 7 could be read and 1 of those name the person. Only 2 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 2 papers for them in 2016-2026; 2 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_054",
+      "wb_name": "Martin D. Berger",
+      "wb_specialty": "Oncology (Hepatobiliary)",
+      "wb_hospital": "Inselspital Bern (Universitätsspital Bern)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.625,
+      "pubmed_hepatology_gi_live": 38,
+      "pubmed_homonyms_rejected": 27,
+      "workbook_lists_papers_2016_2026": 6,
+      "workbook_papers_verified": 5,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.8,
+      "verified_tier": "Tier 1: High Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://onkologie.insel.ch/de/ueber-uns/details/person/detail/martin-d-berger",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://onkologie.insel.ch/de/ueber-uns/details/person/detail/martin-d-berger",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://onkologie.insel.ch/de/ueber-uns/details/person/detail/martin-d-berger",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "SGG-SGVC-SASL-SVEP Annual Meeting 2026: Moderator",
+          "url": "https://sgg-sgvc-sasl.unibas.ch/program-en.php",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT05846516",
+          "url": "https://clinicaltrials.gov/study/NCT05846516",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT07617610",
+          "url": "https://clinicaltrials.gov/study/NCT07617610",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct07617610\",\"orgstudyidinfo\":{\"id\":\"sakk 41/23\"},\"organization\":{\"fullname\":\"swiss cancer institute\""
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Inselspital Bern (Universitätsspital Bern)",
+          "url": "https://onkologie.insel.ch/de/ueber-uns/details/person/detail/martin-d-berger",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 11,
+      "cited_pages_readable": 9,
+      "cited_pages_naming_them": 3,
+      "own_profile_link_status": 200,
+      "in_our_data": "needs_review (clinicaltrials)",
+      "our_bucket": "needs_review",
+      "our_sources": [
+        "clinicaltrials"
+      ],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Oncology (hepatobiliary) per the workbook: outside the target specialties."
+    },
+    {
+      "wb_id": "KOL_056",
+      "wb_name": "Mentor Bilali",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "SRO AG Spital Langenthal",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.3,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 1,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.45,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.sro.ch/fachbereiche/kliniken/aerzte-und-fachpersonensuche/detail/mentor-bilali-131/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.sro.ch/fachbereiche/kliniken/aerzte-und-fachpersonensuche/detail/mentor-bilali-131/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.sro.ch/fachbereiche/kliniken/aerzte-und-fachpersonensuche/detail/mentor-bilali-131/",
+          "verified": true,
+          "evidence": "kttitel fahigkeitsausweis fur ercp (endoskopische retrograde cholangio-pankreatographie) (sgg) (2021) fahigkeitsausweis fur strahlenschutz in der gastroenterologie (sgg) (2021) fachar"
+        },
+        {
+          "kind": "congress",
+          "claim": "Annual Meeting of the Swiss Society of Gastroenterology / SASL / partner societies 2019: Moderator",
+          "url": "https://www.researchgate.net/publication/394508763_Supplementum_240_Annual_Meeting_of_the_Swiss_Society_of_Gastroenterology_Swiss_Society_of_Visceral_Surgery_Swiss_Association_for_the_Study_of_the_Liver_Swiss_Society_of_Clinical_Nutrition_and_Swiss_So",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at SRO AG Spital Langenthal",
+          "url": "https://www.sro.ch/fachbereiche/kliniken/aerzte-und-fachpersonensuche/detail/mentor-bilali-131/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 9 pages the workbook cites for them, 6 could be read and 1 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 1 papers for them in 2016-2026; 1 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_060",
+      "wb_name": "Michel H. Maillard",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Centre des maladies digestives   Lausanne (Hirslanden Clinique Cecil); 20% academic post at CHUV/UNIL",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.29,
+      "pubmed_hepatology_gi_live": 29,
+      "pubmed_homonyms_rejected": 1,
+      "workbook_lists_papers_2016_2026": 15,
+      "workbook_papers_verified": 11,
+      "workbook_papers_without_pmid": 3,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.15,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/4/docteur-michel-maillard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/4/docteur-michel-maillard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/4/docteur-michel-maillard.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "ACR/ARHP Annual Meeting 2016: Moderator",
+          "url": "https://acrabstracts.org/abstract/comparison-of-infliximab-immunogenicity-in-inflammatory-arthritis-versus-inflammatory-bowel-disease-patients-in-routine-clinical-practice/",
+          "verified": true,
+          "evidence": "atory arthritis versus inflammatory bowel disease patients in routine clinical practice - acr meeting abstracts acr meeting abstracts meeting abstracts all meetings acr convergence 20"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Centre des maladies digestives   Lausanne (Hirslanden Clinique Cecil); 20% academic post at CHUV/UNIL",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/4/docteur-michel-maillard.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "not_in_list (profile_pages)",
+      "our_bucket": "not_in_list",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our only trace is an older PubMed affiliation (not current). Of the 10 pages the workbook cites for them, 8 could be read and 2 of those name the person. They do have 29 Swiss hepatology/GI papers in 2016-2026, but no current role could be confirmed. The workbook lists 15 papers for them in 2016-2026; 11 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_065",
+      "wb_name": "Patrizia Künzler-Heule",
+      "wb_specialty": "Nursing Science",
+      "wb_hospital": "Kantonsspital St. Gallen / HOCH Health Ostschweiz",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.675,
+      "pubmed_hepatology_gi_live": 15,
+      "pubmed_homonyms_rejected": 1,
+      "workbook_lists_papers_2016_2026": 6,
+      "workbook_papers_verified": 4,
+      "workbook_papers_without_pmid": 2,
+      "verified_scores": {
+        "S1": 2,
+        "S2": 1,
+        "N1": 3,
+        "N2": 1,
+        "N3": 1,
+        "N4": 2,
+        "N5": 1,
+        "C1": 3,
+        "C2": 1
+      },
+      "verified_composite": 1.685,
+      "verified_tier": "Tier 2: Medium Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Council",
+          "url": "https://www.sasl.unibas.ch/5council.php",
+          "verified": true,
+          "evidence": "swiss association for the study of the liver research sasl studies other clinical trials calculators education school of hepatology po"
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/?p=32553",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://nursing.unibas.ch/de/personen/patrizia-kuenzler-heule/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://nursing.unibas.ch/de/personen/patrizia-kuenzler-heule/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "SGG-SSG / SGVC / SASL / SVEP Annual Meeting 2025: Speaker",
+          "url": "https://smw.ch/index.php/smw/article/download/4962/6343",
+          "verified": true,
+          "evidence": "terlaken (switzerland), september 11−12, 2025\n  \n \n \n \nswiss society of gastroenterology (sgg-ssg) \nswiss society of visceral surgery (sgvc-sscv) \nswiss association for the study of t"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://academic.oup.com/ije/article/48/2/385/5303219",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "cohort",
+          "claim": "STCS - Swiss Transplant Cohort Study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33406303/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02785666",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32761122/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SHCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31533734/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "STCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33406303/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Nurse / APN at Kantonsspital St. Gallen / HOCH Health Ostschweiz",
+          "url": "https://nursing.unibas.ch/de/personen/patrizia-kuenzler-heule/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 13,
+      "cited_pages_readable": 9,
+      "cited_pages_naming_them": 3,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (events_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "events_pages"
+      ],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Nursing science / advanced practice nurse per the workbook: not a physician KOL."
+    },
+    {
+      "wb_id": "KOL_067",
+      "wb_name": "Philippe Hiroz",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.52,
+      "pubmed_hepatology_gi_live": 4,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 4,
+      "workbook_papers_verified": 2,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 2,
+        "C2": 3
+      },
+      "verified_composite": 1.45,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/philippe-hiroz/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/philippe-hiroz/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/philippe-hiroz/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "16ème Forum Valaisan de Gastroentérologie 2018: Speaker",
+          "url": "https://www.spitalwallis.ch/fileadmin/user_upload/Invitation_FVG_2018.pdf",
+          "verified": true,
+          "evidence": "organisation \t\ngroupement des gastroenterologues valaisans\nscientifique\t\ndr jean-michel cereda\n\t\nspecialiste fmh en gastroenterologie\n\t\nclinique de"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://academic.oup.com/ije/article/48/2/385/5303219",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/philippe-hiroz/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Gastroenterologist, Hôpital du Valais, Sion",
+          "url": "https://www.onedoc.ch/en/hospital/sion/e0qv/hopital-du-valais-gastroenterologie",
+          "verified": true,
+          "checked": "browser"
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 404,
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "None of our sources (PubMed, ClinicalTrials.gov, SASL, SGG, congress and society pages) returned this person. Of the 10 pages the workbook cites for them, 6 could be read and 1 of those name the person. The workbook's own profile link for them no longer exists (HTTP 404). Current role confirmed: Gastroenterologist, Hôpital du Valais, Sion (https://www.onedoc.ch/en/hospital/sion/e0qv/hopital-du-valais-gastroenterologie). Only 4 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 4 papers for them in 2016-2026; 2 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_068",
+      "wb_name": "Ralph Fritsch",
+      "wb_specialty": "Oncology (Hepatobiliary)",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.73,
+      "pubmed_hepatology_gi_live": 20,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 4,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 3,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 3,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.94,
+      "verified_tier": "Tier 1: High Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.usz.ch/en/team/ralph-fritsch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.usz.ch/team/ralph-fritsch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.usz.ch/team/ralph-fritsch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "SGG-SSG / SGVC / SASL / SVEP Annual Meeting 2025: Speaker",
+          "url": "https://smw.ch/index.php/smw/article/download/4962/6343",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "CCCZ Immuno-Oncology Symposium 2024: Chair",
+          "url": "https://www.ests.org/_userfiles/pages/files/cccz_2024_immunooncologysymposium_v10.pdf",
+          "verified": true,
+          "evidence": "comprehensive cancer center zurich\n8th zurichimmuno-oncology  symposium\nwednesday, march 6th, 2024, 9.00 a.m. – 5.00 p.m.\ngrosser horsaal pat"
+        },
+        {
+          "kind": "trial",
+          "claim": "HumRes65784",
+          "url": "https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/65784/translate/en/?cHash=ffeae5961c8c2de30dd36dff67b8b518",
+          "verified": true,
+          "evidence": "er. the updated information will also be visible in humres after a certain time interval. humres65784 | snctp000006051 | basec2024-d0035 sotorasib, panitumumab and folfiri compared to folfiri"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT05253651",
+          "url": "https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/62910/translate/en/?cHash=9d26598eb899552aff699910ff0a08cd",
+          "verified": true,
+          "evidence": "in humres after a certain time interval. humres62910 | snctp000005559 | basec2022-d0096 | nct05253651 open-label phase iii study of tucatinib with trastuzumab and mfolfox6 compared to standar"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT06274879",
+          "url": "https://clinicaltrials.gov/study/NCT06274879",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct06274879\",\"orgstudyidinfo\":{\"id\":\"1938 ablatio-bilica\"},\"secondaryidinfos\":[{\"id\":\"sncpt\",\"type\":\""
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT07617610",
+          "url": "https://clinicaltrials.gov/study/NCT07617610",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct07617610\",\"orgstudyidinfo\":{\"id\":\"sakk 41/23\"},\"organization\":{\"fullname\":\"swiss cancer institute\""
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Universitätsspital Zürich (USZ)",
+          "url": "https://www.usz.ch/team/ralph-fritsch/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 13,
+      "cited_pages_readable": 11,
+      "cited_pages_naming_them": 7,
+      "own_profile_link_status": 200,
+      "in_our_data": "needs_review (clinicaltrials, events_pages)",
+      "our_bucket": "needs_review",
+      "our_sources": [
+        "clinicaltrials",
+        "events_pages"
+      ],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Oncology (hepatobiliary) per the workbook: outside the target specialties."
+    },
+    {
+      "wb_id": "KOL_069",
+      "wb_name": "Roxane Hessler",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Cabinet R30 — Gastroentérologie   & Hépatologie",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.64,
+      "pubmed_hepatology_gi_live": 4,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 13,
+      "workbook_papers_verified": 4,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 2,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 2
+      },
+      "verified_composite": 1.22,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-roxane-hessler.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-roxane-hessler.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-roxane-hessler.html",
+          "verified": true,
+          "evidence": "ins suisses (fmh) societe vaudoise de medecine (svm) societe suisse de gastroenterologie (sgg) groupement des gastroenterologues vaudois (ggv) publications et videos exploration au cœ"
+        },
+        {
+          "kind": "congress",
+          "claim": "CHUV 13ème Journée d’automne de gastro-entérologie et hépatologie 2014: Presenter",
+          "url": "https://www.chuv.ch/fileadmin/sites/glg/documents/glg_journee_automne_2014_programme.pdf",
+          "verified": true,
+          "evidence": "service de gastro-enterologie et d’hepatologie\n13eme journee d’automne \nd’actualites  \nen gastro – enterolo"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Cabinet R30 — Gastroentérologie   & Hépatologie",
+          "url": "https://www.hirslanden.ch/fr/corporate/doctors/3/docteur-roxane-hessler.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 10 pages the workbook cites for them, 8 could be read and 2 of those name the person. Only 4 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 13 papers for them in 2016-2026; 4 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_070",
+      "wb_name": "Rudolf Ansgar Deibel",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Universitätsspital Zürich (USZ)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.73,
+      "pubmed_hepatology_gi_live": 1,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 4,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.45,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.usz.ch/team/rudolf-ansgar-deibel/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://www.usz.ch/team/rudolf-ansgar-deibel/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.usz.ch/team/rudolf-ansgar-deibel/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.usz.ch/team/rudolf-ansgar-deibel/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "SGG-SSG / SGVC / SASL / SVEP Annual Meeting 2025: Speaker",
+          "url": "https://smw.ch/index.php/smw/article/download/4962/6343",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "XXIX World Congress on Echinococcosis 2023: Presenter",
+          "url": "https://echinococcosis.congress.kgma.kg/pdf/program_en.pdf?v=2",
+          "verified": true,
+          "evidence": "program of the xxix world congress on echinococcosis \ndate: august 28-30, 2023 \nvenue: conference hall of the"
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Universitätsspital Zürich (USZ)",
+          "url": "https://www.usz.ch/team/rudolf-ansgar-deibel/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 9 pages the workbook cites for them, 8 could be read and 2 of those name the person. Only 1 Swiss hepatology/GI paper in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 4 papers for them in 2016-2026; 1 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_075",
+      "wb_name": "Stephan M. Wildi",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Hirslanden Klinik St. Anna",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.37,
+      "pubmed_hepatology_gi_live": 4,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 0,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 2,
+        "N5": 1,
+        "C1": 2,
+        "C2": 2
+      },
+      "verified_composite": 1.37,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/5/pd-dr-med-stephan-m-wildi.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/5/pd-dr-med-stephan-m-wildi.html",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/5/pd-dr-med-stephan-m-wildi.html",
+          "verified": true,
+          "evidence": "mkrankheiten) fahigkeitsausweise endoskopisch retrograde cholangio-pankreatographie ercp (sgg) sprachen deutsch, englisch, franzosisch, italienisch e-mail senden kontakt gastroenterol"
+        },
+        {
+          "kind": "congress",
+          "claim": "94. Meeting - Gastroenterologie-Update 2026: Speaker",
+          "url": "https://kardiologie.clinic/wp-content/uploads/2026/01/Einladung-94-Meeting-25-02-2026-Astoria-Luzern-Web.pdf",
+          "verified": true,
+          "evidence": "©anina fassler | luzern tourismus\n94. meeting zum thema\ngastroenterologie-update 2026\nmittwoch, 25. februar 2026 ab 12.15 uhr\nhotel astoria, luzern\npilatusstrasse "
+        },
+        {
+          "kind": "trial",
+          "claim": "No registry ID confirmed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15330896/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Specialist at Hirslanden Klinik St. Anna",
+          "url": "https://www.hirslanden.ch/de/corporate/aerzte/5/pd-dr-med-stephan-m-wildi.html",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 10,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages, events_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages",
+        "events_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 10 pages the workbook cites for them, 8 could be read and 2 of those name the person. Only 4 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 0 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_078",
+      "wb_name": "Tamana Shams",
+      "wb_specialty": "Gastroenterology",
+      "wb_hospital": "Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 3: Low Focus",
+      "wb_composite": 1.3,
+      "pubmed_hepatology_gi_live": 2,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 3,
+      "workbook_papers_verified": 3,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.0,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/tamana-shams/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/tamana-shams/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/tamana-shams/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Jeudi d’Unisanté — Gastroentérologie au cabinet 2023: Speaker",
+          "url": "https://www.unisante.ch/fr/propos-dunisante/agenda/jeudi-dunisante-gastroenterologie-au-cabinet",
+          "verified": true,
+          "evidence": "jeudi d'unisante: gastroenterologie au cabinet | unisante aller au contenu principal accueil co"
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Hôpital du Valais — Centre   Hospitalier du Valais Romand (CHVR)",
+          "url": "https://www.hopitalduvalais.ch/professionnels/medecins/tamana-shams/",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 9,
+      "cited_pages_readable": 6,
+      "cited_pages_naming_them": 1,
+      "own_profile_link_status": 404,
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Current role listed but not verifiable (reference profile page is gone)",
+      "reason": "None of our sources (PubMed, ClinicalTrials.gov, SASL, SGG, congress and society pages) returned this person. Of the 9 pages the workbook cites for them, 6 could be read and 1 of those name the person. The workbook's own profile link for them no longer exists (HTTP 404). Current role listed but not verifiable: Listed at Hôpital du Valais gastroenterology, Sion (search index only; page blocks automated reading) (https://en.comparis.ch/gesundheit/arzt/kanton-wallis/sion/shams-tamana-7601000978493). Only 2 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 3 papers for them in 2016-2026; 3 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_080",
+      "wb_name": "Thibaud Kössler",
+      "wb_specialty": "Oncology (Hepatobiliary)",
+      "wb_hospital": "HUG (Hôpitaux Universitaires de   Genève)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.765,
+      "pubmed_hepatology_gi_live": 2,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 8,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 1,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 2
+      },
+      "verified_composite": 1.45,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.hug.ch/oncologie/dr-thibaud-koessler",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.hug.ch/oncologie/dr-thibaud-koessler",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.hug.ch/oncologie/dr-thibaud-koessler",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss Oncology & Hematology Congress 2025: Chair",
+          "url": "https://www.sohc.ch/schedule/print/909325",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "DOI 10.1101/2021.10.31.21265647 (no registry ID confirmed)",
+          "url": "https://www.medrxiv.org/content/10.1101/2021.10.31.21265647v1.full.pdf",
+          "verified": true,
+          "evidence": "print in \nthe copyright holder for this\nthis version posted november 1, 2021. \n; \nhttps://doi.org/10.1101/2021.10.31.21265647\ndoi: \nmedrxiv preprint \nnote: this preprint reports new r"
+        },
+        {
+          "kind": "trial",
+          "claim": "HumRes62911",
+          "url": "https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/62911/translate/en/?cHash=fabd8b76fbb1e5c8201117f2946bebfe",
+          "verified": true,
+          "evidence": "er. the updated information will also be visible in humres after a certain time interval. humres62911 | snctp000005560 | basec2023-00432 a study evaluating an immunotherapy in patients with m"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT06274879",
+          "url": "https://clinicaltrials.gov/study/NCT06274879",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at HUG (Hôpitaux Universitaires de   Genève)",
+          "url": "https://www.hug.ch/oncologie/dr-thibaud-koessler",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 12,
+      "cited_pages_readable": 9,
+      "cited_pages_naming_them": 3,
+      "own_profile_link_status": 200,
+      "in_our_data": "needs_review (clinicaltrials)",
+      "our_bucket": "needs_review",
+      "our_sources": [
+        "clinicaltrials"
+      ],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Oncology (hepatobiliary) per the workbook: outside the target specialties."
+    },
+    {
+      "wb_id": "KOL_083",
+      "wb_name": "Ueli Peter",
+      "wb_specialty": "Hepatology",
+      "wb_hospital": "Kantonsspital Winterthur (KSW)",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.67,
+      "pubmed_hepatology_gi_live": 0,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 2,
+      "workbook_papers_verified": 0,
+      "workbook_papers_without_pmid": 0,
+      "verified_scores": {
+        "S1": 1,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 3,
+        "C2": 3
+      },
+      "verified_composite": 1.6,
+      "verified_tier": "Tier 2: Medium Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://www.ksw.ch/team/dr-med-ueli-peter/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://www.ksw.ch/team/dr-med-ueli-peter/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://www.ksw.ch/team/dr-med-ueli-peter/",
+          "verified": true,
+          "evidence": "ch 1988 gastschuler brandon park technical school, melbourne, australien mitgliedschaften schweizerische gesellschaft fur gastroenterologie sgg schweizerische gesellschaft fur ultraschall in der medizin sgum arztegesellschaft des"
+        },
+        {
+          "kind": "congress",
+          "claim": "KSW Gastro-News 2023: Speaker",
+          "url": "https://www.ksw.ch/app/uploads/2022/11/ksw-newsletter-november-2022.pdf",
+          "verified": true,
+          "evidence": "e\nfacharztezentrum \nglatt\nneue leitung\ntermine\nfortbildungen  \n& events\naktuelles aus dem ksw \nfur nieder­gelassene \narzt:innen newsletter\n5/2022\nfreundliche grusse\nandrea heim-jocham"
+        },
+        {
+          "kind": "cohort",
+          "claim": "SIBDCS - Swiss IBD Cohort Study",
+          "url": "https://academic.oup.com/ije/article/48/2/385/5303219",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "SIBDCS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36907848/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Head / Chair at Kantonsspital Winterthur (KSW)",
+          "url": "https://www.ksw.ch/team/dr-med-ueli-peter/",
+          "verified": true,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 11,
+      "cited_pages_readable": 8,
+      "cited_pages_naming_them": 2,
+      "own_profile_link_status": 200,
+      "in_our_data": "network_only (profile_pages)",
+      "our_bucket": "network_only",
+      "our_sources": [
+        "profile_pages"
+      ],
+      "reason_category": "Not enough verifiable activity",
+      "reason": "Our scraped sources found only the workbook's own profile page (read live) and no society, trial or congress evidence for them. Of the 11 pages the workbook cites for them, 8 could be read and 2 of those name the person. Only 0 Swiss hepatology/GI papers in 2016-2026 (the Scoring Guide's publication threshold is 5). The workbook lists 2 papers for them in 2016-2026; 0 check out on PubMed (their name, Swiss affiliation)."
+    },
+    {
+      "wb_id": "KOL_084",
+      "wb_name": "Viviane Hess",
+      "wb_specialty": "Oncology (Hepatobiliary)",
+      "wb_hospital": "Universitätsspital Basel",
+      "wb_active": "Yes",
+      "wb_tier": "Tier 2: Medium Focus",
+      "wb_composite": 1.59,
+      "pubmed_hepatology_gi_live": 6,
+      "pubmed_homonyms_rejected": 0,
+      "workbook_lists_papers_2016_2026": 2,
+      "workbook_papers_verified": 1,
+      "workbook_papers_without_pmid": 1,
+      "verified_scores": {
+        "S1": 3,
+        "S2": 1,
+        "N1": 1,
+        "N2": 1,
+        "N3": 1,
+        "N4": 1,
+        "N5": 1,
+        "C1": 1,
+        "C2": 1
+      },
+      "verified_composite": 1.35,
+      "verified_tier": "Tier 3: Low Focus",
+      "claims": [
+        {
+          "kind": "society",
+          "claim": "SASL: Member",
+          "url": "https://orcid.org/0009-0001-4514-090X",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "EASL: Member",
+          "url": "https://easl.eu/easl/leadership-and-governance/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "Swiss HePa: Member",
+          "url": "https://orcid.org/0009-0001-4514-090X",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "society",
+          "claim": "SGG/SSG: Member",
+          "url": "https://orcid.org/0009-0001-4514-090X",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "congress",
+          "claim": "Swiss Oncology & Hematology Congress 2026: Chair",
+          "url": "https://www.sohc.ch/schedule/print/530147",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT01107639",
+          "url": "https://clinicaltrials.gov/study/NCT01718808",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT01718808",
+          "url": "https://clinicaltrials.gov/study/NCT01718808",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02129335",
+          "url": "https://clinicaltrials.gov/study/NCT02129335",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct02129335\",\"orgstudyidinfo\":{\"id\":\"together\"},\"organization\":{\"fullname\":\"university hospital, base"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02289014",
+          "url": "https://clinicaltrials.gov/study/NCT02289014",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct02289014\",\"orgstudyidinfo\":{\"id\":\"kfs-3260-08-2013\"},\"organization\":{\"fullname\":\"university hospit"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT02597075",
+          "url": "https://clinicaltrials.gov/study/NCT02597075",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct02597075\",\"orgstudyidinfo\":{\"id\":\"sakk 41/14 - active-2\"},\"secondaryidinfos\":[{\"id\":\"2015-003733-1"
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT03049189",
+          "url": "https://clinicaltrials.gov/study/NCT03049189",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "trial",
+          "claim": "NCT07617610",
+          "url": "https://clinicaltrials.gov/study/NCT07617610",
+          "verified": true,
+          "evidence": "{\"protocolsection\":{\"identificationmodule\":{\"nctid\":\"nct07617610\",\"orgstudyidinfo\":{\"id\":\"sakk 41/23\"},\"organization\":{\"fullname\":\"swiss cancer institute\""
+        },
+        {
+          "kind": "trial",
+          "claim": "SAKK 77/06",
+          "url": "https://www.sakk.ch/",
+          "verified": false,
+          "evidence": null
+        },
+        {
+          "kind": "profile",
+          "claim": "Consultant / Senior Physician at Universitätsspital Basel",
+          "url": "https://www.unispital-basel.ch/en/onkologie",
+          "verified": false,
+          "evidence": null
+        }
+      ],
+      "cited_pages_checked": 17,
+      "cited_pages_readable": 13,
+      "cited_pages_naming_them": 4,
+      "own_profile_link_status": "unreachable",
+      "in_our_data": "not found by any of our sources",
+      "our_bucket": null,
+      "our_sources": [],
+      "reason_category": "Outside project scope (surgeon, oncologist or nurse)",
+      "reason": "Oncology (hepatobiliary) per the workbook: outside the target specialties."
+    }
+  ],
+  "ours_only": [
+    {
+      "our_id": "KOL_013",
+      "our_name": "Christiane Sokollik",
+      "sources": [
+        "pubmed",
+        "clinicaltrials",
+        "sibdc"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Inselspital Bern (Universitätsspital Bern)"
+    },
+    {
+      "our_id": "KOL_015",
+      "our_name": "Klaas Heyland",
+      "sources": [
+        "pubmed",
+        "clinicaltrials"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Kantonsspital Winterthur (KSW)"
+    },
+    {
+      "our_id": "KOL_021",
+      "our_name": "Carsten Posovszky",
+      "sources": [
+        "pubmed",
+        "clinicaltrials"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_024",
+      "our_name": "Christoph Jüngst",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Universitätsspital Zürich (USZ)"
+    },
+    {
+      "our_id": "KOL_026",
+      "our_name": "Frank Seibold",
+      "sources": [
+        "pubmed",
+        "sibdc"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Lindenhofspital"
+    },
+    {
+      "our_id": "KOL_027",
+      "our_name": "Franziska Righini-Grunder",
+      "sources": [
+        "pubmed",
+        "clinicaltrials"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Luzerner Kantonsspital (LUKS)"
+    },
+    {
+      "our_id": "KOL_030",
+      "our_name": "Raoul I Furlano",
+      "sources": [
+        "pubmed",
+        "clinicaltrials"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_037",
+      "our_name": "Simon Brunner",
+      "sources": [
+        "clinicaltrials"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Kantonsspital Graubünden (KSGR)"
+    },
+    {
+      "our_id": "KOL_040",
+      "our_name": "Jan Borovicka",
+      "sources": [
+        "pubmed",
+        "sgg",
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": true,
+      "hospital": "Kantonsspital St. Gallen / HOCH Health Ostschweiz"
+    },
+    {
+      "our_id": "KOL_047",
+      "our_name": "Andrew Macpherson",
+      "sources": [
+        "sgg",
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": true,
+      "hospital": "Inselspital Bern (Universitätsspital Bern)"
+    },
+    {
+      "our_id": "KOL_049",
+      "our_name": "Christoph Matter",
+      "sources": [
+        "sibdc"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_052",
+      "our_name": "Felix Brunner",
+      "sources": [
+        "swisshepa_directory"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_064",
+      "our_name": "Pierre Michetti",
+      "sources": [
+        "sibdc",
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_065",
+      "our_name": "Reiner Wiest",
+      "sources": [
+        "clinicaltrials",
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": true,
+      "hospital": "Inselspital Bern (Universitätsspital Bern)"
+    },
+    {
+      "our_id": "KOL_069",
+      "our_name": "Pascal Juillerat",
+      "sources": [
+        "pubmed",
+        "congress"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Inselspital Bern (Universitätsspital Bern)"
+    },
+    {
+      "our_id": "KOL_070",
+      "our_name": "Christian P Braegger",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": null
+    },
+    {
+      "our_id": "KOL_071",
+      "our_name": "Bernhard Morell",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Stadtspital Zürich"
+    },
+    {
+      "our_id": "KOL_072",
+      "our_name": "Daniela Denier",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Inselspital Bern (Universitätsspital Bern)"
+    },
+    {
+      "our_id": "KOL_073",
+      "our_name": "Nathalie Rock",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Hôpitaux Universitaires de Genève (HUG)"
+    },
+    {
+      "our_id": "KOL_074",
+      "our_name": "Remus Frei",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Kantonsspital St. Gallen / HOCH Health Ostschweiz"
+    },
+    {
+      "our_id": "KOL_075",
+      "our_name": "Samuel Truniger",
+      "sources": [
+        "pubmed",
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Kantonsspital St. Gallen / HOCH Health Ostschweiz"
+    },
+    {
+      "our_id": "KOL_076",
+      "our_name": "Solange Bresson-Hadni",
+      "sources": [
+        "pubmed"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": false,
+      "hospital": "Hôpitaux Universitaires de Genève (HUG)"
+    },
+    {
+      "our_id": "KOL_077",
+      "our_name": "Sophie Restellini",
+      "sources": [
+        "pubmed",
+        "congress"
+      ],
+      "grade": "verified_by_web_review",
+      "shortlisted": true,
+      "hospital": "Hôpitaux Universitaires de Genève (HUG)"
+    },
+    {
+      "our_id": "KOL_078",
+      "our_name": "Daniel Pohl",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Universitätsspital Zürich (USZ)"
+    },
+    {
+      "our_id": "KOL_079",
+      "our_name": "Emanuel Burri",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": true,
+      "hospital": "Kantonsspital Baselland (KSBL)"
+    },
+    {
+      "our_id": "KOL_080",
+      "our_name": "Irina Bergamin",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Kantonsspital St. Gallen / HOCH Health Ostschweiz"
+    },
+    {
+      "our_id": "KOL_081",
+      "our_name": "Jan Hendrik Niess",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": true,
+      "hospital": "Universitätsspital Basel / Clarunis"
+    },
+    {
+      "our_id": "KOL_082",
+      "our_name": "Jeanine Wakim El-Khoury",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Centre Hospitalier Universitaire Vaudois (CHUV)"
+    },
+    {
+      "our_id": "KOL_086",
+      "our_name": "Valeria Schindler",
+      "sources": [
+        "congress"
+      ],
+      "grade": "verified",
+      "shortlisted": false,
+      "hospital": "Universitätsspital Zürich (USZ)"
+    }
+  ]
+}

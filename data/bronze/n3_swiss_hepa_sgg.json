@@ -1,0 +1,864 @@
+{
+  "dimension": "n3_swiss_hepa_sgg",
+  "sections": {
+    "swisshepa_directory": {
+      "source": "swisshepa_directory",
+      "project_id": "dr_falk_swiss_psc",
+      "collected_at": "2026-11-25T09:05:49.290875+00:00",
+      "query": {
+        "url": "https://www.swisshepa.org/adressen/fachaerzte",
+        "entries": 28
+      },
+      "record_count": 28,
+      "records": [
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:0:Prof. Dr. med. Annalisa Berzigotti",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Annalisa Berzigotti",
+          "hospital": [
+            "INSELSPITAL",
+            "Universitätsklinik für Viszerale Chirurgie und Medizin",
+            "Hepatologie",
+            "Freiburgstrasse 18",
+            "3010 Bern"
+          ],
+          "role": [
+            "Leitende Ärztin Inselspital",
+            "INSELSPITAL"
+          ],
+          "email": "annalisa.berzigotti@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:1:Dr. med. Naomi F. Lange",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Naomi F. Lange",
+          "hospital": [
+            "INSELSPITAL",
+            "Universitätsklinik für Viszerale Chirurgie und Medizin",
+            "Hepatologie",
+            "Freiburgstrasse 18",
+            "3010 Bern"
+          ],
+          "role": [
+            "Assistenzärztin",
+            "INSELSPITAL"
+          ],
+          "email": "naomi.lange@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:2:Prof. Dr. Dr. med. Nasser Semmo",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. Dr. med. Nasser Semmo",
+          "hospital": [
+            "INSELSPITAL",
+            "Universitätsklinik für Viszerale Chirurgie und Medizin",
+            "Hepatologie",
+            "Freiburgstrasse 18",
+            "3010 Bern"
+          ],
+          "role": [
+            "Leitender Arzt",
+            "Schemmer-Worni, Klinik für Allgemein- und Viszeralchirurgie"
+          ],
+          "email": "nasser.semmo@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:3:Prof. Dr. med. Dr. h.c. Peter Schemmer",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Dr. h.c. Peter Schemmer",
+          "hospital": [
+            "INSELSPITAL",
+            "Universitätsklinik für Viszerale Chirurgie und Medizin",
+            "Hepatologie",
+            "Freiburgstrasse 18",
+            "3010 Bern"
+          ],
+          "role": [
+            "Tel.:",
+            "Mail:"
+          ],
+          "email": "klinik.schemmerworni@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:4:Dr. med. Susana G. Rodrigues, MD",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Susana G. Rodrigues, MD",
+          "hospital": [
+            "INSELSPITAL",
+            "Universitätsklinik für Viszerale Chirurgie und Medizin",
+            "Hepatologie",
+            "Freiburgstrasse 18",
+            "3010 Bern"
+          ],
+          "role": [
+            "Oberärtzin Hepatologie"
+          ],
+          "email": "susana.rodrigues@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:5:Prof. Dr. med. Martin Bolli",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Martin Bolli",
+          "hospital": [
+            "Luzerner Kantonsspital",
+            "Klinik für Allgemein- und Viszeralchirurgie",
+            "Spitalstrasse",
+            "6000 Luzern 16"
+          ],
+          "role": [],
+          "email": "viszeralchirurgie@luks.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:6:PD Dr. Dr. David Semela",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "PD Dr. Dr. David Semela",
+          "hospital": [
+            "Kantonsspital St. Gallen",
+            "Klinik für Gastroenterologie und Hepatologie",
+            "Fachbereich Hepatologie",
+            "Rorschacherstrasse 95",
+            "9007 St. Gallen"
+          ],
+          "role": [],
+          "email": "gastroenterologie@kssg.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:7:Dr. med. Felix Brunner",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Felix Brunner",
+          "hospital": [
+            "Bürgerspital Solothurn",
+            "Solothurner Spitäler SoH",
+            "Klinik für Gastroenterologie und Hepatologie",
+            "Schöngrünstrasse 43",
+            "4500 Solothurn"
+          ],
+          "role": [
+            "Stv. Chefarzt, Gastroenterologie/Hepatologie, Bürgerspital Solothurn"
+          ],
+          "email": "felix.brunner@spital.so.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:8:PD Dr. med. Benedetta Terziroli Beretta-Piccoli",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "PD Dr. med. Benedetta Terziroli Beretta-Piccoli",
+          "hospital": [
+            "EPATOCENTRO TICINO",
+            "Ospedale Regionale di Locarno",
+            "Department of Internal Medicine",
+            "Via Soldino 5",
+            "6900 Lugano"
+          ],
+          "role": [
+            "Accredited doctor, Epatocentro Ticino",
+            "Hepatology Consultant"
+          ],
+          "email": "benedetta.terziroli@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:9:Prof. Andrea De Gottardi MD PhD",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Andrea De Gottardi MD PhD",
+          "hospital": [
+            "EPATOCENTRO TICINO",
+            "Ospedale Regionale di Locarno",
+            "Department of Internal Medicine",
+            "Via Soldino 5",
+            "6900 Lugano"
+          ],
+          "role": [
+            "Leitender Arzt Hepatologie"
+          ],
+          "email": "andrea.degottardi@usi.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:10:Prof. Dr. med. Jean-François Dufour",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Jean-François Dufour",
+          "hospital": [
+            "Centre des maladies digestives Lausanne",
+            "Centre des Maladies Digestives",
+            "Avenue Ruchonnet 30",
+            "1003 Lausanne"
+          ],
+          "role": [],
+          "email": "secretariat@cmd-lausanne.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:11:Prof. Dr. med. Stephan Vavricka",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Stephan Vavricka",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Facharzt für Innere Medizin und",
+            "Facharzt für Gastroenterologie FMH"
+          ],
+          "email": "zgh@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:12:Dr. med. Roger Wanner",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Roger Wanner",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Facharzt für Gastroenterologie FMH",
+            "und Facharzt Allgemeine Innere Medizin FMH"
+          ],
+          "email": "gezh@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:13:Prof. Dr. med. Beat Müllhaupt",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Beat Müllhaupt",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Stv. Klinikdirektor und Leitender Arzt",
+            "Noch keine Einträge bei diesem Kanton vorhanden."
+          ],
+          "email": "hepatologie@usz.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:14:Prof. Dr. med. Annalisa Berzigotti",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Annalisa Berzigotti",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Leitende Ärztin Inselspital",
+            "INSELSPITAL"
+          ],
+          "email": "annalisa.berzigotti@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:15:Dr. med. Naomi F. Lange",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Naomi F. Lange",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Assistenzärztin",
+            "INSELSPITAL"
+          ],
+          "email": "naomi.lange@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:16:Prof. Dr. Dr. med. Nasser Semmo",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. Dr. med. Nasser Semmo",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Leitender Arzt",
+            "Schemmer-Worni, Klinik für Allgemein- und Viszeralchirurgie"
+          ],
+          "email": "nasser.semmo@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:17:Prof. Dr. med. Dr. h.c. Peter Schemmer",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Dr. h.c. Peter Schemmer",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Tel.:",
+            "Mail:"
+          ],
+          "email": "klinik.schemmerworni@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:18:Dr. med. Susana G. Rodrigues, MD",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Susana G. Rodrigues, MD",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Oberärtzin Hepatologie",
+            "Noch keine Einträge bei diesem Kanton vorhanden."
+          ],
+          "email": "susana.rodrigues@insel.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:19:Prof. Dr. med. Martin Bolli",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Martin Bolli",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Noch keine Einträge bei diesem Kanton vorhanden.",
+            "Facharzt/Spital/Klinik-Adressen dürfen gerne im"
+          ],
+          "email": "viszeralchirurgie@luks.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:20:PD Dr. Dr. David Semela",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "PD Dr. Dr. David Semela",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Noch keine Einträge bei diesem Kanton vorhanden.",
+            "Facharzt/Spital/Klinik-Adressen dürfen gerne im"
+          ],
+          "email": "gastroenterologie@kssg.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:21:Dr. med. Felix Brunner",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Felix Brunner",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Stv. Chefarzt, Gastroenterologie/Hepatologie, Bürgerspital Solothurn",
+            "Noch keine Einträge bei diesem Kanton vorhanden."
+          ],
+          "email": "felix.brunner@spital.so.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:22:PD Dr. med. Benedetta Terziroli Beretta-Piccoli",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "PD Dr. med. Benedetta Terziroli Beretta-Piccoli",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Accredited doctor, Epatocentro Ticino",
+            "Hepatology Consultant"
+          ],
+          "email": "benedetta.terziroli@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:23:Prof. Andrea De Gottardi MD PhD",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Andrea De Gottardi MD PhD",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Leitender Arzt Hepatologie",
+            "Noch keine Einträge bei diesem Kanton vorhanden."
+          ],
+          "email": "andrea.degottardi@usi.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:24:Prof. Dr. med. Jean-François Dufour",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Jean-François Dufour",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Noch keine Einträge bei diesem Kanton vorhanden.",
+            "Facharzt/Spital/Klinik-Adressen dürfen gerne im"
+          ],
+          "email": "secretariat@cmd-lausanne.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:25:Prof. Dr. med. Stephan Vavricka",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Stephan Vavricka",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Facharzt für Innere Medizin und",
+            "Facharzt für Gastroenterologie FMH"
+          ],
+          "email": "zgh@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:26:Dr. med. Roger Wanner",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Dr. med. Roger Wanner",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Facharzt für Gastroenterologie FMH",
+            "und Facharzt Allgemeine Innere Medizin FMH"
+          ],
+          "email": "gezh@hin.ch"
+        },
+        {
+          "source": "swisshepa_directory",
+          "source_record_id": "hepa_dir:27:Prof. Dr. med. Beat Müllhaupt",
+          "source_url": "https://www.swisshepa.org/adressen/fachaerzte",
+          "collected_at": "2026-11-25T09:05:49.290875+00:00",
+          "name": "Prof. Dr. med. Beat Müllhaupt",
+          "hospital": [
+            "Zentrum für Gastroenterologie<br>und Hepatologie AG",
+            "Vulkanplatz 8",
+            "8048 Zürich"
+          ],
+          "role": [
+            "Stv. Klinikdirektor und Leitender Arzt",
+            "Migrationsformular für Facharzt-, Spital-, Klinik-Adressen"
+          ],
+          "email": "hepatologie@usz.ch"
+        }
+      ]
+    },
+    "sgg": {
+      "source": "sgg",
+      "project_id": "dr_falk_swiss_psc",
+      "collected_at": "2026-11-25T09:05:50.754755+00:00",
+      "query": {
+        "board_url": "https://sggssg.ch/sgg/vorstand"
+      },
+      "record_count": 10,
+      "records": [
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Alain Vonlaufen",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Co-Präsident",
+          "name": "Dr. med. Alain Vonlaufen",
+          "institution_lines": [
+            "GGHA",
+            "Rue Giovanni-Gambini 8",
+            "1206 Genève"
+          ],
+          "city": "Genève"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Tobias Ehmann",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Co-Präsident",
+          "name": "Dr. med. Tobias Ehmann",
+          "institution_lines": [
+            "Spital Zofingen",
+            "4800 Zofingen"
+          ],
+          "city": "Zofingen"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Prof. Dr. med. Jan Borovicka",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Weiter- und Fortbildung",
+          "name": "Prof. Dr. med. Jan Borovicka",
+          "institution_lines": [
+            "Gastroenterologie + Hepatologie",
+            "Kantonsspital St. Gallen",
+            "9007 St. Gallen"
+          ],
+          "city": "St. Gallen"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::PD Dr. med. et phil. nat. David Semela",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Weiter- und Fortbildung Hepatologie; SASL und SGUM",
+          "name": "PD Dr. med. et phil. nat. David Semela",
+          "institution_lines": [
+            "Klinik für Gastroenterologie und Hepatologie",
+            "Kantonsspital St. Gallen",
+            "9007 St. Gallen"
+          ],
+          "city": "St. Gallen"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Prof. Dr. med. Lukas Degen",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Öffentlichkeit, MDLS",
+          "name": "Prof. Dr. med. Lukas Degen",
+          "institution_lines": [
+            "Gastroenterologie und Hepatologie",
+            "Universitätsspital Basel",
+            "4031 Basel"
+          ],
+          "city": "Basel"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Prof. Dr. med. Andrew Macpherson",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Kongresspräsidium 2027 - 2028",
+          "name": "Prof. Dr. med. Andrew Macpherson",
+          "institution_lines": [],
+          "city": null
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Ellen Isabel Utzinger",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Tarife",
+          "name": "Dr. med. Ellen Isabel Utzinger",
+          "institution_lines": [
+            "Stadtspital Zürich",
+            "8063 Zürich"
+          ],
+          "city": "Zürich"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Christopher Doerig",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Tarife",
+          "name": "Dr. med. Christopher Doerig",
+          "institution_lines": [
+            "Cabinet de gastroentérologie R30",
+            "1003 Lausanne"
+          ],
+          "city": "Lausanne"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Sophie Buyse",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Qualität",
+          "name": "Dr. med. Sophie Buyse",
+          "institution_lines": [
+            "CYGNE",
+            "En Chamard 55D",
+            "1442 Montagny-près-Yverdon"
+          ],
+          "city": "Montagny-près-Yverdon"
+        },
+        {
+          "source": "sgg",
+          "source_record_id": "BOARD::Dr. med. Daniele Antonio Riva",
+          "source_url": "https://sggssg.ch/sgg/vorstand",
+          "collected_at": "2026-11-25T09:05:49.302999+00:00",
+          "record_type": "board_member",
+          "organisation": "SGG-SSG (Swiss Society of Gastroenterology)",
+          "role": "Qualität",
+          "name": "Dr. med. Daniele Antonio Riva",
+          "institution_lines": [
+            "Gastrocentro Lugano",
+            "Via Trevano 38",
+            "6900 Lugano"
+          ],
+          "city": "Lugano"
+        }
+      ]
+    },
+    "swisshepa_docs": {
+      "source": "swisshepa_docs",
+      "project_id": "dr_falk_swiss_psc",
+      "collected_at": "2026-11-25T09:05:52.677131+00:00",
+      "query": {
+        "documents": [
+          "NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "https://www.swisshepa.org/ueber-uns/beirat/"
+        ]
+      },
+      "record_count": 10,
+      "records": [
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "nuc5_site_list:beatmllhaupt",
+          "source_url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "nuc5_site_list",
+          "year": 2019,
+          "trial": "NUC-5/PSC (EudraCT 2016-003367-19)",
+          "name": "Beat Müllhaupt",
+          "raw_name": "Prof. Dr. med. Beat Müllhaupt",
+          "institution_lines": [
+            "UniversitätsSpital Zürich, Klinik für Gastroenterologie und Hepatologie",
+            "Rämistrasse 100, 8091 Zürich"
+          ],
+          "canton": null,
+          "contact_email": "claudia.polzer@usz.ch",
+          "contact_phone": "+41 44 255 37 57",
+          "contact_is_self": false,
+          "local_file": "data\\inputs\\manual\\pdfs\\NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "nuc5_site_list:davidsemela",
+          "source_url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "nuc5_site_list",
+          "year": 2019,
+          "trial": "NUC-5/PSC (EudraCT 2016-003367-19)",
+          "name": "David Semela",
+          "raw_name": "PD Dr. Dr. David Semela",
+          "institution_lines": [
+            "Kantonsspital St. Gallen, Klinik für Gastroenterologie / Hepatologie",
+            "Rorschacherstrasse 95, 9007 St. Gallen"
+          ],
+          "canton": null,
+          "contact_email": "roman.stillhard@kssg.ch",
+          "contact_phone": "+41 71 494 27 67",
+          "contact_is_self": false,
+          "local_file": "data\\inputs\\manual\\pdfs\\NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "nuc5_site_list:markusheim",
+          "source_url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "nuc5_site_list",
+          "year": 2019,
+          "trial": "NUC-5/PSC (EudraCT 2016-003367-19)",
+          "name": "Markus Heim",
+          "raw_name": "Prof. Dr. med. Markus Heim",
+          "institution_lines": [
+            "Universitätsspital Basel",
+            "Petersgraben 4, 4031 Basel"
+          ],
+          "canton": null,
+          "contact_email": "markus.heim@clarunis.ch",
+          "contact_phone": "+41 61 265 25 25",
+          "contact_is_self": true,
+          "local_file": "data\\inputs\\manual\\pdfs\\NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "nuc5_site_list:giuseppemurgia",
+          "source_url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "nuc5_site_list",
+          "year": 2019,
+          "trial": "NUC-5/PSC (EudraCT 2016-003367-19)",
+          "name": "Giuseppe Murgia",
+          "raw_name": "Dr. Giuseppe Murgia",
+          "institution_lines": [
+            "Inselspital, UVCM Hepatology",
+            "Bauchzentrum INOA, 3010 Bern"
+          ],
+          "canton": null,
+          "contact_email": "kathrin.hus@insel.ch",
+          "contact_phone": "+41 31 632 59 33",
+          "contact_is_self": false,
+          "local_file": "data\\inputs\\manual\\pdfs\\NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "nuc5_site_list:benedettaterziroliberettapiccoli",
+          "source_url": "https://www.swisshepa.org/wp-content/uploads/2019/05/NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "nuc5_site_list",
+          "year": 2019,
+          "trial": "NUC-5/PSC (EudraCT 2016-003367-19)",
+          "name": "Benedetta Terziroli Beretta-Piccoli",
+          "raw_name": "Dr.ssa Benedetta Terziroli Beretta-Piccoli",
+          "institution_lines": [
+            "Epatocentro Ticino",
+            "Via Soldino 5, 6900 Lugano"
+          ],
+          "canton": null,
+          "contact_email": "benedetta.terziroli@hin.ch",
+          "contact_phone": "+41 91 960 85 03",
+          "contact_is_self": true,
+          "local_file": "data\\inputs\\manual\\pdfs\\NUC-5_PSC_advertisement-text_CH_fr_20190131.pdf"
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "advisory_board:benedettaterziroliberettapiccoli",
+          "source_url": "https://www.swisshepa.org/ueber-uns/beirat/",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "advisory_board",
+          "year": 2026,
+          "trial": null,
+          "name": "Benedetta Terziroli Beretta-Piccoli",
+          "raw_name": "PD Dr. med. Benedetta Terziroli Beretta-Piccoli, Lugano (TI)",
+          "institution_lines": [],
+          "canton": "TI",
+          "contact_email": null,
+          "contact_phone": null,
+          "contact_is_self": null,
+          "local_file": null
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "advisory_board:beatmllhaupt",
+          "source_url": "https://www.swisshepa.org/ueber-uns/beirat/",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "advisory_board",
+          "year": 2026,
+          "trial": null,
+          "name": "Beat Müllhaupt",
+          "raw_name": "Prof. Dr. med. Beat Müllhaupt, Zürich (ZH)",
+          "institution_lines": [],
+          "canton": "ZH",
+          "contact_email": null,
+          "contact_phone": null,
+          "contact_is_self": null,
+          "local_file": null
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "advisory_board:andreaskremer",
+          "source_url": "https://www.swisshepa.org/ueber-uns/beirat/",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "advisory_board",
+          "year": 2026,
+          "trial": null,
+          "name": "Andreas Kremer",
+          "raw_name": "Prof. Dr. med. Andreas Kremer, Zürich (ZH)",
+          "institution_lines": [],
+          "canton": "ZH",
+          "contact_email": null,
+          "contact_phone": null,
+          "contact_is_self": null,
+          "local_file": null
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "advisory_board:dariusmoradpour",
+          "source_url": "https://www.swisshepa.org/ueber-uns/beirat/",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "advisory_board",
+          "year": 2026,
+          "trial": null,
+          "name": "Darius Moradpour",
+          "raw_name": "Prof. Dr. med. Darius Moradpour, Lausanne (VD)",
+          "institution_lines": [],
+          "canton": "VD",
+          "contact_email": null,
+          "contact_phone": null,
+          "contact_is_self": null,
+          "local_file": null
+        },
+        {
+          "source": "swisshepa_docs",
+          "source_record_id": "advisory_board:peterschemmer",
+          "source_url": "https://www.swisshepa.org/ueber-uns/beirat/",
+          "collected_at": "2026-11-25T09:05:50.783851+00:00",
+          "kind": "advisory_board",
+          "year": 2026,
+          "trial": null,
+          "name": "Peter Schemmer",
+          "raw_name": "Prof. Dr. med. Dr. h.c. Peter Schemmer, Bern (BE)",
+          "institution_lines": [],
+          "canton": "BE",
+          "contact_email": null,
+          "contact_phone": null,
+          "contact_is_self": null,
+          "local_file": null
+        }
+      ]
+    }
+  }
+}

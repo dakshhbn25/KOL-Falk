@@ -1,0 +1,764 @@
+{
+  "dimension": "n1_sasl",
+  "sections": {
+    "sasl": {
+      "source": "sasl",
+      "from": "bronze sasl",
+      "stats": {
+        "mentions": 85,
+        "people_in_source": 45,
+        "kept": 16,
+        "dropped": {
+          "no_swiss_psc_evidence": 28,
+          "out_of_scope:Pathology": 1
+        },
+        "by_specialty": {
+          "Hepatology": 14,
+          "unclassified": 2
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "sasl:PERSON_0d90e24d",
+          "name": "Andreas Cerny",
+          "name_variants": [
+            "A. Cerny",
+            "Andreas Cerny"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andreas.cerny@hin.ch",
+          "phone": "091 960 85 03",
+          "institution": "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+          "swiss_affiliations": [
+            "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+            "Epatocentro Ticino, Clinica Luganese, Moncucco Hospital, Via Soldino 5, 6900 Lugano"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver). Principal investigator of SASL 40 (Swiss registry on Primar Sclerosing Cholangitis SWISS PSC). Primario at Epatocentro Ticino, Via Soldino 5, 6900 Lugano, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_study",
+              "id": "SASL 40",
+              "title": "Swiss registry on Primar Sclerosing Cholangitis SWISS PSC",
+              "year": null,
+              "role": "principal_investigator",
+              "psc_specific": true,
+              "swiss_affiliation": "Switzerland (SASL study)",
+              "url": "https://sasl.unibas.ch/7studies.php"
+            },
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Lugano::Prof. Dr. med. A. Cerny",
+              "title": "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Primario",
+              "psc_specific": false,
+              "swiss_affiliation": "Epatocentro Ticino, Via Soldino 5, 6900 Lugano",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Epatocentro Ticino, Clinica Luganese, Moncucco Hospital, Via Soldino 5, 6900 Lugano",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_fd569452",
+          "name": "Andrea De Gottardi",
+          "name_variants": [
+            "A. Gottardi",
+            "Andrea De Gottardi"
+          ],
+          "titles": [
+            "Prof Dr. med. Dr. phil.",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andrea.degottardi@luks.ch",
+          "phone": "091 811 76 37",
+          "institution": "Inselspital Bern",
+          "swiss_affiliations": [
+            "Inselspital Bern",
+            "Gastroenterologie und Hepatologie, Luzerner Kantonsspital, Spitalstrasse, 6000 Luzern"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver). Primario at Ente Ospedaliero Cantonale, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Lugano, Bellinzona, Locarno, Mendrisio::Prof. Dr. med. A.Gottardi",
+              "title": "Ente Ospedaliero Cantonale",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Primario",
+              "psc_specific": false,
+              "swiss_affiliation": "Ente Ospedaliero Cantonale",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie und Hepatologie, Luzerner Kantonsspital, Spitalstrasse, 6000 Luzern",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_f74a226d",
+          "name": "Andreas Kremer",
+          "name_variants": [
+            "A. Kremer",
+            "Andreas Kremer"
+          ],
+          "titles": [
+            "Prof Dr. med.",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andreas.kremer@usz.ch",
+          "phone": "044 255 23 85",
+          "institution": "Abteilung f. Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich",
+          "swiss_affiliations": [
+            "Abteilung f. Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich",
+            "Klinik für Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver). Leitender Arzt Hepatologie at Abteilung f. Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Zürich *::Prof. Dr. med. A. Kremer",
+              "title": "Abteilung f. Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Leitender Arzt Hepatologie",
+              "psc_specific": false,
+              "swiss_affiliation": "Abteilung f. Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Klinik für Gastroenterologie und Hepatologie, Universitätsspital Zürich, Rämistrasse 100, 8091 Zürich",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_2c084779",
+          "name": "Annalisa Berzigotti",
+          "name_variants": [
+            "A. Berzigotti",
+            "Annalisa Berzigotti",
+            "Berzigotti"
+          ],
+          "titles": [
+            "Prof Dr. med.",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "annalisa.berzigotti@insel.ch",
+          "phone": "031 632 97 62",
+          "institution": "Universitätsklinik für Viszerale Chirurgie und Medizin, Hepatologie, Inselspital, 3010 Bern",
+          "swiss_affiliations": [
+            "Universitätsklinik für Viszerale Chirurgie und Medizin, Hepatologie, Inselspital, 3010 Bern",
+            "Hepatology, UVCM, Inselspital, Murtenstrasse 35, 3008 Bern"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver). Chefarzt at Universitätsklinik für Viszerale Chirurgie und Medizin, Hepatologie, Inselspital, 3010 Bern, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Bern *::Prof. Dr. med. A. Berzigotti",
+              "title": "Universitätsklinik für Viszerale Chirurgie und Medizin, Hepatologie, Inselspital, 3010 Bern",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Chefarzt",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsklinik für Viszerale Chirurgie und Medizin, Hepatologie, Inselspital, 3010 Bern",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Hepatology , UVCM, Inselspital, Murtenstrasse 35, 3008 Bern",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_fd6d5edc",
+          "name": "David Semela",
+          "name_variants": [
+            "D. Semela",
+            "David Semela"
+          ],
+          "titles": [
+            "PD Dr. Dr.",
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "david.semela@kssg.ch",
+          "phone": "071 494 10 65",
+          "institution": "Gastroenterologie/Hepatologie, Kantonsspital St.Gallen, CH-9007 St.Gallen",
+          "swiss_affiliations": [
+            "Gastroenterologie/Hepatologie, Kantonsspital St.Gallen, CH-9007 St.Gallen",
+            "Klinik für Gastroenterologie & Hepatologie, Kantonsspital St. Gallen, Rorschacherstrasse 95, 9007 St. Gallen"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "President of SASL (Swiss Association for the Study of the Liver). Leitender Arzt Hepatologie at Gastroenterologie/Hepatologie, Kantonsspital St.Gallen, CH-9007 St.Gallen, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::St.Gallen::PD Dr. med. D. Semela",
+              "title": "Gastroenterologie/Hepatologie, Kantonsspital St.Gallen, CH-9007 St.Gallen",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Leitender Arzt Hepatologie",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie/Hepatologie, Kantonsspital St.Gallen, CH-9007 St.Gallen",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "President",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: President",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Klinik für Gastroenterologie & Hepatologie, Kantonsspital St. Gallen, Rorschacherstrasse 95, 9007 St. Gallen",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_4cce0acd",
+          "name": "Nicolas Goossens",
+          "name_variants": [
+            "N. Goossens",
+            "Nicolas Goossens"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "nicolas.goossens@hug.ch",
+          "phone": "022 372 93 55",
+          "institution": "Département Médecine interne, Service de gastro-entérologie et d'hépatologie, Hôpitaux universitaires de Genève, Rue Micheli-du-Crest 24, 1211 Genève 14",
+          "swiss_affiliations": [
+            "Département Médecine interne, Service de gastro-entérologie et d'hépatologie, Hôpitaux universitaires de Genève, Rue Micheli-du-Crest 24, 1211 Genève 14",
+            "Service de Gastroentérologie & Hépatologie, Hôpitaux Universitaires de Genève, Rue Gabrielle-Perret-Gentil 4, 1211 Geneva"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver). Médecin-chef de service at Département Médecine interne, Service de gastro-entérologie et d'hépatologie, Hôpitaux universitaires de Genève, Rue Micheli-du-Crest 24, 1211 Genève 14, listed by SASL as a Swiss liver centre.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Genève *::PD Dr.med. N. Goossens",
+              "title": "Département Médecine interne, Service de gastro-entérologie et d'hépatologie, Hôpitaux universitaires de Genève, Rue Micheli-du-Crest 24, 1211 Genève 14",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Médecin-chef de service",
+              "psc_specific": false,
+              "swiss_affiliation": "Département Médecine interne, Service de gastro-entérologie et d'hépatologie, Hôpitaux universitaires de Genève, Rue Micheli-du-Crest 24, 1211 Genève 14",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            },
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Service de Gastroentérologie & Hépatologie, Hôpitaux Universitaires de Genève, Rue Gabrielle-Perret-Gentil 4, 1211 Geneva",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_7b827a10",
+          "name": "Anja Lachenmayer",
+          "name_variants": [
+            "Anja Lachenmayer"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "anja.lachenmayer@insel.ch",
+          "phone": null,
+          "institution": "Klinik für Viszerale Chirurgie und Medizin, Inselspital, Freiburgstrasse 4, 3010 Bern",
+          "swiss_affiliations": [
+            "Klinik für Viszerale Chirurgie und Medizin, Inselspital, Freiburgstrasse 4, 3010 Bern"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Klinik für Viszerale Chirurgie und Medizin, Inselspital, Freiburgstrasse 4, 3010 Bern",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_72575bd2",
+          "name": "B. Helbling",
+          "name_variants": [
+            "B. Helbling"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": "043 268 79 64",
+          "institution": "Gastroenterologie Hepatologie, Bethanien, Toblerstrasse 51, 8044 Zürich",
+          "swiss_affiliations": [
+            "Gastroenterologie Hepatologie, Bethanien, Toblerstrasse 51, 8044 Zürich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Contact at Gastroenterologie Hepatologie, Bethanien, Toblerstrasse 51, 8044 Zürich, listed by SASL as a Swiss liver centre. No PSC-specific SASL study found.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Zürich::Dr. med. B. Helbling",
+              "title": "Gastroenterologie Hepatologie, Bethanien, Toblerstrasse 51, 8044 Zürich",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie Hepatologie, Bethanien, Toblerstrasse 51, 8044 Zürich",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_27237d32",
+          "name": "Christine Bernsmeier",
+          "name_variants": [
+            "Bernsmeier",
+            "Christine Bernsmeier"
+          ],
+          "titles": [
+            "Prof. Dr. Dr."
+          ],
+          "orcid": null,
+          "email": "c.bernsmeier@unibas.ch",
+          "phone": null,
+          "institution": "Gastroenterology & Hepatology, University Hospital Basel, Petersgraben 4, 4031 Basel",
+          "swiss_affiliations": [
+            "Gastroenterology & Hepatology, University Hospital Basel, Petersgraben 4, 4031 Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology & Hepatology, University Hospital Basel, Petersgraben 4, 4031 Basel",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_c242ddc1",
+          "name": "Darius Moradpour",
+          "name_variants": [
+            "D. Moradpour",
+            "Darius Moradpour"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": "021 314 47 19",
+          "institution": "Division de Gastroenterologie et d'Hépatologie, Policlinique médicale universitaire, Av du Bugnon 44, 1011 Lausanne",
+          "swiss_affiliations": [
+            "Division de Gastroenterologie et d'Hépatologie, Policlinique médicale universitaire, Av du Bugnon 44, 1011 Lausanne"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Médecin-chef de service at Division de Gastroenterologie et d'Hépatologie, Policlinique médicale universitaire, Av du Bugnon 44, 1011 Lausanne, listed by SASL as a Swiss liver centre. No PSC-specific SASL study found.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Lausanne::Prof. Dr. med. D. Moradpour",
+              "title": "Division de Gastroenterologie et d'Hépatologie, Policlinique médicale universitaire, Av du Bugnon 44, 1011 Lausanne",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Médecin-chef de service",
+              "psc_specific": false,
+              "swiss_affiliation": "Division de Gastroenterologie et d'Hépatologie, Policlinique médicale universitaire, Av du Bugnon 44, 1011 Lausanne",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_98d1e378",
+          "name": "Joachim C. Mertens",
+          "name_variants": [
+            "Joachim C. Mertens"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "joachim.mertens@gastrozentrum.ch",
+          "phone": null,
+          "institution": "Gastroenterology & Hepatology, Klinik Hirslanden, 8091 Zürich",
+          "swiss_affiliations": [
+            "Gastroenterology & Hepatology, Klinik Hirslanden, 8091 Zürich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology & Hepatology, Klinik Hirslanden, 8091 Zürich",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_5c0fc444",
+          "name": "Magdalena Filipowicz Sinnreich",
+          "name_variants": [
+            "Magdalena Filipowicz Sinnreich"
+          ],
+          "titles": [
+            "Prof. Dr. Dr."
+          ],
+          "orcid": null,
+          "email": "magdalena.filipowicz@unibas.ch",
+          "phone": "+41614003129",
+          "institution": "Department of Gastroenterology and Hepatology, Kantonsspital Baselland, Rheinstrasse 26, 4410 Liestal",
+          "swiss_affiliations": [
+            "Department of Gastroenterology and Hepatology, Kantonsspital Baselland, Rheinstrasse 26, 4410 Liestal"
+          ],
+          "city": "Liestal",
+          "canton": "BL",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Secretary/Treasurer on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Secretary/Treasurer",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Secretary/Treasurer",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Department of Gastroenterology and Hepatology, Kantonsspital Baselland, Rheinstrasse 26, 4410 Liestal",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_2d364b37",
+          "name": "Markus Heim",
+          "name_variants": [
+            "M. H. Heim",
+            "M. Heim",
+            "Markus Heim"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": "061 777 75 75",
+          "institution": "Klinik für Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, 4002 Basel",
+          "swiss_affiliations": [
+            "Klinik für Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, 4002 Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Chefarzt at Klinik für Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, 4002 Basel, listed by SASL as a Swiss liver centre. No PSC-specific SASL study found.",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "sasl_center_head",
+              "id": "CENTER::Basel::Prof. Dr. med. M. Heim",
+              "title": "Klinik für Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, 4002 Basel",
+              "year": null,
+              "role": "center_head",
+              "contact_role": "Chefarzt",
+              "psc_specific": false,
+              "swiss_affiliation": "Klinik für Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, 4002 Basel",
+              "url": "https://sasl.unibas.ch/5investigators.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_c1dcb127",
+          "name": "Montserrat Fraga",
+          "name_variants": [
+            "Montserrat Fraga"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "montserrat.fraga@chuv.ch",
+          "phone": null,
+          "institution": "Service de Gastro-Entérologie et d’Hépatologie, CHUV, Rue du Bugnon 44, 1011 Lausanne",
+          "swiss_affiliations": [
+            "Service de Gastro-Entérologie et d’Hépatologie, CHUV, Rue du Bugnon 44, 1011 Lausanne"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Service de Gastro-Entérologie et d’Hépatologie, CHUV, Rue du Bugnon 44, 1011 Lausanne",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_f1ea0efe",
+          "name": "Patrizia Künzler",
+          "name_variants": [
+            "Patrizia Künzler"
+          ],
+          "titles": [
+            "Dr. sc. med."
+          ],
+          "orcid": null,
+          "email": "patrizia.kuenzler-heule@h-och.ch",
+          "phone": null,
+          "institution": "Gastroenterologie/Hepatologie sowie Entwicklung und Qualitätsmanagement Pflege, HOCH Kantonsspital St.Gallen, Rorschacherstr. 95, 9014 St. Gallen",
+          "swiss_affiliations": [
+            "Gastroenterologie/Hepatologie sowie Entwicklung und Qualitätsmanagement Pflege, HOCH Kantonsspital St.Gallen, Rorschacherstr. 95, 9014 St. Gallen"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie/Hepatologie sowie Entwicklung und Qualitätsmanagement Pflege, HOCH Kantonsspital St.Gallen, Rorschacherstr. 95, 9014 St. Gallen",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        },
+        {
+          "silver_id": "sasl:PERSON_14dde1f6",
+          "name": "Valerie McLin",
+          "name_variants": [
+            "Valerie McLin"
+          ],
+          "titles": [
+            "Prof Dr. med."
+          ],
+          "orcid": null,
+          "email": "valerie.mclin@hcuge.ch",
+          "phone": null,
+          "institution": "Département de l’Enfant et de l’Adolescent, Hôpitaux Universitaires de Genève, r. Willy Donzé 6, 1211 Geneve 14",
+          "swiss_affiliations": [
+            "Département de l’Enfant et de l’Adolescent, Hôpitaux Universitaires de Genève, r. Willy Donzé 6, 1211 Geneve 14"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Council member on the SASL council (Swiss Association for the Study of the Liver).",
+          "evidence": [
+            {
+              "source": "sasl",
+              "type": "society_role",
+              "organisation": "SASL",
+              "role": "Council member",
+              "level": "council",
+              "id": "SASL-COUNCIL",
+              "title": "SASL Council: Council member",
+              "year": null,
+              "psc_specific": false,
+              "swiss_affiliation": "Département de l’Enfant et de l’Adolescent, Hôpitaux Universitaires de Genève, r. Willy Donzé 6, 1211 Geneve 14",
+              "swiss_contact": true,
+              "url": "https://sasl.unibas.ch/5council.php"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

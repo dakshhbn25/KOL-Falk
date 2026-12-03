@@ -1,0 +1,2589 @@
+{
+  "dimension": "s2_trials",
+  "sections": {
+    "clinicaltrials": {
+      "source": "clinicaltrials",
+      "from": "bronze clinicaltrials",
+      "stats": {
+        "mentions": 343,
+        "people_in_source": 164,
+        "kept": 37,
+        "dropped": {
+          "no_swiss_psc_evidence": 127
+        },
+        "by_specialty": {
+          "Hepatology": 8,
+          "unclassified": 25,
+          "GI/IBD": 4
+        },
+        "identity_review_items": 0
+      },
+      "identity_review": [],
+      "kols": [
+        {
+          "silver_id": "clinicaltrials:PERSON_0d90e24d",
+          "name": "Andreas Cerny",
+          "name_variants": [
+            "Andreas Cerny"
+          ],
+          "titles": [
+            "Prof. Dr. med",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andreas.cerny@hin.ch",
+          "phone": "+41 91 910 6570",
+          "institution": "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+          "swiss_affiliations": [
+            "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+            "Ticino Liver Centre, Lugano, Switzerland",
+            "Epatocentro Ticino, Lugano, Switzerland"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Central contact / Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Fondazione Epatocentro Ticino, Lugano, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06887036",
+              "title": "Methylene Blue Treatment of Chronic Hepatitis B Virus Infection",
+              "year": 2025,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT06887036"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06887036",
+              "title": "Methylene Blue Treatment of Chronic Hepatitis B Virus Infection",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Epatocentro Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06887036"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Ticino Liver Centre, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Ticino Liver Centre, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT07051863",
+              "title": "Prospective Cohort and Biobank of Patients With Nonalcoholic Fatty Liver Disease",
+              "year": 2023,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT07051863"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT07051863",
+              "title": "Prospective Cohort and Biobank of Patients With Nonalcoholic Fatty Liver Disease",
+              "year": 2023,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07051863"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Fondazione Epatocentro Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_fd569452",
+          "name": "Andrea De Gottardi",
+          "name_variants": [
+            "Andrea De Gottardi"
+          ],
+          "titles": [
+            "MD",
+            "Privatdozent",
+            "Prof. Dr. med",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andrea.degottardi@eoc.ch",
+          "phone": "+41 41 205 21 31",
+          "institution": "Luzerner Kantonsspital, Lucerne, Switzerland",
+          "swiss_affiliations": [
+            "Luzerner Kantonsspital, Lucerne, Switzerland",
+            "Insel Gruppe AG, University Hospital Bern",
+            "Gastroenterology and Hepatology, Cantonal Hospital Ticino, Lugano, Switzerland",
+            "Ente Ospedaliero Cantonale, Lugano, Switzerland"
+          ],
+          "city": "Lucerne",
+          "canton": "LU",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Luzerner Kantonsspital, Lucerne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Cantonal Hospital Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Cantonal Hospital Ticino, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT04615091",
+              "title": "Non-invasive Methods and Surgical Risk Stratification in Cirrhotics Undergoing Elective Extrahepatic Surgery",
+              "year": 2020,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Ente Ospedaliero Cantonale, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT04615091"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT03422419",
+              "title": "TIPS or Anticoagulation in Portal Vein Thrombosis",
+              "year": 2018,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Insel Gruppe AG, University Hospital Bern",
+              "url": "https://clinicaltrials.gov/study/NCT03422419"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT04326946",
+              "title": "International Alfapump Cohort Study",
+              "year": 2018,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Insel Gruppe AG, University Hospital Bern",
+              "url": "https://clinicaltrials.gov/study/NCT04326946"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Luzerner Kantonsspital, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Luzerner Kantonsspital, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Luzerner Kantonsspital, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT01532427",
+              "title": "ALFApump System Post Marketing Surveillance Registry",
+              "year": 2012,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Insel Gruppe AG, University Hospital Bern",
+              "url": "https://clinicaltrials.gov/study/NCT01532427"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_f74a226d",
+          "name": "Andreas Kremer",
+          "name_variants": [
+            "Andreas Kremer"
+          ],
+          "titles": [
+            "Prof. Dr.",
+            "Prof. Dr. med",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "andreas.kremer@usz.ch",
+          "phone": "+41 44 255 85 48",
+          "institution": "Universitätsspital Zürich, Zurich, Switzerland",
+          "swiss_affiliations": [
+            "Universitätsspital Zürich, Zurich, Switzerland",
+            "Gastroenterology and Hepatology, University Hospital Zurich, Zurich, Switzerland",
+            "University Hospital Zurich, Zurich, Switzerland",
+            "University Hospital Zürich, Zurich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 4 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT07549607 Clinical Characterization of Patients With Primary Biliary Cirrhosis T; NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Universitätsspital Zürich, Zurich, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07549607",
+              "title": "Clinical Characterization of Patients With Primary Biliary Cirrhosis Treated With Seladelpar in the Real-life Setting",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Clinic for Gastroenterology and Hepatology; University Hospital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07549607"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06717919",
+              "title": "HOPE Against Cancer Recurrence in HCC",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Hospital Zurich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06717919"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06717919",
+              "title": "HOPE Against Cancer Recurrence in HCC",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Hospital Zurich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06717919"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, University Hospital Zurich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, University Hospital Zurich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Universitätsspital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_7b6a82ab",
+          "name": "Guido Stirnimann",
+          "name_variants": [
+            "Guido Stirnimann"
+          ],
+          "titles": [
+            "Dr. med.",
+            "MD"
+          ],
+          "orcid": null,
+          "email": "guido.stirnimann@insel.ch",
+          "phone": "+41 31 632 47 13",
+          "institution": "Inselspital, Bern, Switzerland",
+          "swiss_affiliations": [
+            "Inselspital, Bern, Switzerland",
+            "Berne, University Hospital, University of Berne, Switzerland",
+            "Insel Gruppe AG, University Hospital Bern",
+            "Department of Visceral Surgery and Medicine, University Hospital Inselspital, Berne, Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 4 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06165341 Study to Learn About the Safety of Fazirsiran and if it Can Help Peopl; NCT05677971 Study to Check the Safety of Fazirsiran and Learn if Fazirsiran Can He; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Inselspital, Bern, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06165341",
+              "title": "Study to Learn About the Safety of Fazirsiran and if it Can Help People With Alpha-1 Antitrypsin Liver Disease With Mild Liver Scarring (Fibrosis)",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Bern, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06165341"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT05677971",
+              "title": "Study to Check the Safety of Fazirsiran and Learn if Fazirsiran Can Help People With Liver Disease and Scarring (Fibrosis) Due to an Abnormal Version of Alpha-1 Antitrypsin Protein",
+              "year": 2023,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT05677971"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT04874428",
+              "title": "Direct Oral Anticoagulants (Rivaroxaban and Apixaban) in Patients With Liver Cirrhosis",
+              "year": 2021,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Insel Gruppe AG, University Hospital Bern",
+              "url": "https://clinicaltrials.gov/study/NCT04874428"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT04874428",
+              "title": "Direct Oral Anticoagulants (Rivaroxaban and Apixaban) in Patients With Liver Cirrhosis",
+              "year": 2021,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT04874428"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT04874428",
+              "title": "Direct Oral Anticoagulants (Rivaroxaban and Apixaban) in Patients With Liver Cirrhosis",
+              "year": 2021,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Department of Visceral Surgery and Medicine, University Hospital Inselspital, Berne, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT04874428"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT03522259",
+              "title": "Rivaroxaban as Thrombosis Prophylaxis in Bariatric Surgery",
+              "year": 2018,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Berne, University Hospital, University of Berne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03522259"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_27237d32",
+          "name": "Christine Bernsmeier",
+          "name_variants": [
+            "Christine Bernsmeier"
+          ],
+          "titles": [
+            "PD Dr. med. Dr. phil.",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "christine.bernsmeier@clarunis.ch",
+          "phone": "+41 61 265 2525",
+          "institution": "University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland, Basel, Switzerland",
+          "swiss_affiliations": [
+            "University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland, Basel, Switzerland",
+            "Gastroenterologie und Hepatologie Clarunis - Universitäres Bauchzentrum Universitätsspital Basel, Basel, Switzerland",
+            "Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, Basel, Switzerland",
+            "Gastroenterologie und Hepatologie Clarunis - Universitäres Bauchzentrum, Universitätsspital Basel, Basel, Switzerland"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland, Basel, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Centre for Gastrointestinal and Liver Diseases, University Hospital Basel, Switzerland, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Gastroenterologie und Hepatologie Clarunis - Universitäres Bauchzentrum Universitätsspital Basel, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie und Hepatologie, Clarunis - Universitäres Bauchzentrum Basel, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterologie und Hepatologie Clarunis - Universitäres Bauchzentrum, Universitätsspital Basel, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_fd6d5edc",
+          "name": "David Semela",
+          "name_variants": [
+            "David Semela"
+          ],
+          "titles": [
+            "MD",
+            "PD Dr.",
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "david.semela@kssg.ch",
+          "phone": "+4171 4941216",
+          "institution": "Kantonsspital St.Gallen, Sankt Gallen, Switzerland",
+          "swiss_affiliations": [
+            "Kantonsspital St.Gallen, Sankt Gallen, Switzerland",
+            "Gastroenterology and Hepatology, Cantonal Hospital St. Gallen, Sankt Gallen, Switzerland",
+            "Kantonsspital St. Gallen, Sankt Gallen, Switzerland"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kantonsspital St.Gallen, Sankt Gallen, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07302919",
+              "title": "Transarterial Chemoembolization (TACE) Plus ABCB1 Inhibition Versus TACE Alone in Patients With Hepatocellular Carcinoma",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital St. Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07302919"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07302919",
+              "title": "Transarterial Chemoembolization (TACE) Plus ABCB1 Inhibition Versus TACE Alone in Patients With Hepatocellular Carcinoma",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital St. Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07302919"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Cantonal Hospital St. Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Cantonal Hospital St. Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kantonsspital St.Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital St.Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital St.Gallen, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_e3649c35",
+          "name": "Martin D. Berger",
+          "name_variants": [
+            "Martin Berger",
+            "Martin D. Berger"
+          ],
+          "titles": [
+            "Prof",
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "martin.berger@insel.ch",
+          "phone": "+41 31 632 41 14",
+          "institution": "Inselspital Bern University Hospital, Bern, Switzerland",
+          "swiss_affiliations": [
+            "Inselspital Bern University Hospital, Bern, Switzerland",
+            "Inselspital Bern, Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Central contact / Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Inselspital Bern University Hospital, Bern, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern University Hospital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern University Hospital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07617610",
+              "title": "Primary and Acquired Resistance to Targeted Treatment in BRAF V600E-mutated Metastatic Colorectal Cancer",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07617610"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07617610",
+              "title": "Primary and Acquired Resistance to Targeted Treatment in BRAF V600E-mutated Metastatic Colorectal Cancer",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07617610"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_5d4af6a7",
+          "name": "Montserrat Fraga Christinet",
+          "name_variants": [
+            "Montserrat Fraga",
+            "Montserrat Fraga Christinet"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "montserrat.fraga@chuv.ch",
+          "phone": "+41 21 314 04 33",
+          "institution": "CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland",
+          "swiss_affiliations": [
+            "CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland",
+            "Gastroenterology and Hepatology, Lausanne University Hospital, Lausanne, Switzerland"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Lausanne University Hospital, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT06092385",
+              "title": "SASL Swiss Cirrhosis Cohort",
+              "year": 2024,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Gastroenterology and Hepatology, Lausanne University Hospital, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06092385"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "CHUV: Centre hospitalier universitaire vaudois, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_aeef5fb1",
+          "name": "Andreas Nydegger",
+          "name_variants": [
+            "Andreas Nydegger"
+          ],
+          "titles": [
+            "Dr.",
+            "MD"
+          ],
+          "orcid": null,
+          "email": "andreas.nydegger@chuv.ch",
+          "phone": "+41 21 314 11 11",
+          "institution": "CHUV Département femme-mère-enfant, Lausanne, Switzerland",
+          "swiss_affiliations": [
+            "CHUV Département femme-mère-enfant, Lausanne, Switzerland",
+            "Centre Hospitalier Universitaire Vaudois (CHUV), Lausanne, Switzerland",
+            "Centre Hospitalier Universitaire Vaudois, Lausanne, Switzerland"
+          ],
+          "city": "Lausanne",
+          "canton": "VD",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: CHUV Département femme-mère-enfant, Lausanne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06100289",
+              "title": "A Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis or Crohn's Disease",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Centre Hospitalier Universitaire Vaudois (CHUV), Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06100289"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06405087",
+              "title": "A Long-Term Extension Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis (UC) or Crohn's Disease (CD)",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Centre Hospitalier Universitaire Vaudois, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06405087"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "CHUV Département femme-mère-enfant, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "CHUV Département femme-mère-enfant, Lausanne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_b17c9c33",
+          "name": "Christiane Sokollik",
+          "name_variants": [
+            "Christiane Sokollik"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": "christiane.sokollik@insel.ch",
+          "phone": "+4131 632 50 93",
+          "institution": "Kinderklinik, INSELSpital, Universität Bern, Pädiatrische Gastroenterologie, Hepatologie und Ernährung, Bern, Switzerland",
+          "swiss_affiliations": [
+            "Kinderklinik, INSELSpital, Universität Bern, Pädiatrische Gastroenterologie, Hepatologie und Ernährung, Bern, Switzerland",
+            "Inselspital, Universitatsspital Bern, Kinderklinik, Julie-von-Jenner-Haus, Bern, Switzerland",
+            "University Hospital of Bern, Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kinderklinik, INSELSpital, Universität Bern, Pädiatrische Gastroenterologie, Hepatologie und Ernährung, Bern, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06100289",
+              "title": "A Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis or Crohn's Disease",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital, Universitatsspital Bern, Kinderklinik, Julie-von-Jenner-Haus, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06100289"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06405087",
+              "title": "A Long-Term Extension Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis (UC) or Crohn's Disease (CD)",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University Hospital of Bern, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06405087"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kinderklinik, INSELSpital, Universität Bern, Pädiatrische Gastroenterologie, Hepatologie und Ernährung, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kinderklinik, INSELSpital, Universität Bern, Pädiatrische Gastroenterologie, Hepatologie und Ernährung, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_91ea1f87",
+          "name": "Ralph Fritsch",
+          "name_variants": [
+            "Ralph Fritsch"
+          ],
+          "titles": [
+            "MD",
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "ralph.fritsch@usz.ch",
+          "phone": "+41 44 255 48 74",
+          "institution": "Universitätsspital Zürich USZ, Zurich, Switzerland",
+          "swiss_affiliations": [
+            "Universitätsspital Zürich USZ, Zurich, Switzerland",
+            "Universitätsspital Zürich, Zurich, Switzerland",
+            "University of Zurich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Universitätsspital Zürich USZ, Zurich, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07617610",
+              "title": "Primary and Acquired Resistance to Targeted Treatment in BRAF V600E-mutated Metastatic Colorectal Cancer",
+              "year": 2025,
+              "role": "study_chair",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "University of Zurich",
+              "url": "https://clinicaltrials.gov/study/NCT07617610"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07617610",
+              "title": "Primary and Acquired Resistance to Targeted Treatment in BRAF V600E-mutated Metastatic Colorectal Cancer",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich USZ, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07617610"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07617610",
+              "title": "Primary and Acquired Resistance to Targeted Treatment in BRAF V600E-mutated Metastatic Colorectal Cancer",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich USZ, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07617610"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_f1187e09",
+          "name": "Reiner Wiest",
+          "name_variants": [
+            "Reiner Wiest"
+          ],
+          "titles": [
+            "Prof. Dr. med."
+          ],
+          "orcid": null,
+          "email": "reiner.wiest@insel.ch",
+          "phone": "+41 31 632 59 41",
+          "institution": "Inselspital Bern University Hospital, Bern, Switzerland",
+          "swiss_affiliations": [
+            "Inselspital Bern University Hospital, Bern, Switzerland",
+            "Inselspital Bern University Hospital"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Central contact / Principal investigator / Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Inselspital Bern University Hospital, Bern, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern University Hospital",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern University Hospital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Inselspital Bern University Hospital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_d686979c",
+          "name": "Benedetta Terziroli Beretta-Piccoli",
+          "name_variants": [
+            "Benedetta Terziroli Beretta-Piccoli"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": "benedetta.terziroliberetta-piccoli@eoc.ch",
+          "phone": "+41 91 811 7637",
+          "institution": "EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland",
+          "swiss_affiliations": [
+            "EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland"
+          ],
+          "city": "Lugano",
+          "canton": "TI",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "EOC Ospedale Regionale di Lugano - Italiano, Lugano, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_b84cfc33",
+          "name": "Björn Becker",
+          "name_variants": [
+            "Björn Becker"
+          ],
+          "titles": [
+            "Dr. med.",
+            "MD"
+          ],
+          "orcid": null,
+          "email": "bjoern.becker@ksw.ch",
+          "phone": "+41 052 266 21 21",
+          "institution": "Kantonsspital Winterthur, Winterthur, Switzerland",
+          "swiss_affiliations": [
+            "Kantonsspital Winterthur, Winterthur, Switzerland"
+          ],
+          "city": "Winterthur",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kantonsspital Winterthur, Winterthur, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kantonsspital Winterthur, Winterthur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Winterthur, Winterthur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Winterthur, Winterthur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_7c49e85d",
+          "name": "Carsten Posovszky",
+          "name_variants": [
+            "Carsten Posovszky"
+          ],
+          "titles": [
+            "Prof. Dr. med"
+          ],
+          "orcid": null,
+          "email": "carsten.posovszky@kispi.uzh.ch",
+          "phone": "+41 44 249 60 41",
+          "institution": "Universitäts-Kinderspital Zürich - Eleonorenstiftung, Zurich, Switzerland",
+          "swiss_affiliations": [
+            "Universitäts-Kinderspital Zürich - Eleonorenstiftung, Zurich, Switzerland",
+            "Universitats-Kinderspital, Zurich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Universitäts-Kinderspital Zürich - Eleonorenstiftung, Zurich, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06100289",
+              "title": "A Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis or Crohn's Disease",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "other",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitats-Kinderspital, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06100289"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Universitäts-Kinderspital Zürich - Eleonorenstiftung, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitäts-Kinderspital Zürich - Eleonorenstiftung, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_47c9fc98",
+          "name": "Giulia Magini",
+          "name_variants": [
+            "Giulia Magini"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "giulia.magini@hug.ch",
+          "phone": "+41 22 372 93 40",
+          "institution": "Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland",
+          "swiss_affiliations": [
+            "Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Service de Gastroentérologie & Hépatologie, Département des Spécialités, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_5c0fc444",
+          "name": "Magdalena Filipowicz-Sinnreich",
+          "name_variants": [
+            "Magdalena Filipowicz-Sinnreich"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": "magdalena.filipowicz@ksbl.ch",
+          "phone": "+41 61 925 23 60",
+          "institution": "Kantonsspital Baselland, Liestal, Switzerland",
+          "swiss_affiliations": [
+            "Kantonsspital Baselland, Liestal, Switzerland"
+          ],
+          "city": "Liestal",
+          "canton": "BL",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kantonsspital Baselland, Liestal, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kantonsspital Baselland, Liestal, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Baselland, Liestal, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Baselland, Liestal, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_cb148bb8",
+          "name": "Simon Brunner",
+          "name_variants": [
+            "Simon Brunner"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "simon.brunner@ksgr.ch",
+          "phone": "+41 81 256 63 07",
+          "institution": "Kantonsspital Graubünden, Chur, Switzerland",
+          "swiss_affiliations": [
+            "Kantonsspital Graubünden, Chur, Switzerland"
+          ],
+          "city": "Chur",
+          "canton": "GR",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 3 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kantonsspital Graubünden, Chur, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kantonsspital Graubünden, Chur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Graubünden, Chur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Graubünden, Chur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_d35df75a",
+          "name": "Franziska Righini-Grunder",
+          "name_variants": [
+            "Franziska Righini-Grunder"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "franziska.righini@luks.ch",
+          "phone": "+4141 205 32 09",
+          "institution": "Kinderspital Luzern LUKS, Pädiatrische Gastroenterologie, Lucerne, Switzerland",
+          "swiss_affiliations": [
+            "Kinderspital Luzern LUKS, Pädiatrische Gastroenterologie, Lucerne, Switzerland"
+          ],
+          "city": "Lucerne",
+          "canton": "LU",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Kinderspital Luzern LUKS, Pädiatrische Gastroenterologie, Lucerne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Kinderspital Luzern LUKS, Pädiatrische Gastroenterologie, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kinderspital Luzern LUKS, Pädiatrische Gastroenterologie, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_3a51eecf",
+          "name": "Klaas Heyland",
+          "name_variants": [
+            "Klaas Heyland"
+          ],
+          "titles": [
+            "Dr. med.",
+            "MD"
+          ],
+          "orcid": null,
+          "email": "klaas.heyland@ksw.ch",
+          "phone": "+41 52 266 21 21",
+          "institution": "Pädiatrische Gastroenterologie Departement Kinder- und Jugendmedizin Kantonsspital Winterthur, Winterthur, Switzerland",
+          "swiss_affiliations": [
+            "Pädiatrische Gastroenterologie Departement Kinder- und Jugendmedizin Kantonsspital Winterthur, Winterthur, Switzerland",
+            "Kinderspital Winterthur, Klinik für Gastroenterologie & Hepatologie, Winterthur, Switzerland"
+          ],
+          "city": "Winterthur",
+          "canton": "ZH",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Pädiatrische Gastroenterologie Departement Kinder- und Jugendmedizin Kantonsspital Winterthur, Winterthur, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Pädiatrische Gastroenterologie Departement Kinder- und Jugendmedizin Kantonsspital Winterthur, Winterthur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Kinderspital Winterthur, Klinik für Gastroenterologie & Hepatologie, Winterthur, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_4a8f00ac",
+          "name": "Pascal Müller",
+          "name_variants": [
+            "Pascal Müller"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": "pascal.mueller@kispisg.ch",
+          "phone": "+4171 243 13 44",
+          "institution": "Ostschweizer Kinderspital, Sankt Gallen, Switzerland",
+          "swiss_affiliations": [
+            "Ostschweizer Kinderspital, Sankt Gallen, Switzerland"
+          ],
+          "city": "St. Gallen",
+          "canton": "SG",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Ostschweizer Kinderspital, Sankt Gallen, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Ostschweizer Kinderspital, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Ostschweizer Kinderspital, Sankt Gallen, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_e17d2bf1",
+          "name": "Raoul Furlano",
+          "name_variants": [
+            "Raoul Furlano"
+          ],
+          "titles": [
+            "PD MD"
+          ],
+          "orcid": null,
+          "email": "raoul.furlano@ukbb.ch",
+          "phone": "+4161 704 12 13",
+          "institution": "Universitäts-Kinderspital beider Basel UKBB, Gastroenterologie&Ernährung, Basel, Switzerland",
+          "swiss_affiliations": [
+            "Universitäts-Kinderspital beider Basel UKBB, Gastroenterologie&Ernährung, Basel, Switzerland"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": "GI/IBD",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Universitäts-Kinderspital beider Basel UKBB, Gastroenterologie&Ernährung, Basel, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Universitäts-Kinderspital beider Basel UKBB, Gastroenterologie&Ernährung, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitäts-Kinderspital beider Basel UKBB, Gastroenterologie&Ernährung, Basel, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_75b4dcb4",
+          "name": "Stephan Böhm",
+          "name_variants": [
+            "Stephan Böhm"
+          ],
+          "titles": [
+            "Prof. Dr. med"
+          ],
+          "orcid": null,
+          "email": "stephan.boehm@spitalbuelach.ch",
+          "phone": "+41 44 863 24 30",
+          "institution": "Spital Bülach, Bülach, Switzerland",
+          "swiss_affiliations": [
+            "Spital Bülach, Bülach, Switzerland"
+          ],
+          "city": "Bülach",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146910 Swiss Primary Biliary Cholangitis Cohort Study. Swiss affiliation: Spital Bülach, Bülach, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Spital Bülach, Bülach, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146910",
+              "title": "Swiss Primary Biliary Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Spital Bülach, Bülach, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146910"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_14dde1f6",
+          "name": "Valérie McLin",
+          "name_variants": [
+            "Valérie McLin"
+          ],
+          "titles": [
+            "Prof."
+          ],
+          "orcid": null,
+          "email": "valerie.mclin@hcug.ch",
+          "phone": "+4122 382 45 72",
+          "institution": "Hôpitaux Universitaires de Genève, Centre Suisse des Maladies du foie de l'Enfant- Département de l'Enfant et de l'Adolescent, Geneva, Switzerland",
+          "swiss_affiliations": [
+            "Hôpitaux Universitaires de Genève, Centre Suisse des Maladies du foie de l'Enfant- Département de l'Enfant et de l'Adolescent, Geneva, Switzerland"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": "Hepatology",
+          "specialty_label": "in_scope",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Site contact on 2 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study; NCT03146884 Swiss Autoimmune Hepatitis Cohort Study. Swiss affiliation: Hôpitaux Universitaires de Genève, Centre Suisse des Maladies du foie de l'Enfant- Département de l'Enfant et de l'Adolescent, Geneva, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Centre Suisse des Maladies du foie de l'Enfant- Département de l'Enfant et de l'Adolescent, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            },
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146884",
+              "title": "Swiss Autoimmune Hepatitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Centre Suisse des Maladies du foie de l'Enfant- Département de l'Enfant et de l'Adolescent, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146884"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_376e7800",
+          "name": "Ana M. Calinescu",
+          "name_variants": [
+            "Ana M. Calinescu"
+          ],
+          "titles": [
+            "PD Dr MD"
+          ],
+          "orcid": null,
+          "email": "ana-maria.calinescu@hug.ch",
+          "phone": "+41 79 55 32 627",
+          "institution": null,
+          "swiss_affiliations": [],
+          "city": null,
+          "canton": null,
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Central contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT07129655 Cholangitis Definition and Treatment After Kasai Hepatoportoenterostom.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07129655",
+              "title": "Cholangitis Definition and Treatment After Kasai Hepatoportoenterostomy for Biliary Atresia: TRACK-BA Study (TRacking Cholangitis Post Kasai in Biliary Atresia)",
+              "year": 2025,
+              "role": "central_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Swiss contact details (email/phone)",
+              "url": "https://clinicaltrials.gov/study/NCT07129655"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_c422e206",
+          "name": "Christian A. Nebiker",
+          "name_variants": [
+            "Christian A. Nebiker"
+          ],
+          "titles": [
+            "MD, PD Dr."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Kantonsspital Aarau",
+          "swiss_affiliations": [
+            "Kantonsspital Aarau"
+          ],
+          "city": "Aarau",
+          "canton": "AG",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT02351492 Radiological Investigation of Bile Duct Obstruction. Swiss affiliation: Kantonsspital Aarau.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT02351492",
+              "title": "Radiological Investigation of Bile Duct Obstruction",
+              "year": 2015,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Kantonsspital Aarau",
+              "url": "https://clinicaltrials.gov/study/NCT02351492"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_96ce4180",
+          "name": "Christoph Hatz",
+          "name_variants": [
+            "Christoph Hatz"
+          ],
+          "titles": [
+            "Professor"
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "University of Zurich",
+          "swiss_affiliations": [
+            "University of Zurich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT01947465 Immunogenicity and Safety of Vaccinations in Immunocompromised Persons. Swiss affiliation: University of Zurich.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT01947465",
+              "title": "Immunogenicity and Safety of Vaccinations in Immunocompromised Persons",
+              "year": 2013,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "University of Zurich",
+              "url": "https://clinicaltrials.gov/study/NCT01947465"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_992fcc42",
+          "name": "Christoph Schlag",
+          "name_variants": [
+            "Christoph Schlag"
+          ],
+          "titles": [
+            "PD Dr. med."
+          ],
+          "orcid": null,
+          "email": "christoph.schlag@usz.ch",
+          "phone": "+41 44 253 13 70",
+          "institution": "Universitätsspital Zürich, Zurich, Switzerland",
+          "swiss_affiliations": [
+            "Universitätsspital Zürich, Zurich, Switzerland"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Universitätsspital Zürich, Zurich, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Universitätsspital Zürich, Zurich, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_7913e7f9",
+          "name": "Irene Hoesli",
+          "name_variants": [
+            "Irene Hoesli"
+          ],
+          "titles": [
+            "Prof. Dr. MD"
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Frauenklinik Universitätsspital Basel",
+          "swiss_affiliations": [
+            "Frauenklinik Universitätsspital Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03837119 Maternal and Perinatal Pregnancy Outcome in Women With Heterozygous He. Swiss affiliation: Frauenklinik Universitätsspital Basel.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT03837119",
+              "title": "Maternal and Perinatal Pregnancy Outcome in Women With Heterozygous Hemoglobinopathies",
+              "year": 2018,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Frauenklinik Universitätsspital Basel",
+              "url": "https://clinicaltrials.gov/study/NCT03837119"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_93f104bd",
+          "name": "Jean-Louis Frossard",
+          "name_variants": [
+            "Jean-Louis Frossard"
+          ],
+          "titles": [
+            "Pr"
+          ],
+          "orcid": null,
+          "email": "jean-louis.frossard@hug.ch",
+          "phone": "+41 22 372 93 40",
+          "institution": "Hôpitaux Universitaires Genève, Geneva, Switzerland",
+          "swiss_affiliations": [
+            "Hôpitaux Universitaires Genève, Geneva, Switzerland"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Hôpitaux Universitaires Genève, Geneva, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires Genève, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_e00f4d56",
+          "name": "Jürgen Drewe",
+          "name_variants": [
+            "Jürgen Drewe"
+          ],
+          "titles": [
+            "MD, MSc"
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Department of Clinical Pharmacology, University Basel",
+          "swiss_affiliations": [
+            "Department of Clinical Pharmacology, University Basel"
+          ],
+          "city": "Basel",
+          "canton": "BS",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Principal investigator on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT00295360 Expression of BCRP in Icteric Patients. Swiss affiliation: Department of Clinical Pharmacology, University Basel.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT00295360",
+              "title": "Expression of BCRP in Icteric Patients",
+              "year": 2003,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Department of Clinical Pharmacology, University Basel",
+              "url": "https://clinicaltrials.gov/study/NCT00295360"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_e63ca18e",
+          "name": "Maria Gabriela Delgado",
+          "name_variants": [
+            "Maria Gabriela Delgado"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": "mariagabriela.delgado@insel.ch",
+          "phone": "+4131 632 09 00",
+          "institution": "Inselspital, Bern, Switzerland",
+          "swiss_affiliations": [
+            "Inselspital, Bern, Switzerland"
+          ],
+          "city": "Bern",
+          "canton": "BE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT03146936 Swiss Primary Sclerosing Cholangitis Cohort Study. Swiss affiliation: Inselspital, Bern, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "cohort",
+              "id": "NCT03146936",
+              "title": "Swiss Primary Sclerosing Cholangitis Cohort Study",
+              "year": 2017,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "psc",
+              "psc_specific": true,
+              "swiss_affiliation": "Inselspital, Bern, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT03146936"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_024bd817",
+          "name": "Markus Schmugge Liner",
+          "name_variants": [
+            "Markus Schmugge Liner"
+          ],
+          "titles": [
+            "MD"
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "University Children's Hospital, Zurich",
+          "swiss_affiliations": [
+            "University Children's Hospital, Zurich"
+          ],
+          "city": "Zurich",
+          "canton": "ZH",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": true,
+          "research_topics": [],
+          "reason": "Principal investigator on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT00349453 Study Using Deferiprone Alone or in Combination With Desferrioxamine i. Swiss affiliation: University Children's Hospital, Zurich.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT00349453",
+              "title": "Study Using Deferiprone Alone or in Combination With Desferrioxamine in Iron Overloaded Transfusion-dependent Patients",
+              "year": 2005,
+              "role": "principal_investigator",
+              "swiss_contact": false,
+              "category": "rare_liver",
+              "psc_specific": false,
+              "swiss_affiliation": "University Children's Hospital, Zurich",
+              "url": "https://clinicaltrials.gov/study/NCT00349453"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_b03f41e9",
+          "name": "Rachel Goldstein",
+          "name_variants": [
+            "Rachel Goldstein"
+          ],
+          "titles": [],
+          "orcid": null,
+          "email": "rachel.goldstein@hug.ch",
+          "phone": "+41 22 372 46 62",
+          "institution": "Hôpitaux Universitaires de Genève, Geneva, Switzerland",
+          "swiss_affiliations": [
+            "Hôpitaux Universitaires de Genève, Geneva, Switzerland"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT07129655 Cholangitis Definition and Treatment After Kasai Hepatoportoenterostom. Swiss affiliation: Hôpitaux Universitaires de Genève, Geneva, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT07129655",
+              "title": "Cholangitis Definition and Treatment After Kasai Hepatoportoenterostomy for Biliary Atresia: TRACK-BA Study (TRacking Cholangitis Post Kasai in Biliary Atresia)",
+              "year": 2025,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires de Genève, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT07129655"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_a74d88a8",
+          "name": "Ralph Winterhalder",
+          "name_variants": [
+            "Ralph Winterhalder"
+          ],
+          "titles": [
+            "Dr. med.",
+            "MD"
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Luzerner Kantonspital, Lucerne, Switzerland",
+          "swiss_affiliations": [
+            "Luzerner Kantonspital, Lucerne, Switzerland"
+          ],
+          "city": "Lucerne",
+          "canton": "LU",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Luzerner Kantonspital, Lucerne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Luzerner Kantonspital, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_f0c142e3",
+          "name": "Simon Bütikofer",
+          "name_variants": [
+            "Simon Bütikofer"
+          ],
+          "titles": [
+            "Dr. med."
+          ],
+          "orcid": null,
+          "email": "simon.buetikofer@luks.ch",
+          "phone": "+41 41 205 6966",
+          "institution": "Luzerner Kantonspital, Lucerne, Switzerland",
+          "swiss_affiliations": [
+            "Luzerner Kantonspital, Lucerne, Switzerland"
+          ],
+          "city": "Lucerne",
+          "canton": "LU",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Luzerner Kantonspital, Lucerne, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": true,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Luzerner Kantonspital, Lucerne, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        },
+        {
+          "silver_id": "clinicaltrials:PERSON_e5df932a",
+          "name": "Thibaud Koessler",
+          "name_variants": [
+            "Thibaud Koessler"
+          ],
+          "titles": [
+            "Dr."
+          ],
+          "orcid": null,
+          "email": null,
+          "phone": null,
+          "institution": "Hôpitaux Universitaires Genève, Geneva, Switzerland",
+          "swiss_affiliations": [
+            "Hôpitaux Universitaires Genève, Geneva, Switzerland"
+          ],
+          "city": "Geneva",
+          "canton": "GE",
+          "specialty": null,
+          "specialty_label": "unclassified",
+          "paediatric": false,
+          "research_topics": [],
+          "reason": "Site contact on 1 PSC trial(s)/registry(ies) (PSC, cholestatic or rare-liver): NCT06274879 Safety of Biliary Intraductal Radiofrequency Ablation in Patients With. Swiss affiliation: Hôpitaux Universitaires Genève, Geneva, Switzerland.",
+          "evidence": [
+            {
+              "source": "clinicaltrials",
+              "type": "trial",
+              "id": "NCT06274879",
+              "title": "Safety of Biliary Intraductal Radiofrequency Ablation in Patients With Unresectable Extrahepatic Biliary Tract Cancer",
+              "year": 2026,
+              "role": "site_contact",
+              "swiss_contact": false,
+              "category": "cholestatic",
+              "psc_specific": false,
+              "swiss_affiliation": "Hôpitaux Universitaires Genève, Geneva, Switzerland",
+              "url": "https://clinicaltrials.gov/study/NCT06274879"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
