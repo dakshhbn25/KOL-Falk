@@ -152,7 +152,7 @@ class EventsPagesConnector(BaseConnector):
     def fetch(self):
         gold = read_json(config.GOLD_DIR / "kols.json")
         ours = {k["name"]: keyset(k["name"]) for k in gold["kols"]}
-        wb = openpyxl.load_workbook(self.cfg["workbook_path"], data_only=True)
+        wb = openpyxl.load_workbook(config.input_path(self.cfg["workbook_path"]), data_only=True)
         rows = list(wb["Congress-Event"].iter_rows(values_only=True))
         head = rows[0]
         lo, hi = self.project["scoring_windows"]["congress"]

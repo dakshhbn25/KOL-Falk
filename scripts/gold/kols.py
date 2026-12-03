@@ -278,7 +278,7 @@ def load_workbook_contacts(project: dict) -> dict:
     if not path:
         return out
     import openpyxl
-    ws = openpyxl.load_workbook(path, data_only=True)["KOL"]
+    ws = openpyxl.load_workbook(config.input_path(path), data_only=True)["KOL"]
     rows = list(ws.iter_rows(values_only=True))
     head = rows[0]
     for r in rows[1:]:

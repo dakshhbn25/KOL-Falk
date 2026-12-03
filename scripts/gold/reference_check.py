@@ -1,7 +1,6 @@
 import re
 import sys
 from collections import Counter
-from pathlib import Path
 
 import openpyxl
 
@@ -13,7 +12,7 @@ from scripts.bronze.s1_publications import PubMedAuthorsConnector
 from scripts.gold.scores import score_kol
 from scripts import hospitals as hosp
 
-DEFAULT_WB = Path.home() / "Downloads" / "PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+DEFAULT_WB = config.INPUTS_DIR / "reference" / "PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
 VARIANTS = {"KOL_006": "Andreas E Kremer", "KOL_043": "Joachim C. Mertens", "KOL_053": "Markus H Heim", "KOL_076": "Stephan R Vavricka", "KOL_086": "Valerie A McLin"}
 SCOPE = {
     "KOL_007": "Hepatobiliary surgeon (Inselspital): surgeons are outside the target specialties (recorded review decision).",

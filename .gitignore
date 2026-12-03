@@ -2,3 +2,5 @@
 .env
 __pycache__/
 *.pyc
+data/inputs/reference/*
+!data/inputs/reference/.gitkeep

@@ -109,7 +109,7 @@
           "cholestatic": "cholest|primary biliary|\bPBC\b|sclerosing cholangitis|biliary",
           "rare_liver": "autoimmune hepatitis|\bAIH\b|wilson|alagille|\bPFIC\b|intrahepatic cholestasis|hemochromatosis|budd-chiari|biliary atresia|caroli|alpha-1"
         },
-        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+        "workbook_path": "data/inputs/reference/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
       },
       "sasl": {
         "studies_url": "https://sasl.unibas.ch/7studies.php",
@@ -237,7 +237,7 @@
       },
       "profile_pages": {
         "note": "Workbook-cited pages (profile, society, congress, cohort, registry). The workbook supplies only the seed name and its cited links; a person is kept only if a cited page really names them.",
-        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+        "workbook_path": "data/inputs/reference/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
       },
       "bag_hospitals": {
         "note": "Federal Office of Public Health open data 'Key figures for Swiss hospitals' (per-institution outpatient consultations, hospital type, canton). Used to cross-check the client hospital table.",
@@ -303,7 +303,7 @@
       },
       "events_pages": {
         "note": "Programme pages the workbook cites for 2024-2026 events. Seeds only; role is read from the live page.",
-        "workbook_path": "C:/Users/Dakshh BN/Downloads/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
+        "workbook_path": "data/inputs/reference/PSC_KOL_Composite_Scoring_Aggressive_Tiering.xlsx"
       }
     },
     "scoring": {

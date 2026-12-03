@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 
 import openpyxl
 
+from scripts import config
 from scripts.common import BaseConnector
 
 
@@ -57,7 +58,7 @@ class ClinicalTrialsConnector(BaseConnector):
             rec["fixed_trial_label"] = fixed["label"]
             log.info("ClinicalTrials.gov: fixed trial %s (%s)", nct, fixed["label"])
         if self.cfg.get("workbook_path"):
-            wb = openpyxl.load_workbook(self.cfg["workbook_path"], read_only=True, data_only=True)
+            wb = openpyxl.load_workbook(config.input_path(self.cfg["workbook_path"]), read_only=True, data_only=True)
             rows = list(wb["Clinical Trials"].iter_rows(values_only=True))
             cited = sorted({m for r in rows[1:] for m in re.findall(r"NCT\d{8}", " ".join(str(x) for x in r if x))})
             for nct in cited:

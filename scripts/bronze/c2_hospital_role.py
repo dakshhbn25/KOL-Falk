@@ -102,7 +102,7 @@ class ProfilePagesConnector(BaseConnector):
         return None
 
     def fetch(self):
-        wb = openpyxl.load_workbook(self.cfg["workbook_path"], data_only=True)
+        wb = openpyxl.load_workbook(config.input_path(self.cfg["workbook_path"]), data_only=True)
         seeds = [r for r in sheet_rows(wb, "KOL") if r.get("Active") != "No" and not SKIP_SPECIALTY.search(r.get("Primary Specialty") or "")]
         cited = {}
         for sheet, col, kind in SHEETS:
